@@ -1,4 +1,5 @@
-// WBPSC Study Guide — Separate Examination Patterns & Bilingual Study Materials
+// WBPSC Comprehensive Bilingual Study Guide — Deep Exam-Ready Notes (EN + বাংলা)
+// Covers WBPSC Clerkship, Miscellaneous, WBCS (Prelims & Mains), Food SI, ICDS & Gram Panchayat.
 
 window.WBPSC_STUDY = {
   exams: [
@@ -64,6 +65,7 @@ window.WBPSC_STUDY = {
   ],
 
   chapters: [
+    // ==================== 1. HISTORY ====================
     {
       id: "History",
       title: "Indian History & Bengal National Movement",
@@ -71,51 +73,118 @@ window.WBPSC_STUDY = {
       examTag: "WBCS (50 Marks) • Clerkship • Misc • Food SI",
       sections: [
         {
-          heading: "1. Ancient & Bengal Dynasties",
-          heading_bn: "১. প্রাচীন ভারত ও বাংলার রাজবংশ",
+          heading: "1. Indus Valley, Vedic Age, Buddhism & Jainism",
+          heading_bn: "১. সিন্ধু সভ্যতা, বৈদিক যুগ, বৌদ্ধ ও জৈন ধর্ম",
           body: `<ul>
-            <li><strong>Indus Valley (2500–1750 BCE):</strong> Harappa (Ravi, granaries), Mohenjo-daro (Indus, Great Bath), <strong>Lothal</strong> (Bhogava, dockyard), <strong>Kalibangan</strong> (ploughed field, fire altars).</li>
-            <li><strong>Buddhism &amp; Jainism:</strong> Buddha born at Lumbini, enlightenment at Bodh Gaya, 1st sermon at Sarnath, Nirvana at Kushinagar. 4th Buddhist Council (Kashmir, Kanishka).</li>
-            <li><strong>Mauryas &amp; Guptas:</strong> Kautilya's <em>Arthashastra</em>; Ashoka's Kalinga War (261 BCE); Brahmi deciphered by <strong>James Prinsep (1837)</strong>. Samudragupta = Napoleon of India (Harishena).</li>
-            <li><strong>Bengal Dynasties:</strong> <strong>Shashanka</strong> (Gauda, capital Karnasuvarna). <strong>Pala Dynasty:</strong> Gopala (founder, 750 CE), Dharmapala (Vikramashila &amp; Somapura), <em>Ramacharita</em> by Sandhyakar Nandi (Kaivarta Revolt). <strong>Sena Dynasty:</strong> Lakshmanasena (court poet Jayadeva — <em>Gita Govinda</em>).</li>
+            <li><strong>Indus Valley Civilization (2500–1750 BCE):</strong>
+              <ul>
+                <li><em>Harappa</em> (Ravi river, Daya Ram Sahni, 1921) — Granaries, Mother Goddess, Coffin burial.</li>
+                <li><em>Mohenjo-daro</em> (Indus river, R.D. Banerji, 1922) — Great Bath, Great Granary, Bronze Dancing Girl, Pashupati Seal.</li>
+                <li><em>Lothal</em> (Bhogava, Gujarat) — Dockyard, rice husk, bead factory; <em>Kalibangan</em> (Rajasthan) — Ploughed field, fire altars, camel bones; <em>Dholavira</em> (UNESCO site) — Advanced water reservoirs.</li>
+              </ul>
+            </li>
+            <li><strong>Vedic Age:</strong> <em>Rigveda</em> (oldest, 1028 hymns, 10 Mandalas; Gayatri Mantra in 3rd Mandala); <em>Samaveda</em> (Indian music); <em>Yajurveda</em> (sacrificial rituals); <em>Atharvaveda</em> (medicine &amp; charms). Battle of Ten Kings (<em>Dasarajna</em>) on river Parushni (Ravi).</li>
+            <li><strong>Buddhism:</strong> Gautama Buddha (563–483 BCE) — Birth: Lumbini; Enlightenment: Bodh Gaya (Niranjana river); First Sermon (<em>Dharmachakrapravartana</em>): Sarnath; Mahaparinirvana: Kushinagar. <strong>4 Buddhist Councils:</strong> 1st Rajagriha (Ajatashatru), 2nd Vaishali (Kalasoka), 3rd Pataliputra (Ashoka), 4th Kashmir (Kanishka — split into Hinayana &amp; Mahayana).</li>
+            <li><strong>Jainism:</strong> Rishabhadeva (1st Tirthankara), Parshvanatha (23rd), <strong>Vardhamana Mahavira</strong> (24th — born at Kundagrama, Nirvana at Pavapuri). <em>Triratna:</em> Right Faith, Right Knowledge, Right Conduct.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>সিন্ধু সভ্যতা:</strong> হরপ্পা (রাভি নদী), মহেঞ্জোদারো (সিন্ধু, বৃহৎ স্নানাগার), <strong>লোথাল</strong> (ডকইয়ার্ড), <strong>কালিবঙ্গান</strong> (লাঙল চষা জমি ও অগ্নিকুণ্ড)।</li>
-            <li><strong>বৌদ্ধ ও জৈন ধর্ম:</strong> বুদ্ধের জন্ম লুম্বিনী, বোধিলাভ বোধগয়া, প্রথম ধর্মোপদেশ সারনাথ, মহাপরিনির্বাণ কুশীনগর। ৪র্থ বৌদ্ধ সংগীতি কাশ্মীরে (কনিষ্ক)।</li>
-            <li><strong>মৌর্য ও গুপ্ত যুগ:</strong> কৌটিল্যের <em>অর্থশাস্ত্র</em>; অশোকের কলিঙ্গ যুদ্ধ (২৬১ খ্রিঃপূঃ); ব্রাহ্মী লিপির পাঠোদ্ধার করেন <strong>জেমস প্রিন্সেপ (১৮৩৭)</strong>। সমুদ্রগুপ্ত = ভারতের নেপোলিয়ন।</li>
-            <li><strong>বাংলার রাজবংশ:</strong> <strong>শশাঙ্ক</strong> (রাজধানী কর্ণসুবর্ণ)। <strong>পাল বংশ:</strong> গোপাল (প্রতিষ্ঠাতা, ৭৫০ খ্রিঃ), ধর্মপাল (বিক্রমশিলা মহাবিহার), সন্ধ্যাকর নন্দী (<em>রামচরিত</em>)। <strong>সেন বংশ:</strong> লক্ষ্মণসেন (সভাকবি জয়দেব — <em>গীতগোবিন্দ</em>)।</li>
+            <li><strong>সিন্ধু সভ্যতা (২৫০০–১৭৫০ খ্রিঃপূঃ):</strong> হরপ্পা (রাভি নদী, দয়ারাম সাহানি, ১৯২১ — শস্যাগার); মহেঞ্জোদারো (সিন্ধু, রাখালদাস বন্দ্যোপাধ্যায়, ১৯২২ — বৃহৎ স্নানাগার, ব্রোঞ্জের নর্তকী, পশুপতি সিলমোহর); <strong>লোথাল</strong> (গুজরাট — ডকইয়ার্ড); <strong>কালিবঙ্গান</strong> (রাজস্থান — লাঙল চষা জমি ও অগ্নিকুণ্ড); ধোলাবিরা (UNESCO — উন্নত জল সংরক্ষণ)।</li>
+            <li><strong>বৈদিক যুগ:</strong> <em>ঋগ্বেদ</em> (প্রাচীনতম, ১০২৮টি স্তোত্র, ৩য় মণ্ডলে গায়ত্রী মন্ত্র); <em>সামবেদ</em> (সঙ্গীত); <em>যজুর্বেদ</em> (যজ্ঞবিধি); <em>অথর্ববেদ</em> (চিকিৎসা ও মন্ত্র)। দশরাজার যুদ্ধ পরুষ্ণী (রাভি) নদীর তীরে।</li>
+            <li><strong>বৌদ্ধ ধর্ম:</strong> জন্ম লুম্বিনী, বোধিলাভ বোধগয়া, প্রথম ধর্মোপদেশ সারনাথ, মহাপরিনির্বাণ কুশীনগর। <strong>৪টি বৌদ্ধ সংগীতি:</strong> ১ম রাজগৃহ (অজাতশত্রু), ২য় বৈশালী (কালাশোক), ৩য় পাটলিপুত্র (অশোক), ৪র্থ কাশ্মীর (কনিষ্ক — হীনযান ও মহাযান বিভাজন)।</li>
+            <li><strong>জৈন ধর্ম:</strong> ১ম তীর্থঙ্কর ঋষভদেব, ২৩তম পার্শ্বনাথ, ২৪তম <strong>বর্ধমান মহাবীর</strong> (জন্ম কুন্দগ্রাম, নির্বাণ পাবাপুরী)। ত্রিরত্ন: সম্যক দর্শন, সম্যক জ্ঞান, সম্যক চরিত্র।</li>
           </ul>`
         },
         {
-          heading: "2. Medieval, British Expansion & Bengal Renaissance",
-          heading_bn: "২. মধ্যযুগ, ব্রিটিশ শাসন ও বাংলার নবজাগরণ",
+          heading: "2. Mauryas, Guptas & Ancient Bengal Dynasties (Pala & Sena)",
+          heading_bn: "২. মৌর্য, গুপ্ত ও বাংলার প্রাচীন রাজবংশ (পাল ও সেন)",
           body: `<ul>
-            <li><strong>Delhi Sultanate &amp; Bengal:</strong> Alauddin Khalji (Market control, Dagh &amp; Chehra). <strong>Shamsuddin Ilyas Shah</strong> united Bengal; <strong>Alauddin Hussain Shah</strong> (contemporary of Sri Chaitanya).</li>
-            <li><strong>Decisive Battles:</strong> 1st Panipat (1526, Babur vs Ibrahim Lodi), Plassey (23 June 1757), Buxar (22 Oct 1764) → Treaty of Allahabad (1765) → Dual Govt by Clive.</li>
-            <li><strong>Reformers:</strong> Raja Rammohan Roy (Atmiya Sabha 1815, Brahmo Samaj 1828, Sati abolished 1829 by Bentinck); Vidyasagar (Widow Remarriage 1856); Derozio (Young Bengal); Swami Vivekananda (Ramakrishna Mission 1897).</li>
+            <li><strong>Mauryan Empire (322–185 BCE):</strong> Chandragupta Maurya (guided by Chanakya/Kautilya — <em>Arthashastra</em>; Greek envoy Megasthenes — <em>Indica</em>). <strong>Ashoka</strong>: Kalinga War (261 BCE, 13th Rock Edict); Brahmi &amp; Kharoshthi deciphered by <strong>James Prinsep (1837)</strong>.</li>
+            <li><strong>Gupta Golden Age:</strong> Samudragupta (<em>Napoleon of India</em>, Allahabad Pillar Inscription by Harishena). Chandragupta II (<em>Vikramaditya</em>, Chinese pilgrim Fa-Hien visited, Navaratnas incl. Kalidasa — <em>Abhijnanasakuntalam</em>). Kumaragupta founded <strong>Nalanda University</strong>.</li>
+            <li><strong>Ancient Bengal:</strong>
+              <ul>
+                <li><strong>Shashanka</strong> (Gauda ruler, capital Karnasuvarna, contemporary of Harshavardhana).</li>
+                <li><strong>Pala Dynasty:</strong> Founded by <strong>Gopala</strong> (750 CE, ended <em>Matsyanyaya</em>). <strong>Dharmapala</strong> founded Vikramashila &amp; Somapura Mahavihara. <strong>Devapala</strong> expanded empire. Kaivarta Revolt (Divya) suppressed by Ramapala (<em>Ramacharita</em> by Sandhyakar Nandi). Atish Dipankara was the famous Buddhist scholar.</li>
+                <li><strong>Sena Dynasty:</strong> Vijayasena, Ballalasena (<em>Dan-sagara</em>, <em>Adbhut-sagara</em>), <strong>Lakshmanasena</strong> (court poets: Jayadeva — <em>Gita Govinda</em>, Dhoyi — <em>Pavanaduta</em>). Bakhtiyar Khalji invaded Nadia c. 1204.</li>
+              </ul>
+            </li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>সুলতানি যুগ ও বাংলা:</strong> আলাউদ্দিন খলজি (বাজার নিয়ন্ত্রণ, দাগ ও চেহরা)। <strong>শামসুদ্দিন ইলিয়াস শাহ</strong> (স্বাধীন বাংলা সুলতানি); <strong>আলাউদ্দিন হুসেন শাহ</strong> (শ্রীচৈতন্যের সমসাময়িক)।</li>
-            <li><strong>গুরুত্বপূর্ণ যুদ্ধ:</strong> পানিপথের ১ম যুদ্ধ (১৫২৬), পলাশী (২৩ জুন ১৭৫৭), বক্সার (২২ অক্টোবর ১৭৬৪) → এলাহাবাদের সন্ধি (১৭৬৫)।</li>
-            <li><strong>বাংলার নবজাগরণ:</strong> রামমোহন রায় (আত্মীয় সভা ১৮১৫, ব্রাহ্মসমাজ ১৮২৮, সতীদাহ রদ ১৮২৯); বিদ্যাসাগর (বিধবাবিবাহ ১৮৫৬); ডিরোজিও (নব্যবঙ্গ); বিবেকানন্দ (রামকৃষ্ণ মিশন ১৮৯৭)।</li>
+            <li><strong>মৌর্য সাম্রাজ্য:</strong> চন্দ্রগুপ্ত মৌর্য (কৌটিল্য — <em>অর্থশাস্ত্র</em>; মেগাস্থিনিস — <em>ইন্ডিকা</em>)। <strong>অশোক</strong>: কলিঙ্গ যুদ্ধ (২৬১ খ্রিঃপূঃ, ১৩তম শিলালিপি)। ব্রাহ্মী লিপির পাঠোদ্ধার করেন <strong>জেমস প্রিন্সেপ (১৮৩৭)</strong>।</li>
+            <li><strong>গুপ্ত যুগ:</strong> সমুদ্রগুপ্ত (ভারতের নেপোলিয়ন, এলাহাবাদ প্রশস্তি — হরিষেণ)। দ্বিতীয় চন্দ্রগুপ্ত (বিক্রমাদিত্য, ফা-হিয়েন, কালিদাস)। কুমারগুপ্ত <strong>নালন্দা বিশ্ববিদ্যালয়</strong> প্রতিষ্ঠা করেন।</li>
+            <li><strong>প্রাচীন বাংলা:</strong> <strong>শশাঙ্ক</strong> (গৌড়রাজ, রাজধানী কর্ণসুবর্ণ)। <strong>পাল বংশ:</strong> গোপাল (৭৫০ খ্রিঃ, মাৎস্যন্যায়ের অবসান), ধর্মপাল (বিক্রমশিলা ও সোমপুর মহাবিহার), রামপাল (সন্ধ্যাকর নন্দীর <em>রামচরিত</em> — কৈবর্ত বিদ্রোহ)। <strong>সেন বংশ:</strong> বল্লালসেন (দানসাগর, অদ্ভুতসাগর), লক্ষ্মণসেন (জয়দেব — <em>গীতগোবিন্দ</em>)। ১২০৪ সালে বখতিয়ার খলজি নদীয়া আক্রমণ করেন।</li>
           </ul>`
         },
         {
-          heading: "3. Indian National Movement (1885–1947)",
-          heading_bn: "৩. ভারতের স্বাধীনতা সংগ্রাম (১৮৮৫–১৯৪৭)",
+          heading: "3. Medieval India: Delhi Sultanate, Bengal Sultanate & Mughals",
+          heading_bn: "৩. মধ্যযুগ: দিল্লি সুলতানি, বাংলার সুলতান ও মুঘল সাম্রাজ্য",
+          body: `<table class="pattern-table">
+            <thead><tr><th>Dynasty / Ruler</th><th>Key Contributions &amp; Exam Facts</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Slave Dynasty</strong></td><td>Qutb-ud-din Aibak (started Qutub Minar); Iltutmish (<em>Iqta</em>, <em>Tanka &amp; Jital</em>); Balban (<em>Sijda &amp; Paibos</em>, Blood &amp; Iron).</td></tr>
+              <tr><td><strong>Alauddin Khalji</strong></td><td>Market price control, <em>Dagh &amp; Chehra</em>, Alai Darwaza; poet Amir Khusrau.</td></tr>
+              <tr><td><strong>Tughlaq Dynasty</strong></td><td>Muhammad bin Tughlaq (Capital Delhi→Daulatabad, token currency, Ibn Battuta); Firoz Shah Tughlaq (canals, <em>Diwan-i-Khairat</em>).</td></tr>
+              <tr><td><strong>Bengal Sultanate</strong></td><td><strong>Shamsuddin Ilyas Shah</strong> (united Bengal 1342); <strong>Alauddin Hussain Shah</strong> (Golden Age of Bengali literature, contemporary of <strong>Sri Chaitanya</strong>).</td></tr>
+              <tr><td><strong>Babur &amp; Sher Shah</strong></td><td>Babur: 1st Panipat (1526), Khanwa (1527), Chanderi (1528), Ghaghra (1529). Sher Shah: GT Road, <em>Rupiya</em>, <em>Patta &amp; Kabuliyat</em>.</td></tr>
+              <tr><td><strong>Akbar (1556–1605)</strong></td><td>2nd Panipat (1556), <em>Din-i-Ilahi</em> (1582), Mansabdari, Todar Mal's Zabti/Dahsala, Abul Fazl (<em>Akbarnama, Ain-i-Akbari</em>).</td></tr>
+              <tr><td><strong>Marathas (Shivaji)</strong></td><td>Coronation at Raigarh (1674); Treaty of Purandar (1665); <em>Ashtapradhan</em> council; <em>Chauth &amp; Sardeshmukhi</em> taxes.</td></tr>
+            </tbody>
+          </table>`,
+          body_bn: `<table class="pattern-table">
+            <thead><tr><th>রাজবংশ / শাসক</th><th>প্রধান অবদান ও গুরুত্বপূর্ণ তথ্য</th></tr></thead>
+            <tbody>
+              <tr><td><strong>দাস বংশ</strong></td><td>কুতুবউদ্দিন আইবক (কুতুব মিনার); ইলতুৎমিশ (<em>ইক্তা</em>, তঙ্কা ও জিতল); বলবন (<em>সিজদা ও পাইবস</em>)।</td></tr>
+              <tr><td><strong>আলাউদ্দিন খলজি</strong></td><td>বাজার দর নিয়ন্ত্রণ, <em>দাগ ও চেহরা</em> প্রথা; সভাকবি আমির খসরু।</td></tr>
+              <tr><td><strong>তুঘলক বংশ</strong></td><td>মহম্মদ বিন তুঘলক (রাজধানী দৌলতাবাদে স্থানান্তর, তামার মুদ্রা, ইবন বতুতা); ফিরোজ শাহ তুঘলক (খাল খনন, <em>দেওয়ান-ই-খয়রাত</em>)।</td></tr>
+              <tr><td><strong>বাংলার সুলতানি</strong></td><td><strong>ইলিয়াস শাহ</strong> (১৩৪২-এ বাংলা ঐক্যবদ্ধ করেন); <strong>আলাউদ্দিন হুসেন শাহ</strong> (শ্রীচৈতন্য মহাপ্রভুর সমসাময়িক, বাংলা সাহিত্যের স্বর্ণযুগ)।</td></tr>
+              <tr><td><strong>বাবর ও শেরশাহ</strong></td><td>পানিপথের ১ম যুদ্ধ (১৫২৬), খানুয়া (১৫২৭), চান্দেরি (১৫২৮), ঘর্ঘরা (১৫২৯)। শেরশাহ: গ্র্যান্ড ট্রাঙ্ক রোড, <em>রূপিয়া</em>, <em>পাট্টা ও কবুলিয়ত</em>।</td></tr>
+              <tr><td><strong>আকবর</strong></td><td>পানিপথের ২য় যুদ্ধ (১৫৫৬), <em>দীন-ই-ইলাহী</em> (১৫৮২), মনসবদারি, টোডরমলের জাবতি/দহসালা, আবুল ফজলের <em>আইন-ই-আকবরী</em>।</td></tr>
+              <tr><td><strong>শিবাজি</strong></td><td>রাজ্যাভিষেক রায়গড় (১৬৭৪); পুরন্দরের সন্ধি (১৬৬৫); <em>অষ্টপ্রধান</em>; <em>চৌথ ও সরদেশমুখী</em> কর।</td></tr>
+            </tbody>
+          </table>`
+        },
+        {
+          heading: "4. British Expansion, Governor-Generals & Peasant Revolts",
+          heading_bn: "৪. ব্রিটিশ শাসন, গভর্নর-জেনারেল ও কৃষক/উপজাতি বিদ্রোহ",
           body: `<ul>
-            <li><strong>INC (1885):</strong> A.O. Hume; 1st President <strong>W.C. Bonnerjee</strong>. <strong>1905:</strong> Partition of Bengal (16 Oct); Swadeshi &amp; Raksha Bandhan. <strong>1911:</strong> Capital shifted Calcutta → Delhi.</li>
-            <li><strong>Bengal Revolutionaries:</strong> Anushilan Samiti (Pramathanath Mitra, 1902), Bagha Jatin (Balasore 1915), <strong>Surya Sen</strong> (Chittagong Armoury Raid 1930), <strong>Binoy-Badal-Dinesh</strong> (Writers' Building 1930), Pritilata Waddedar, Matangini Hazra (1942).</li>
-            <li><strong>Gandhian Era &amp; Netaji:</strong> Non-Cooperation (1920–22, Chauri Chaura); Swaraj Party (1923, C.R. Das); Lahore Purna Swaraj (1929); Dandi March (1930); Subhas Chandra Bose (Haripura 1938, Tripuri 1939, Forward Bloc 1939, INA); Quit India (1942).</li>
+            <li><strong>Key Battles:</strong> Plassey (23 June 1757 — Clive vs Siraj-ud-Daulah); Buxar (22 Oct 1764 — Hector Munro vs Mir Qasim, Shuja-ud-Daula &amp; Shah Alam II) → Treaty of Allahabad (1765) → Dual Government by Clive.</li>
+            <li><strong>Important Governor-Generals / Viceroys:</strong>
+              <ul>
+                <li><em>Warren Hastings:</em> 1st GG of Bengal (Regulating Act 1773); abolished Dual Govt (1772).</li>
+                <li><em>Lord Cornwallis:</em> Permanent Settlement in Bengal (1793); Civil Services.</li>
+                <li><em>Lord Wellesley:</em> Subsidiary Alliance (1798).</li>
+                <li><em>Lord William Bentinck:</em> 1st GG of India; Abolition of Sati (1829) with Raja Rammohan Roy.</li>
+                <li><em>Lord Dalhousie:</em> Doctrine of Lapse; First Railway (1853 Bombay–Thane); Widow Remarriage Act (1856) with Vidyasagar.</li>
+                <li><em>Lord Canning:</em> Revolt of 1857; 1st Viceroy (1858).</li>
+                <li><em>Lord Ripon:</em> Father of Local Self-Government; repealed Vernacular Press Act (1882); Hunter Commission.</li>
+                <li><em>Lord Curzon:</em> Partition of Bengal (1905); Ancient Monuments Preservation Act.</li>
+              </ul>
+            </li>
+            <li><strong>Revolts in Bengal:</strong> Sannyasi-Fakir Rebellion (<em>Anandamath</em>), Santhal Hul (1855–56, Sidhu &amp; Kanhu), Indigo Revolt (1859–60, <em>Nil Darpan</em> by Dinabandhu Mitra), Munda Ulgulan (1899–1900, Birsa Munda), Tebhaga Movement (1946–47, sharecroppers).</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>কংগ্রেস (১৮৮৫):</strong> প্রথম সভাপতি <strong>উমেশচন্দ্র বন্দ্যোপাধ্যায়</strong>। <strong>১৯০৫:</strong> বঙ্গভঙ্গ (১৬ অক্টোবর); রাখীবন্ধন। <strong>১৯১১:</strong> কলকাতা থেকে দিল্লিতে রাজধানী স্থানান্তর।</li>
-            <li><strong>বাংলার বিপ্লবী আন্দোলন:</strong> অনুশীলন সমিতি (প্রমথনাথ মিত্র, ১৯০২), বাঘা যতীন (১৯১৫), <strong>সূর্য সেন</strong> (চট্টগ্রাম অস্ত্রাগার লুণ্ঠন ১৯৩০), <strong>বিনয়-বাদল-দinesh</strong> (রাইটার্স বিল্ডিং ১৯৩০), প্রীতিলতা ও মাতঙ্গিনী হাজরা।</li>
-            <li><strong>গান্ধীযুগ ও নেতাজি:</strong> অসহযোগ (১৯২০–২২), স্বরাজ্য দল (১৯২৩), পূর্ণ স্বরাজ (১৯২৯), ডান্ডি অভিযান (১৯৩০), সুভাষচন্দ্র বসু (হরিপুরা ১৯৩৮, ত্রিপুরী ১৯৩৯, ফরওয়ার্ড ব্লক, আজাদ হিন্দ ফৌজ), ভারত ছাড়ো (১৯৪২)।</li>
+            <li><strong>প্রধান যুদ্ধ:</strong> পলাশী (২৩ জুন ১৭৫৭ — ক্লাইভ বনাম সিরাজউদ্দৌলা); বক্সার (২২ অক্টোবর ১৭৬৪) → এলাহাবাদের সন্ধি (১৭৬৫) → দ্বৈত শাসন প্রবর্তন।</li>
+            <li><strong>গভর্নর-জেনারেল / ভাইসরয়:</strong> ওয়ারেন হেস্টিংস (বাংলার ১ম গভর্নর-জেনারেল); কর্নওয়ালিস (চিরস্থায়ী বন্দোবস্ত ১৭৯৩); ওয়েলেসলি (অধীনতামূলক মিত্রতা ১৭৯৮); বেন্টিঙ্ক (ভারতের ১ম GG, সতীদাহ রদ ১৮২৯); ডালহৌসি (স্বত্ববিলোপ নীতি, রেল ১৮৫৩, বিধবাবিবাহ ১৮৫৬); ক্যানিং (১৮৫৭ মহাবিদ্রোহ, ১ম ভাইসরয়); রিপন (স্থানীয় স্বায়ত্তশাসনের জনক, ভার্নাকুলার প্রেস অ্যাক্ট বাতিল ১৮৮২); কার্জন (বঙ্গভঙ্গ ১৯০৫)।</li>
+            <li><strong>বাংলার বিদ্রোহ:</strong> সন্ন্যাসী-ফকির বিদ্রোহ (<em>আনন্দমঠ</em>), সাঁওতাল হুল (১৮৫৫–৫৬, সিধু ও কানহু), নীল বিদ্রোহ (১৮৫৯–৬০, দীনবন্ধু মিত্রের <em>নীলদর্পণ</em>), মুন্ডা উলগুলান (বিরসা মুন্ডা), তেভাগা আন্দোলন (১৯৪৬–৪৭)।</li>
+          </ul>`
+        },
+        {
+          heading: "5. Bengal Renaissance & Indian National Movement (1885–1947)",
+          heading_bn: "৫. বাংলার নবজাগরণ ও ভারতের স্বাধীনতা সংগ্রাম (১৮৮৫–১৯৪৭)",
+          body: `<ul>
+            <li><strong>Bengal Renaissance:</strong> Raja Rammohan Roy (Atmiya Sabha 1815, Brahmo Samaj 1828, <em>Sambad Kaumudi</em>); Derozio (Young Bengal); Ishwar Chandra Vidyasagar (<em>Barnaparichay</em>); Swami Vivekananda (Ramakrishna Mission 1897, Chicago 1893); Asiatic Society of Bengal (Sir William Jones, 1784).</li>
+            <li><strong>Early Nationalism &amp; Revolutionaries:</strong> Indian Association (1876, Surendranath Banerjee); INC (1885, 1st President <strong>W.C. Bonnerjee</strong>); Partition of Bengal (16 Oct 1905); Surat Split (1907); Anushilan Samiti (1902, Pramathanath Mitra); Khudiram Bose &amp; Prafulla Chaki (1908); Capital Calcutta → Delhi (1911); Bagha Jatin (Balasore 1915).</li>
+            <li><strong>Gandhian Era &amp; Netaji:</strong> Champaran (1917), Kheda &amp; Ahmedabad (1918), Rowlatt &amp; Jallianwala Bagh (13 Apr 1919), Non-Cooperation (1920–22, Chauri Chaura), Swaraj Party (1923, C.R. Das &amp; Motilal Nehru), Lahore Purna Swaraj (1929, Nehru), Dandi March (12 Mar–6 Apr 1930), <strong>Chittagong Armoury Raid</strong> (1930, Surya Sen), <strong>Writers' Building</strong> (Dec 1930, Binoy-Badal-Dinesh), Poona Pact (1932), <strong>Subhas Chandra Bose</strong> (Haripura 1938, Tripuri 1939, Forward Bloc 1939, INA), Quit India (8 Aug 1942, Matangini Hazra), Cabinet Mission (1946), Independence (15 Aug 1947; PM Clement Attlee).</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>বাংলার নবজাগরণ:</strong> রামমোহন রায় (আত্মীয় সভা ১৮১৫, ব্রাহ্মসমাজ ১৮২৮); ডিরোজিও (নব্যবঙ্গ); বিদ্যাসাগর (বর্ণপরিচয়); বিবেকানন্দ (রামকৃষ্ণ মিশন ১৮৯৭); এশিয়াটিক সোসাইটি (উইলিয়াম জোন্স, ১৭৮৪)।</li>
+            <li><strong>বিপ্লবী আন্দোলন:</strong> ভারত সভা (১৮৭৬); কংগ্রেস (১৮৮৫, সভাপতি উমেশচন্দ্র বন্দ্যোপাধ্যায়); বঙ্গভঙ্গ (১৬ অক্টোবর ১৯০৫); সুরাট বিভাজন (১৯০৭); অনুশীলন সমিতি (১৯০২); ক্ষুদিরাম বসু (১৯০৮); রাজধানী দিল্লিতে স্থানান্তর (১৯১১); বাঘা যতীন (১৯১৫)।</li>
+            <li><strong>গান্ধীযুগ ও নেতাজি:</strong> চম্পারণ (১৯১৭), জালিয়ানওয়ালাবাগ (১৯১৯), অসহযোগ (১৯২০–২২), স্বরাজ্য দল (১৯২৩), লাহোর পূর্ণ স্বরাজ (১৯২৯), ডান্ডি অভিযান (১৯৩০), <strong>চট্টগ্রাম অস্ত্রাগার লুণ্ঠন</strong> (সূর্য সেন, ১৯৩০), <strong>রাইটার্স বিল্ডিং</strong> (বিনয়-বাদল-দীনেশ, ১৯৩০), পুনা চুক্তি (১৯৩২), <strong>সুভাষচন্দ্র বসু</strong> (হরিপুরা ১৯৩৮, ত্রিপুরী ১৯৩৯, ফরওয়ার্ড ব্লক, আজাদ হিন্দ ফৌজ), ভারত ছাড়ো (১৯৪২, মাতঙ্গিনী হাজরা), স্বাধীনতা (১৫ আগস্ট ১৯৪৭)।</li>
           </ul>`
         }
       ]
     },
+
+    // ==================== 2. GEOGRAPHY ====================
     {
       id: "Geography",
       title: "Geography of India & West Bengal",
@@ -123,39 +192,73 @@ window.WBPSC_STUDY = {
       examTag: "WBCS • Clerkship • Misc • Food SI",
       sections: [
         {
-          heading: "1. Indian Physiography, Rivers & Industries",
-          heading_bn: "১. ভারতের ভূপ্রকৃতি, নদনদী ও শিল্প",
+          heading: "1. Indian Physiography, Passes & Highest Peaks",
+          heading_bn: "১. ভারতের ভূপ্রকৃতি, গিরিপথ ও সর্বোচ্চ শৃঙ্গ",
           body: `<ul>
-            <li><strong>IST &amp; Coastline:</strong> 82°30'E (5h 30m ahead of GMT). <strong>Gujarat</strong> has the longest coastline (~1,214 km).</li>
-            <li><strong>Rivers:</strong> Bhagirathi + Alaknanda meet at <strong>Devprayag</strong>. <strong>Godavari</strong> = Dakshin Ganga. <strong>Mahi</strong> crosses Tropic of Cancer twice.</li>
-            <li><strong>Steel Plants (2nd Plan):</strong> <strong>Durgapur (WB)</strong> = UK; <strong>Rourkela (Odisha)</strong> = Germany; <strong>Bhilai &amp; Bokaro</strong> = USSR.</li>
-            <li><strong>Monsoon &amp; Soils:</strong> Coromandel Coast (Tamil Nadu) gets rain from Retreating Monsoon (Oct–Nov). Black/Regur soil = Cotton; Alluvial = largest area (~43%).</li>
+            <li><strong>Location &amp; IST:</strong> 8°4'N to 37°6'N; 68°7'E to 97°25'E. Standard Meridian: <strong>82°30'E</strong> (Mirzapur, UP; passes through UP, MP, Chhattisgarh, Odisha, AP — 5h 30m ahead of GMT).</li>
+            <li><strong>Coastline &amp; Borders:</strong> Longest coastline: <strong>Gujarat</strong> (~1,214 km). Longest land border: <strong>Bangladesh</strong> (4,096 km). Tropic of Cancer passes through <strong>8 states</strong> (Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram).</li>
+            <li><strong>Important Mountain Passes:</strong> Banihal (Jawahar Tunnel), Zoji La (Srinagar–Leh), Shipki La (Himachal, Sutlej enters), Rohtang (Atal Tunnel), <strong>Nathu La &amp; Jelep La</strong> (Sikkim–Tibet), Bomdi La (Arunachal), Pal Ghat (Western Ghats).</li>
+            <li><strong>Peaks:</strong> India (overall): K2 (8611 m); Undisputed: <strong>Kanchenjunga</strong> (8586 m, Sikkim). South India: <strong>Anamudi</strong> (2695 m); Nilgiris: Doddabetta; Aravalli: <strong>Guru Shikhar</strong>.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>সময় ও উপকূল:</strong> ৮২°৩০' পূর্ব (GMT থেকে ৫ ঘণ্টা ৩০ মিনিট এগিয়ে)। ভারতের দীর্ঘতম উপকূল <strong>গুজরাটের</strong>।</li>
-            <li><strong>নদনদী:</strong> ভাগীরথী + অলকানন্দা মিলিত হয়েছে <strong>দেবপ্রয়াগে</strong>। <strong>গোদাবরী</strong> = দক্ষিণ ভারতের গঙ্গা। <strong>মাহি</strong> নদী কর্কটক্রান্তি রেখাকে দুবার ছেদ করেছে।</li>
-            <li><strong>ইস্পাত কারখানা:</strong> <strong>দুর্গাপুর</strong> = ব্রিটেন; <strong>রাউরকেলা</strong> = জার্মানি; <strong>ভিলাই ও বোকারো</strong> = সোভিয়েত ইউনিয়ন।</li>
-            <li><strong>বৃষ্টিপাত ও মাটি:</strong> করমণ্ডল উপকূলে প্রত্যাবর্তনকারী মৌসুমি বায়ুতে শীতকালে বৃষ্টি হয়। কৃষ্ণমৃত্তিকা (রেগুর) তুলা চাষের জন্য আদর্শ।</li>
+            <li><strong>অবস্থান ও প্রমাণ সময়:</strong> ৮২°৩০' পূর্ব (মির্জাপুর, উত্তরপ্রদেশ; GMT থেকে ৫ ঘণ্টা ৩০ মিনিট এগিয়ে)।</li>
+            <li><strong>উপকূল ও সীমানা:</strong> দীর্ঘতম উপকূল <strong>গুজরাট</strong>; দীর্ঘতম স্থলসীমানা <strong>বাংলাদেশ</strong> (৪,০৯৬ কিমি)। কর্কটক্রান্তি রেখা <strong>৮টি রাজ্য</strong> (গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা, মিজোরাম)-এর উপর দিয়ে গেছে।</li>
+            <li><strong>গুরুত্বপূর্ণ গিরিপথ:</strong> বানিহাল, জোজি লা (শ্রীনগর–লেহ), শিপকি লা, রোহতাং (অটল টানেল), <strong>নাথু লা ও জেলেপ লা</strong> (সিকিম), বোমডি লা (অরুণাচল), পালঘাট।</li>
+            <li><strong>সর্বোচ্চ শৃঙ্গ:</strong> K2 (৮৬১১ মি), <strong>কাঞ্চনজঙ্ঘা</strong> (৮৫৮৬ মি, সিকিম)। দক্ষিণ ভারত: <strong>আনাইমুদি</strong>; নীলগিরি: দোদাবেত্তা; আরাবল্লি: <strong>গুরুশিখর</strong>।</li>
           </ul>`
         },
         {
-          heading: "2. West Bengal Geography (High-Yield)",
-          heading_bn: "২. পশ্চিমবঙ্গের ভূগোল (অতি গুরুত্বপূর্ণ)",
+          heading: "2. Indian River Systems, Dams & Lakes",
+          heading_bn: "২. ভারতের নদনদী, বাঁধ ও হ্রদ",
           body: `<ul>
-            <li><strong>Borders &amp; Districts:</strong> 23 Districts (Largest: South 24 Parganas; Smallest: Kolkata). Borders 3 countries (Bangladesh longest, Nepal, Bhutan) &amp; 5 states (Odisha, Jharkhand, Bihar, Sikkim, Assam).</li>
-            <li><strong>Tropic of Cancer:</strong> Passes through <strong>Purulia, Bankura, Purba Bardhaman, Paschim Bardhaman, Nadia</strong>.</li>
-            <li><strong>Peaks &amp; Rivers:</strong> Highest peak: <strong>Sandakphu (3,636 m)</strong>; Purulia: Gorgaburu. <strong>Teesta</strong> (Zemu Glacier) divides Terai (west) &amp; Dooars (east). <strong>Damodar</strong> (Sorrow of Bengal, DVC 1948); Massanjore Dam on Mayurakshi.</li>
-            <li><strong>6 National Parks:</strong> Sundarbans (South 24 Pgs), Gorumara (Jalpaiguri), Jaldapara &amp; Buxa (Alipurduar), Singalila (Darjeeling — Red Panda), Neora Valley (Kalimpong).</li>
+            <li><strong>Himalayan Rivers:</strong> <em>Ganga:</em> Bhagirathi + Alaknanda meet at <strong>Devprayag</strong>. <em>Brahmaputra:</em> Tsangpo (Tibet) → Dihang (Arunachal) → Brahmaputra (Assam; Majuli = largest river island) → Jamuna (Bangladesh).</li>
+            <li><strong>Peninsular Rivers:</strong> East-flowing (deltas): Mahanadi (<strong>Hirakud Dam</strong>), <strong>Godavari</strong> (<em>Dakshin Ganga</em>, longest peninsular river), Krishna (Nagarjuna Sagar), Kaveri (Shivanasamudra Falls). West-flowing (estuaries): Narmada (rift valley, Dhuandhar Falls), Tapi, <strong>Mahi</strong> (crosses Tropic of Cancer twice), Luni (inland drainage).</li>
+            <li><strong>Major Lakes:</strong> <strong>Chilika</strong> (Odisha — largest brackish lagoon), <strong>Wular</strong> (J&amp;K — largest freshwater), <strong>Loktak</strong> (Manipur — floating Keibul Lamjao NP), Sambhar (Rajasthan — saltwater), Pulicat (AP/TN).</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>সীমানা ও জেলা:</strong> ২৩টি জেলা (বৃহত্তম: দক্ষিণ ২৪ পরগনা; ক্ষুদ্রতম: কলকাতা)। ৩টি দেশ (বাংলাদেশ দীর্ঘতম, নেপাল, ভুটান) ও ৫টি রাজ্যের (ওড়িশা, ঝাড়খণ্ড, বিহার, সিকিম, অসম) সাথে সীমানা।</li>
-            <li><strong>কর্কটক্রান্তি রেখা:</strong> পুরুলিয়া, বাঁকুড়া, পূর্ব ও পশ্চিম বর্ধমান এবং নদিয়া জেলার উপর দিয়ে গেছে।</li>
-            <li><strong>শৃঙ্গ ও নদনদী:</strong> সর্বোচ্চ শৃঙ্গ <strong>সান্দাকফু</strong>; পুরুলিয়ার গোর্গাবুরু। <strong>তিস্তা</strong> (জেমু হিমবাহ) তরাই ও ডুয়ার্সকে ভাগ করেছে। <strong>দামোদর</strong> (বাংলার দুঃখ, DVC ১৯৪৮); ম্যাসাঞ্জোর বাঁধ ময়ূরাক্ষী নদীতে।</li>
+            <li><strong>হিমালয়ের নদী:</strong> ভাগীরথী + অলকানন্দা মিলিত হয়েছে <strong>দেবপ্রয়াগে</strong>। ব্রহ্মপুত্র: তিব্বতে সাংপো → অরুণাচলে দিহং → অসমে ব্রহ্মপুত্র (মাজুলী বৃহত্তম নদীদ্বীপ) → বাংলাদেশে যমুনা।</li>
+            <li><strong>উপদ্বীপীয় নদী:</strong> পূর্ববাহিনী: মহানদী (<strong>হীরাকুঁদ বাঁধ</strong>), <strong>গোদাবরী</strong> (দক্ষিণ গঙ্গা), কৃষ্ণা (নাগার্জুন সাগর), কাবেরী। পশ্চিমবাহিনী: নর্মদা (গ্রস্ত উপত্যকা), তাপ্তি, <strong>মাহি</strong> (কর্কটক্রান্তি রেখাকে দুবার ছেদ), লুনি (অন্তর্বাহিনী)।</li>
+            <li><strong>প্রধান হ্রদ:</strong> <strong>চিল্কা</strong> (ওড়িশা — বৃহত্তম লবণাক্ত উপহ্রদ), <strong>উলার</strong> (বৃহত্তম মিষ্টি জল), <strong>লোকটাক</strong> (মণিপুর — ভাসমান জাতীয় উদ্যান কেইবুল লামজাও), সম্বর (রাজস্থান)।</li>
+          </ul>`
+        },
+        {
+          heading: "3. Soils, Climate, Agriculture & Steel Plants",
+          heading_bn: "৩. মাটি, জলবায়ু, কৃষি ও লৌহ-ইস্পাত শিল্প",
+          body: `<ul>
+            <li><strong>Soils of India:</strong> Alluvial (~43%, Khadar = new, Bhangar = old); Black/Regur (cotton, Deccan Trap); Red (iron oxide); Laterite (leaching, tea/cashew/coffee).</li>
+            <li><strong>Monsoon:</strong> SW Monsoon hits Kerala (~1 June). Retreating / NE Monsoon (Oct–Nov) brings rain to the <strong>Coromandel Coast (Tamil Nadu)</strong>.</li>
+            <li><strong>Iron &amp; Steel Plants (2nd Five-Year Plan):</strong> <strong>Durgapur (WB)</strong> = UK; <strong>Rourkela (Odisha)</strong> = Germany; <strong>Bhilai (Chhattisgarh)</strong> &amp; <strong>Bokaro (Jharkhand)</strong> = USSR; TISCO (Jamshedpur, 1907, private).</li>
+            <li><strong>Agricultural Crops:</strong> <em>Kharif</em> (Monsoon: rice/Aman, cotton, jute); <em>Rabi</em> (Winter: wheat, mustard, barley); <em>Zaid</em> (Summer: watermelon, cucumber).</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>ভারতের মাটি:</strong> পলিমাটি (~৪৩%, খাদার = নতুন, ভাঙর = পুরনো); কৃষ্ণমৃত্তিকা/রেগুর (তুলা); লাল মাটি; ল্যাটেরাইট মাটি (চা, কফি, কাজু)।</li>
+            <li><strong>মৌসুমি বায়ু:</strong> দক্ষিণ-পশ্চিম মৌসুমি বায়ু কেরালায় ঢোকে ~১ জুন। প্রত্যাবর্তনকারী মৌসুমি বায়ুতে <strong>করমণ্ডল উপকূলে (তামিলনাড়ু)</strong> শীতকালে বৃষ্টি হয়।</li>
+            <li><strong>ইস্পাত কারখানা:</strong> <strong>দুর্গাপুর</strong> = ব্রিটেন; <strong>রাউরকেলা</strong> = জার্মানি; <strong>ভিলাই ও বোকারো</strong> = সোভিয়েত ইউনিয়ন; TISCO (জামশেদপুর, ১৯০৭)।</li>
+            <li><strong>ফসলের ধরন:</strong> খারিফ (বর্ষা: আমন ধান, পাট, তুলা); রবি (শীত: গম, সর্ষে, ছোলা); জায়িদ (গ্রীষ্ম: তরমুজ, শসা)।</li>
+          </ul>`
+        },
+        {
+          heading: "4. West Bengal Geography: Districts, Rivers & National Parks",
+          heading_bn: "৪. পশ্চিমবঙ্গের ভূগোল: জেলা, নদনদী ও জাতীয় উদ্যান",
+          body: `<ul>
+            <li><strong>Boundaries &amp; Districts:</strong> Area 88,752 sq km; <strong>23 Districts</strong> (Largest: South 24 Parganas; Smallest: Kolkata; Highest literacy 2011: Purba Medinipur). International borders: <strong>Bangladesh (longest), Nepal, Bhutan</strong>. State borders (5): Odisha, Jharkhand, Bihar, Sikkim, Assam.</li>
+            <li><strong>Tropic of Cancer:</strong> Passes through <strong>Purulia, Bankura, Purba Bardhaman, Paschim Bardhaman, Nadia</strong>.</li>
+            <li><strong>Physiography &amp; Peaks:</strong> Highest peak of WB: <strong>Sandakphu (3,636 m, Singalila Ridge)</strong>. Western Plateau: Ayodhya Hills (<strong>Gorgaburu</strong>, Purulia), Susunia &amp; Biharinath (Bankura). Wettest place: <strong>Buxaduar</strong> (Alipurduar).</li>
+            <li><strong>WB Rivers:</strong> Snow-fed North Bengal: <strong>Teesta</strong> (Zemu Glacier; divides Terai west &amp; Dooars east), Torsa, Jaldhaka, Mahananda. Rain-fed South Bengal: <strong>Damodar</strong> (<em>Sorrow of Bengal</em>, DVC 1948), Mayurakshi (<strong>Massanjore Dam</strong>), Kangsabati (Mukutmanipur Dam, Bankura), Rupnarayan (joins Hooghly near Diamond Harbour). Tidal Sundarbans: Matla, Bidyadhari, Gosaba.</li>
+            <li><strong>6 National Parks of WB:</strong> 1) Sundarbans NP (South 24 Pgs), 2) Gorumara NP (Jalpaiguri — Rhino), 3) Jaldapara NP (Alipurduar — Rhino), 4) Buxa NP/TR (Alipurduar), 5) Singalila NP (Darjeeling — <strong>Red Panda</strong>), 6) Neora Valley NP (Kalimpong — Red Panda).</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>সীমানা ও জেলা:</strong> ক্ষেত্রফল ৮৮,৭৫২ বর্গকিমি; <strong>২৩টি জেলা</strong> (বৃহত্তম: দক্ষিণ ২৪ পরগনা; ক্ষুদ্রতম: কলকাতা; সর্বোচ্চ সাক্ষরতা: পূর্ব মেদিনীপুর)। ৩টি দেশ (বাংলাদেশ দীর্ঘতম, নেপাল, ভুটান) ও ৫টি রাজ্য (ওড়িশা, ঝাড়খণ্ড, বিহার, সিকিম, অসম)।</li>
+            <li><strong>কর্কটক্রান্তি রেখা:</strong> পুরুলিয়া, বাঁকুড়া, পূর্ব ও পশ্চিম বর্ধমান, নদিয়া।</li>
+            <li><strong>শৃঙ্গ ও বৃষ্টিপাত:</strong> সর্বোচ্চ শৃঙ্গ <strong>সান্দাকফু (৩,৬৩৬ মি)</strong>। পুরুলিয়ায় অযোধ্যা পাহাড় (<strong>গোর্গাবুরু</strong>), বাঁকুড়ায় শুশুনিয়া ও বিহারীনাথ। সর্বাধিক বৃষ্টিপাত <strong>বক্সাদুয়ার</strong> (আলিপুরদুয়ার)।</li>
+            <li><strong>নদনদী:</strong> উত্তরবঙ্গ: <strong>তিস্তা</strong> (জেমু হিমবাহ; তরাই ও ডুয়ার্সকে ভাগ করেছে), তোর্ষা, জলঢাকা, মহানন্দা। দক্ষিণবঙ্গ: <strong>দামোদর</strong> (DVC ১৯৪৮), ময়ূরাক্ষী (<strong>ম্যাসাঞ্জোর বাঁধ</strong>), কংসাবতী (মুকুটমণিপুর), রূপনারায়ণ। সুন্দরবন (জোয়ার-ভাটার নদী): মাতলা, বিদ্যাধরী, গোসাবা।</li>
             <li><strong>৬টি জাতীয় উদ্যান:</strong> সুন্দরবন, গরুমারা (জলপাইগুড়ি), জলদাপাড়া ও বক্সা (আলিপুরদুয়ার), সিঙ্গালীলা (দার্জিলিং — রেড পান্ডা), নেওড়া ভ্যালি (কালিম্পং)।</li>
           </ul>`
         }
       ]
     },
+
+    // ==================== 3. POLITY & ECONOMY ====================
     {
       id: "Polity",
       title: "Indian Polity & Economy",
@@ -163,39 +266,84 @@ window.WBPSC_STUDY = {
       examTag: "WBCS • Misc • Clerkship • Panchayat",
       sections: [
         {
-          heading: "1. Constitution, Fundamental Rights & Amendments",
-          heading_bn: "১. সংবিধান, মৌলিক অধিকার ও সংশোধনী",
+          heading: "1. Making of Constitution, Borrowed Features & Schedules",
+          heading_bn: "১. সংবিধান রচনা, ধার করা বৈশিষ্ট্য ও তফসিলসমূহ",
           body: `<ul>
-            <li><strong>Preamble:</strong> Amended once by <strong>42nd Amendment (1976)</strong> (Socialist, Secular, Integrity).</li>
-            <li><strong>Fundamental Rights (Part III):</strong> Art. 17 (Untouchability), <strong>Art. 21A</strong> (Right to Education, 86th Amend 2002), <strong>Art. 32</strong> (Constitutional Remedies — 5 Writs, "Heart &amp; Soul"). High Court Writs: <strong>Art. 226</strong>.</li>
-            <li><strong>DPSP &amp; Duties:</strong> Art. 40 (Village Panchayats), Art. 44 (UCC). Fundamental Duties (<strong>Art. 51A</strong>) added by 42nd Amend on Swaran Singh Committee's advice.</li>
-            <li><strong>Key Amendments:</strong> 52nd (1985, Anti-Defection 10th Schedule), 61st (1988, Voting age 21→18), 73rd/74th (1992, Panchayats 11th Sch / Municipalities 12th Sch), 101st (GST, 1 July 2017).</li>
+            <li><strong>Constituent Assembly:</strong> Formed under Cabinet Mission (1946). 1st meeting: 9 Dec 1946 (Temp President: Dr. Sachchidananda Sinha); Permanent: <strong>Dr. Rajendra Prasad</strong>. Drafting Committee Chairman: <strong>Dr. B.R. Ambedkar</strong>. Constitutional Advisor: B.N. Rau. Adopted: <strong>26 Nov 1949</strong>; Enforced: <strong>26 Jan 1950</strong>.</li>
+            <li><strong>Borrowed Features:</strong> <em>UK:</em> Parliamentary govt, Single Citizenship, Writs; <em>USA:</em> Fundamental Rights, Judicial Review, Impeachment; <em>Ireland:</em> DPSP; <em>Canada:</em> Strong Centre, Residuary powers; <em>Australia:</em> Concurrent List, Joint Sitting; <em>USSR:</em> Fundamental Duties, Five-Year Plans; <em>South Africa:</em> Amendment (Art. 368).</li>
+            <li><strong>Key Schedules:</strong> 7th (Union/State/Concurrent Lists), 8th (<strong>22 Official Languages</strong>), 10th (Anti-Defection, 52nd Amend 1985), 11th (Panchayats, 29 subjects), 12th (Municipalities, 18 subjects).</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>প্রস্তাবনা:</strong> ১৯৭৬ সালের <strong>৪২তম সংশোধনীতে</strong> সমাজতান্ত্রিক, ধর্মনিরপেক্ষ ও সংহতি শব্দ তিনটি যুক্ত হয়।</li>
-            <li><strong>মৌলিক অধিকার:</strong> ধারা ১৭ (অস্পৃশ্যতা দূরীকরণ), <strong>ধারা ২১ক</strong> (শিক্ষার অধিকার, ৮৬তম সংশোধনী), <strong>ধারা ৩২</strong> (সাংবিধানিক প্রতিবিধান — ৫টি লেখ)। হাইকোর্টের লেখ: <strong>ধারা ২২৬</strong>।</li>
-            <li><strong>নির্দেশমূলক নীতি ও কর্তব্য:</strong> ধারা ৪০ (গ্রাম পঞ্চায়েত), ধারা ৪৪ (অভিন্ন দেওয়ানি বিধি)। মৌলিক কর্তব্য (<strong>ধারা ৫১ক</strong>) সরণ সিং কমিটির সুপারিশে যুক্ত হয়।</li>
-            <li><strong>প্রধান সংশোধনী:</strong> ৫২তম (দলত্যাগ বিরোধী আইন), ৬১তম (ভোটের বয়স ২১→১৮), ৭৩তম/৭৪তম (পঞ্চায়েত ও পুরসভা), ১০১তম (GST, ১ জুলাই ২০১৭)।</li>
+            <li><strong>গণপরিষদ:</strong> ক্যাবিনেট মিশন (১৯৪৬) দ্বারা গঠিত। প্রথম সভাপতি (অস্থায়ী): সচ্চিদানন্দ সিনহা; স্থায়ী: <strong>ড. রাজেন্দ্র প্রসাদ</strong>। খসড়া কমিটির চেয়ারম্যান: <strong>ড. বি. আর. আম্বেদকর</strong>। গৃহীত: ২৬ নভেম্বর ১৯৪৯; কার্যকর: ২৬ জানুয়ারি ১৯৫০।</li>
+            <li><strong>ধার করা বৈশিষ্ট্য:</strong> ব্রিটেন (সংসদীয় ব্যবস্থা, একক নাগরিকত্ব), আমেরিকা (মৌলিক অধিকার, বিচার বিভাগীয় পর্যালোচনা), আয়ারল্যান্ড (DPSP), কানাডা (শক্তিশালী কেন্দ্র), অস্ট্রেলিয়া (যুগ্ম তালিকা, যৌথ অধিবেশন), সোভিয়েত (মৌলিক কর্তব্য), দক্ষিণ আফ্রিকা (সংশোধন)।</li>
+            <li><strong>গুরুত্বপূর্ণ তফসিল:</strong> ৭ম (তিনটি তালিকা), ৮ম (<strong>২২টি ভাষা</strong>), ১০ম (দলত্যাগ বিরোধী আইন), ১১শ (পঞ্চায়েত), ১২শ (পুরসভা)।</li>
           </ul>`
         },
         {
-          heading: "2. Parliament, Panchayati Raj & Indian Economy",
-          heading_bn: "২. সংসদ, পঞ্চায়েতি রাজ ও ভারতীয় অর্থনীতি",
+          heading: "2. Fundamental Rights, DPSP, Duties & Writs",
+          heading_bn: "২. মৌলিক অধিকার, নির্দেশমূলক নীতি, কর্তব্য ও লেখ (Writs)",
+          body: `<table class="pattern-table">
+            <thead><tr><th>Article</th><th>Subject / Exam Fact</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Art. 14 / 17 / 18</strong></td><td>Equality before law / Abolition of Untouchability / Abolition of Titles.</td></tr>
+              <tr><td><strong>Art. 21 / 21A</strong></td><td>Life &amp; Personal Liberty / <strong>Right to Education (6–14 yrs)</strong>, 86th Amend 2002.</td></tr>
+              <tr><td><strong>Art. 24</strong></td><td>Prohibition of child labour below 14 years.</td></tr>
+              <tr><td><strong>Art. 32 / 226</strong></td><td>Constitutional Remedies (SC Writs — <em>Heart &amp; Soul</em>) / High Court Writs.</td></tr>
+              <tr><td><strong>Art. 40 / 44 / 50</strong></td><td>Village Panchayats / Uniform Civil Code / Separation of Judiciary &amp; Executive.</td></tr>
+              <tr><td><strong>Art. 51A</strong></td><td><strong>11 Fundamental Duties</strong> (Swaran Singh Committee, 42nd Amend 1976).</td></tr>
+            </tbody>
+          </table>
+          <p><strong>5 Writs:</strong> <em>Habeas Corpus</em> (produce the body), <em>Mandamus</em> (we command), <em>Prohibition</em>, <em>Certiorari</em>, <em>Quo Warranto</em> (by what authority).</p>`,
+          body_bn: `<table class="pattern-table">
+            <thead><tr><th>ধারা</th><th>বিষয়বস্তু</th></tr></thead>
+            <tbody>
+              <tr><td><strong>১৪ / ১৭ / ১৮</strong></td><td>আইনের দৃষ্টিতে সাম্য / অস্পৃশ্যতা দূরীকরণ / উপাধি বিলোপ।</td></tr>
+              <tr><td><strong>২১ / ২১ক</strong></td><td>জীবনের অধিকার / <strong>শিক্ষার অধিকার (৬–১৪ বছর)</strong>, ৮৬তম সংশোধনী ২০০২।</td></tr>
+              <tr><td><strong>২৪</strong></td><td>১৪ বছরের কম বয়সী শিশুশ্রম নিষিদ্ধ।</td></tr>
+              <tr><td><strong>৩২ / ২২৬</strong></td><td>সুপ্রিম কোর্টের লেখ জারি (<em>হৃদয় ও আত্মা</em>) / হাইকোর্টের লেখ জারি।</td></tr>
+              <tr><td><strong>৪০ / ৪৪ / ৫০</strong></td><td>গ্রাম পঞ্চায়েত / অভিন্ন দেওয়ানি বিধি / বিচার ও শাসনবিভাগ পৃথকীকরণ।</td></tr>
+              <tr><td><strong>৫১ক</strong></td><td><strong>১১টি মৌলিক কর্তব্য</strong> (সরণ সিং কমিটি, ৪২তম সংশোধনী ১৯৭৬)।</td></tr>
+            </tbody>
+          </table>`
+        },
+        {
+          heading: "3. Parliament, Executive, Panchayati Raj & Key Amendments",
+          heading_bn: "৩. সংসদ, রাষ্ট্রপতি, পঞ্চায়েতি রাজ ও প্রধান সংশোধনী",
           body: `<ul>
-            <li><strong>Parliament &amp; Executive:</strong> Money Bill = <strong>Art. 110</strong> (Lok Sabha Speaker decides). Joint Sitting = <strong>Art. 108</strong> (Speaker presides). Ordinance = President <strong>Art. 123</strong> / Governor <strong>Art. 213</strong>.</li>
-            <li><strong>Constitutional Bodies:</strong> Finance Commission (<strong>Art. 280</strong>), UPSC/SPSC (Art. 315), Election Commission (<strong>Art. 324</strong>), CAG (Art. 148).</li>
-            <li><strong>Panchayati Raj:</strong> First in Nagaur, Rajasthan (2 Oct 1959). West Bengal reserves <strong>50% seats for women</strong> in Panchayats.</li>
-            <li><strong>Economy:</strong> 2nd Plan = <strong>P.C. Mahalanobis Model</strong>. RBI est. 1 April 1935, nationalized <strong>1 Jan 1949</strong>. NABARD est. 12 July 1982 (Sivaraman Committee). NITI Aayog: 1 Jan 2015.</li>
+            <li><strong>Minimum Ages:</strong> Panchayat = <strong>21</strong> | Lok Sabha = <strong>25</strong> | Rajya Sabha = <strong>30</strong> | President / Governor = <strong>35</strong>.</li>
+            <li><strong>Key Articles:</strong> Money Bill = <strong>Art. 110</strong> (Lok Sabha Speaker decides); Joint Sitting = <strong>Art. 108</strong> (Speaker presides); Ordinance = President <strong>Art. 123</strong> / Governor <strong>Art. 213</strong>; Emergencies = <strong>352</strong> (National), <strong>356</strong> (State), <strong>360</strong> (Financial).</li>
+            <li><strong>Constitutional Bodies:</strong> Election Commission (<strong>Art. 324</strong>), Finance Commission (<strong>Art. 280</strong>, 5 yrs), UPSC/WBPSC (<strong>Art. 315</strong>), CAG (<strong>Art. 148</strong>), Attorney General (Art. 76).</li>
+            <li><strong>Panchayati Raj:</strong> Balwant Rai Mehta Committee (1957); first introduced in <strong>Nagaur, Rajasthan (2 Oct 1959)</strong>. 73rd Amend (1992) gave constitutional status (3-tier). West Bengal reserves <strong>50% seats for women</strong>.</li>
+            <li><strong>Must-Know Amendments:</strong> 42nd (1976 — <em>Mini Constitution</em>), 44th (1978 — Right to Property → Art. 300A), 52nd (1985 — Anti-Defection), 61st (1988 — Voting age 21→18), 86th (2002 — Art. 21A), <strong>101st (GST, 1 July 2017)</strong>.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>সংসদ ও শাসনবিভাগ:</strong> অর্থবিল = <strong>ধারা ১১০</strong> (লোকসভার স্পিকার নির্ধারণ করেন)। যৌথ অধিবেশন = <strong>ধারা ১০৮</strong>। অধ্যাদেশ = রাষ্ট্রপতি (১২৩) / রাজ্যপাল (২১৩)।</li>
-            <li><strong>সাংবিধানিক সংস্থা:</strong> অর্থ কমিশন (<strong>ধারা ২৮০</strong>), UPSC/WBPSC (৩১৫), নির্বাচন কমিশন (<strong>৩২৪</strong>), CAG (১৪৮)।</li>
-            <li><strong>পঞ্চায়েতি রাজ:</strong> ১৯৫৯ সালের ২ অক্টোবর রাজস্থানের নাগৌরে শুরু। পশ্চিমবঙ্গে পঞ্চায়েতে মহিলাদের <strong>৫০% আসন সংরক্ষিত</strong>।</li>
-            <li><strong>অর্থনীতি:</strong> ২য় পরিকল্পনা = <strong>মহলানবিশ মডেল</strong>। RBI প্রতিষ্ঠা ১৯৩৫, জাতীয়করণ <strong>১ জানুয়ারি ১৯৪৯</strong>। NABARD (১৯৮২, শিবরামন কমিটি)। নীতি আয়োগ (২০১৫)।</li>
+            <li><strong>ন্যূনতম বয়স:</strong> পঞ্চায়েত = ২১ | লোকসভা = ২৫ | রাজ্যসভা = ৩০ | রাষ্ট্রপতি / রাজ্যপাল = ৩৫ বছর।</li>
+            <li><strong>গুরুত্বপূর্ণ ধারা:</strong> অর্থবিল = ১১০ | যৌথ অধিবেশন = ১০৮ | অধ্যাদেশ = রাষ্ট্রপতি (১২৩), রাজ্যপাল (২১৩) | জরুরি অবস্থা = ৩৫২ (জাতীয়), ৩৫৬ (রাষ্ট্রপতি শাসন), ৩৬০ (আর্থিক)।</li>
+            <li><strong>সাংবিধানিক সংস্থা:</strong> নির্বাচন কমিশন (৩২৪), অর্থ কমিশন (২৮০), UPSC/WBPSC (৩১৫), CAG (১৪৮)।</li>
+            <li><strong>পঞ্চায়েতি রাজ:</strong> ১৯৫৯ সালের ২ অক্টোবর রাজস্থানের নাগৌরে শুরু। পশ্চিমবঙ্গে মহিলাদের জন্য <strong>৫০% আসন সংরক্ষিত</strong>।</li>
+            <li><strong>প্রধান সংশোধনী:</strong> ৪২তম (মিনি সংবিধান), ৪৪তম (সম্পত্তির অধিকার → ৩০০ক), ৫২তম (দলত্যাগ বিরোধী), ৬১তম (ভোটের বয়স ২১→১৮), ১০১তম (GST, ১ জুলাই ২০১৭)।</li>
+          </ul>`
+        },
+        {
+          heading: "4. Indian Economy: Five-Year Plans, RBI, Banking & Taxes",
+          heading_bn: "৪. ভারতীয় অর্থনীতি: পঞ্চবার্ষিকী পরিকল্পনা, RBI ও কর ব্যবস্থা",
+          body: `<ul>
+            <li><strong>Plans &amp; NITI Aayog:</strong> 1st Plan (1951–56, Harrod-Domar, Agriculture); 2nd Plan (1956–61, <strong>P.C. Mahalanobis</strong>, Heavy Industries); 5th Plan (<em>Garibi Hatao</em>). <strong>NITI Aayog</strong> replaced Planning Commission on <strong>1 Jan 2015</strong> (Chair: PM).</li>
+            <li><strong>RBI &amp; Banking:</strong> Est. <strong>1 April 1935</strong> (Hilton Young Commission); Nationalized: <strong>1 Jan 1949</strong>. 14 Banks nationalized: 19 July 1969. <strong>NABARD</strong>: 12 July 1982 (Sivaraman Committee, HQ Mumbai). <strong>SIDBI</strong>: 1990 (HQ Lucknow). <strong>SEBI</strong>: statutory 1992.</li>
+            <li><strong>Monetary Policy:</strong> <em>Repo Rate</em> (RBI lends to banks), <em>Reverse Repo</em>, <em>CRR</em> (cash kept with RBI), <em>SLR</em> (liquid assets kept by banks).</li>
+            <li><strong>Taxation &amp; Revolutions:</strong> Direct (Income, Corporate Tax) vs Indirect (<strong>GST</strong>, Customs). Green = Wheat/Rice; White = Milk; Blue = Fish; Yellow = Oilseeds.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>পরিকল্পনা ও নীতি আয়োগ:</strong> ১ম (কৃষি, হ্যারড-ডোমার), ২য় (ভারী শিল্প, <strong>মহলানবিশ মডেল</strong>), ৫ম (গরিবী হটাও)। <strong>নীতি আয়োগ</strong> চালু: ১ জানুয়ারি ২০১৫ (সভাপতি: প্রধানমন্ত্রী)।</li>
+            <li><strong>RBI ও ব্যাঙ্কিং:</strong> RBI প্রতিষ্ঠা: ১ এপ্রিল ১৯৩৫; জাতীয়করণ: <strong>১ জানুয়ারি ১৯৪৯</strong>। NABARD: ১২ জুলাই ১৯৮২ (শিবরামন কমিটি)। SIDBI: লখনউ। SEBI: ১৯৯২।</li>
+            <li><strong>মুদ্রানীতি:</strong> রেপো রেট (RBI ব্যাঙ্ককে ঋণ দেয়), রিভার্স রেপো, CRR, SLR।</li>
+            <li><strong>কর ও বিপ্লব:</strong> প্রত্যক্ষ কর (আয়কর, কর্পোরেট কর); পরোক্ষ কর (GST)। সবুজ = গম/চাল; শ্বেত = দুধ; নীল = মাছ; হলুদ = তৈলবীজ।</li>
           </ul>`
         }
       ]
     },
+
+    // ==================== 4. SCIENCE & EVS ====================
     {
       id: "Science",
       title: "General Science, Nutrition & Environment",
@@ -203,35 +351,87 @@ window.WBPSC_STUDY = {
       examTag: "Food SI • ICDS • Clerkship • WBCS",
       sections: [
         {
-          heading: "1. Physics & Chemistry Essentials",
-          heading_bn: "১. ভৌতবিজ্ঞান ও রসায়ন",
+          heading: "1. Physics: Units, Instruments, Optics & Sound",
+          heading_bn: "১. ভৌতবিজ্ঞান: একক, যন্ত্র, আলো ও শব্দ",
           body: `<ul>
-            <li><strong>Optics:</strong> Rear-view mirror = <strong>Convex</strong>; Dentist/Headlight = <strong>Concave</strong>. Optical fibre &amp; diamond sparkle = <strong>Total Internal Reflection</strong>. Myopia = Concave lens; Hypermetropia = Convex lens.</li>
-            <li><strong>Chemicals &amp; Alloys:</strong> Baking Soda = $NaHCO_3$; Washing Soda = $Na_2CO_3 \\cdot 10H_2O$; Laughing Gas = $N_2O$; Bleaching Powder = $CaOCl_2$. <strong>Brass</strong> = Cu+Zn; <strong>Bronze</strong> = Cu+Sn; <strong>Solder</strong> = Pb+Sn.</li>
-            <li><strong>Units:</strong> Frequency = Hertz; Resistance = Ohm; Ozone thickness = <strong>Dobson Unit</strong>; Blood pressure = Sphygmomanometer.</li>
+            <li><strong>SI Units:</strong> Force (Newton), Work/Energy (Joule), Power (Watt), Pressure (Pascal), Frequency (Hertz), Resistance (Ohm), Charge (Coulomb), Ozone thickness (<strong>Dobson Unit</strong>).</li>
+            <li><strong>Instruments:</strong> Barometer (air pressure), Hygrometer (humidity), Anemometer (wind speed), Lactometer (milk purity), Seismograph (earthquakes), Sphygmomanometer (blood pressure).</li>
+            <li><strong>Optics &amp; Eye Defects:</strong> Rear-view mirror = <strong>Convex</strong>; Dentist/Headlight = <strong>Concave</strong>. Optical fibre, mirage &amp; diamond sparkle = <strong>Total Internal Reflection</strong>. Blue sky = Rayleigh scattering. Myopia = <strong>Concave lens</strong>; Hypermetropia = <strong>Convex lens</strong>.</li>
+            <li><strong>Sound &amp; Electricity:</strong> Sound travels fastest in <strong>solids</strong>, cannot travel in <strong>vacuum</strong>. Audible: <strong>20 Hz–20,000 Hz</strong>. Fuse wire = high resistance, <strong>low melting point</strong> (Sn+Pb). Bulb filament = <strong>Tungsten</strong>.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>আলোকবিজ্ঞান:</strong> রিয়ার-ভিউ দর্পণ = <strong>উত্তল</strong>; ডেন্টিস্ট/হেডলাইট = <strong>অবতল</strong>। অপটিক্যাল ফাইবার = <strong>অভ্যন্তরীণ পূর্ণ প্রতিফলন</strong>। মায়োপিয়া = অবতল লেন্স; হাইপারমেট্রোপিয়া = উত্তল লেন্স।</li>
-            <li><strong>রাসায়নিক ও সংকর ধাতু:</strong> বেকিং সোডা = $NaHCO_3$; লাফিং গ্যাস = $N_2O$; ব্লিচিং পাউডার = $CaOCl_2$। <strong>পিতল</strong> = তামা+দস্তা; <strong>ব্রোঞ্জ</strong> = তামা+টিন; <strong>রাংঝাল</strong> = সিসা+টিন।</li>
-            <li><strong>একক ও যন্ত্র:</strong> কম্পাঙ্ক = হার্জ; রোধ = ওহম; ওজোন স্তর = <strong>ডবসন একক</strong>; রক্তচাপ = স্ফিগমোম্যানোমিটার।</li>
+            <li><strong>একক:</strong> বল (নিউটন), কার্য/শক্তি (জুল), ক্ষমতা (ওয়াট), চাপ (প্যাসকেল), কম্পাঙ্ক (হার্জ), রোধ (ওহম), ওজোন স্তর (<strong>ডবসন একক</strong>)।</li>
+            <li><strong>যন্ত্র:</strong> ব্যারোমিটার (বায়ুচাপ), হাইগ্রোমিটার (আর্দ্রতা), অ্যানিমোমিটার (বায়ুবেগ), ল্যাকটোমিটার (দুধের বিশুদ্ধতা), স্ফিগমোম্যানোমিটার (রক্তচাপ)।</li>
+            <li><strong>আলো ও চোখ:</strong> রিয়ার-ভিউ = <strong>উত্তল দর্পণ</strong>; ডেন্টিস্ট/হেডলাইট = <strong>অবতল</strong>। অপটিক্যাল ফাইবার ও হীরের উজ্জ্বলতা = <strong>অভ্যন্তরীণ পূর্ণ প্রতিফলন</strong>। মায়োপিয়া = <strong>অবতল লেন্স</strong>; হাইপারমেট্রোপিয়া = <strong>উত্তল লেন্স</strong>।</li>
+            <li><strong>শব্দ ও তড়িৎ:</strong> শব্দ শূন্যস্থানে চলে না; শ্রাব্য সীমা <strong>২০–২০,০০০ হার্জ</strong>। ফিউজ তারের গলনাঙ্ক কম; বাল্বের ফিলামেন্ট = <strong>টাংস্টেন</strong>।</li>
           </ul>`
         },
         {
-          heading: "2. Biology, Vitamins, Diseases & EVS",
-          heading_bn: "২. জীববিজ্ঞান, ভিটামিন, রোগ ও পরিবেশ",
+          heading: "2. Chemistry: Common Names, Acids & Alloys",
+          heading_bn: "২. রসায়ন: সাধারণ নাম, অ্যাসিড ও সংকর ধাতু",
           body: `<ul>
-            <li><strong>Blood &amp; Cell:</strong> Universal Donor = <strong>O-</strong>; Recipient = <strong>AB+</strong>. Mitochondria = Powerhouse; Lysosome = Suicidal bag.</li>
-            <li><strong>Vitamins:</strong> A (Night blindness), B1 (Beriberi), <strong>B12 (Cobalt, Pernicious Anaemia)</strong>, <strong>C (Scurvy)</strong>, D (Rickets), K (Blood clotting).</li>
-            <li><strong>Diseases &amp; Pollution:</strong> Typhoid = Widal test; Kala-azar = Sandfly; Malaria = Female Anopheles. <strong>Minamata</strong> = Mercury; <strong>Itai-Itai</strong> = Cadmium; Blue Baby = Nitrates. Montreal Protocol (1987) = Ozone; Environment Day = 5 June.</li>
+            <li><strong>Formulas:</strong> Baking Soda ($NaHCO_3$), Washing Soda ($Na_2CO_3 \\cdot 10H_2O$), Bleaching Powder ($CaOCl_2$), Plaster of Paris ($CaSO_4 \\cdot \\frac{1}{2}H_2O$, from Gypsum), Laughing Gas ($N_2O$), Dry Ice (solid $CO_2$), Marsh Gas / CNG / Biogas ($CH_4$), LPG (Butane + Propane).</li>
+            <li><strong>Natural Acids:</strong> Vinegar (Acetic), Lemon (Citric), Curd (Lactic), Tamarind (Tartaric), Ant sting (Formic), Tomato (Oxalic).</li>
+            <li><strong>Alloys &amp; Metals:</strong> <strong>Brass</strong> (Cu+Zn), <strong>Bronze</strong> (Cu+Sn), <strong>Solder</strong> (Pb+Sn), Stainless Steel (Fe+Cr+Ni). Liquid metal = <strong>Mercury</strong>; Liquid non-metal = <strong>Bromine</strong>. Galvanization = coating iron with <strong>Zinc</strong>.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>রক্ত ও কোষ:</strong> সর্বজনীন দাতা = <strong>O-</strong>; গ্রহীতা = <strong>AB+</strong>। মাইটোকন্ড্রিয়া = শক্তিঘর; লাইসোজোম = আত্মঘাতী থলি।</li>
-            <li><strong>ভিটামিন:</strong> A (রাতকানা), B1 (বেরিবেরি), <strong>B12 (কোবাল্ট, অ্যানিমিয়া)</strong>, <strong>C (স্কার্ভি)</strong>, D (রিকেট), K (রক্ত তঞ্চন)।</li>
-            <li><strong>রোগ ও দূষণ:</strong> টাইফয়েড = ওয়াইডাল টেস্ট; কালাজ্বর = বালুমাছি। <strong>মিনামাটা</strong> = পারদ; <strong>ইটাই-ইটাই</strong> = ক্যাডমিয়াম; ব্লু বেবি = নাইট্রেট। মন্ট্রিল প্রোটোকল (১৯৮৭) = ওজোন সুরক্ষা; পরিবেশ দিবস = ৫ জুন।</li>
+            <li><strong>সংকেত:</strong> বেকিং সোডা ($NaHCO_3$), ওয়াশিং সোডা ($Na_2CO_3 \\cdot 10H_2O$), ব্লিচিং পাউডার ($CaOCl_2$), লাফিং গ্যাস ($N_2O$), ড্রাই আইস (কঠিন $CO_2$), CNG/বায়োগ্যাস ($CH_4$), LPG (বিউটেন + প্রোপেন)।</li>
+            <li><strong>প্রাকৃতিক অ্যাসিড:</strong> ভিনিগার (অ্যাসিটিক), লেবু (সাইট্রিক), দই (ল্যাকটিক), তেঁতুল (টারটারিক), পিঁপড়ের হুল (ফর্মিক)।</li>
+            <li><strong>সংকর ধাতু:</strong> <strong>পিতল</strong> (Cu+Zn), <strong>ব্রোঞ্জ</strong> (Cu+Sn), <strong>রাংঝাল</strong> (Pb+Sn)। তরল ধাতু = পারদ; তরল অধাতু = ব্রোমিন। গ্যালভানাইজেশন = লোহায় দস্তার প্রলেপ।</li>
+          </ul>`
+        },
+        {
+          heading: "3. Biology: Cell, Blood, Vitamins & Hormones",
+          heading_bn: "৩. জীববিজ্ঞান: কোষ, রক্ত, ভিটামিন ও হরমোন",
+          body: `<table class="pattern-table">
+            <thead><tr><th>Vitamin</th><th>Chemical Name</th><th>Deficiency Disease</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Vit A</strong></td><td>Retinol</td><td>Night Blindness, Xerophthalmia</td></tr>
+              <tr><td><strong>Vit B1</strong></td><td>Thiamine</td><td>Beriberi</td></tr>
+              <tr><td><strong>Vit B12</strong></td><td>Cyanocobalamin (<strong>Cobalt</strong>)</td><td>Pernicious Anaemia</td></tr>
+              <tr><td><strong>Vit C</strong></td><td>Ascorbic Acid</td><td>Scurvy (bleeding gums)</td></tr>
+              <tr><td><strong>Vit D</strong></td><td>Calciferol (sunlight)</td><td>Rickets (kids), Osteomalacia</td></tr>
+              <tr><td><strong>Vit E / K</strong></td><td>Tocopherol / Phylloquinone</td><td>Infertility / Delayed blood clotting</td></tr>
+            </tbody>
+          </table>
+          <ul>
+            <li><strong>Cell &amp; Blood:</strong> Mitochondria (Powerhouse), Ribosome (Protein factory), Lysosome (Suicidal bag). Blood pH: <strong>7.4</strong>; Normal BP: <strong>120/80 mmHg</strong>; Universal Donor: <strong>O-</strong>; Recipient: <strong>AB+</strong>.</li>
+            <li><strong>Hormones:</strong> Pituitary (Master gland), Thyroid (Thyroxine — Iodine → Goitre), Pancreas (<strong>Insulin</strong> → Diabetes), Plant <strong>Gibberellin</strong> (breaks seed dormancy).</li>
+          </ul>`,
+          body_bn: `<table class="pattern-table">
+            <thead><tr><th>ভিটামিন</th><th>রাসায়নিক নাম</th><th>অভাবজনিত রোগ</th></tr></thead>
+            <tbody>
+              <tr><td><strong>A</strong></td><td>রেটিনল</td><td>রাতকানা, জেরপথ্যালমিয়া</td></tr>
+              <tr><td><strong>B1</strong></td><td>থিয়ামিন</td><td>বেরিবেরি</td></tr>
+              <tr><td><strong>B12</strong></td><td>সায়ানোকোবালামিন (<strong>কোবাল্ট</strong>)</td><td>পারনিসিয়াস অ্যানিমিয়া</td></tr>
+              <tr><td><strong>C</strong></td><td>অ্যাসকরবিক অ্যাসিড</td><td>স্কার্ভি</td></tr>
+              <tr><td><strong>D</strong></td><td>ক্যালসিফেরল</td><td>রিকেট, অস্টিওম্যালেশিয়া</td></tr>
+              <tr><td><strong>E / K</strong></td><td>টোকোফেরল / ফাইলোকুইনোন</td><td>বন্ধ্যাত্ব / রক্ত তঞ্চনে বিলম্ব</td></tr>
+            </tbody>
+          </table>
+          <ul>
+            <li><strong>কোষ ও রক্ত:</strong> মাইটোকন্ড্রিয়া (শক্তিঘর), লাইসোজোম (আত্মঘাতী থলি)। রক্তের pH <strong>৭.৪</strong>; সর্বজনীন দাতা <strong>O-</strong>; গ্রহীতা <strong>AB+</strong>।</li>
+            <li><strong>হরমোন:</strong> ইনসুলিন (অগ্ন্যাশয় — ডায়াবেটিস), থাইরক্সিন (আয়োডিন — গলগণ্ড), জিব্বেরেলিন (বীজের সুপ্তাবস্থা ভঙ্গ করে)।</li>
+          </ul>`
+        },
+        {
+          heading: "4. Diseases, Pollution & Environment Protocols",
+          heading_bn: "৪. রোগব্যাধি, দূষণ ও পরিবেশ সংক্রান্ত চুক্তি",
+          body: `<ul>
+            <li><strong>Diseases:</strong> <em>Bacterial:</em> TB (BCG), Typhoid (Widal test), Cholera. <em>Viral:</em> HIV/AIDS (ELISA test), Dengue (Aedes). <em>Protozoan:</em> Malaria (female Anopheles, Quinine from Cinchona), <strong>Kala-azar</strong> (Sandfly).</li>
+            <li><strong>Pollution Diseases:</strong> <strong>Minamata</strong> (Mercury), <strong>Itai-Itai</strong> (Cadmium), <strong>Blue Baby Syndrome</strong> (Nitrates), Arsenicosis (groundwater Arsenic in WB). Acid rain: $SO_2$ &amp; $NO_2$.</li>
+            <li><strong>Acts &amp; Days:</strong> Wildlife Act (1972), Project Tiger (1973), Chipko Movement (1973), <strong>Montreal Protocol (1987 — Ozone)</strong>. Environment Day (5 June), Earth Day (22 Apr), Ozone Day (16 Sep), Biodiversity Day (22 May).</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>রোগ:</strong> যক্ষ্মা (BCG), টাইফয়েড (ওয়াইডাল টেস্ট), AIDS (ELISA), ম্যালেরিয়া (স্ত্রী অ্যানোফিলিস), <strong>কালাজ্বর</strong> (বালুমাছি)।</li>
+            <li><strong>দূষণজনিত রোগ:</strong> <strong>মিনামাটা</strong> (পারদ), <strong>ইটাই-ইটাই</strong> (ক্যাডমিয়াম), <strong>ব্লু বেবি সিন্ড্রোম</strong> (নাইট্রেট)। অ্যাসিড বৃষ্টি: $SO_2$ ও $NO_2$।</li>
+            <li><strong>আইন ও দিবস:</strong> বন্যপ্রাণ আইন (১৯৭২), প্রজেক্ট টাইগার (১৯৭৩), চিপকো আন্দোলন (১৯৭৩), <strong>মন্ট্রিল প্রোটোকল (১৯৮৭ — ওজোন)</strong>। পরিবেশ দিবস (৫ জুন), বসুন্ধরা দিবস (২২ এপ্রিল), ওজোন দিবস (১৬ সেপ্টেম্বর)।</li>
           </ul>`
         }
       ]
     },
+
+    // ==================== 5. WB SCHEMES & STATIC GK ====================
     {
       id: "WB_GK",
       title: "West Bengal Schemes & Static GK",
@@ -239,43 +439,57 @@ window.WBPSC_STUDY = {
       examTag: "All WBPSC Exams + ICDS + Panchayat",
       sections: [
         {
-          heading: "1. Flagship West Bengal Welfare Schemes",
+          heading: "1. West Bengal Flagship Government Schemes",
           heading_bn: "১. পশ্চিমবঙ্গ সরকারের প্রধান প্রকল্পসমূহ",
-          body: `<ul>
-            <li><strong>Kanyashree (2013):</strong> K2 = ₹25,000 at age 18; UN Public Service Award (2017).</li>
-            <li><strong>Sabooj Sathi (2015):</strong> Free bicycles for Classes IX–XII.</li>
-            <li><strong>Swasthya Sathi (2016):</strong> ₹5 Lakh/year cashless health cover; card in eldest female member's name.</li>
-            <li><strong>Rupashree (2018):</strong> ₹25,000 one-time grant for adult daughter's marriage.</li>
-            <li><strong>WB Student Credit Card (2021):</strong> Up to ₹10 Lakhs loan at 4% simple interest.</li>
-            <li><strong>Taruner Swapna (2021):</strong> ₹10,000 DBT for Class XII tablets/smartphones.</li>
-            <li><strong>BHARSHA Scheme (Notified Dec 2026, rollout Jan 2027):</strong> Youth financial assistance — ₹1,500/mo (Madhyamik/HS/UG) and ₹2,000/mo (Graduates/ITI) for up to 5 years.</li>
-          </ul>`,
-          body_bn: `<ul>
-            <li><strong>কন্যাশ্রী (২০১৩):</strong> ১৮ বছরে ২৫,০০০ টাকা (K2); ২০১৭ সালে রাষ্ট্রসংঘের পুরস্কার লাভ।</li>
-            <li><strong>সবুজ সাথী (২০১৫):</strong> নবম থেকে দ্বাদশ শ্রেণির ছাত্রছাত্রীদের বিনামূল্যে সাইকেল।</li>
-            <li><strong>স্বাস্থ্য সাথী (২০১৬):</strong> বার্ষিক ৫ লক্ষ টাকার স্বাস্থ্যবিমা; পরিবারের বয়োজ্যেষ্ঠ মহিলার নামে কার্ড।</li>
-            <li><strong>রূপশ্রী (২০১৮):</strong> ১৮+ কন্যার বিবাহে এককালীন ২৫,০০০ টাকা।</li>
-            <li><strong>স্টুডেন্ট ক্রেডিট কার্ড (২০২১):</strong> ৪% সরল সুদে সর্বোচ্চ ১০ লক্ষ টাকা ঋণ।</li>
-            <li><strong>তরুণের স্বপ্ন (২০২১):</strong> দ্বাদশ শ্রেণির ছাত্রছাত্রীদের ট্যাব/স্মার্টফোনের জন্য ১০,০০০ টাকা।</li>
-            <li><strong>ভরসা প্রকল্প (BHARSHA — ডিসেম্বর ২০২৬ বিজ্ঞপ্তি):</strong> শিক্ষিত বেকার যুবকদের ₹১,৫০০/মাস (মাধ্যমিক/HS/UG) এবং ₹২,০০০/মাস (স্নাতক/ITI) সহায়তা।</li>
-          </ul>`
+          body: `<table class="pattern-table">
+            <thead><tr><th>Scheme</th><th>Year</th><th>Key Benefit / Exam Fact</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Kanyashree Prakalpa</strong></td><td>2013</td><td>K2 = <strong>₹25,000</strong> at age 18 (unmarried &amp; studying). Won <strong>UN Public Service Award (2017)</strong>.</td></tr>
+              <tr><td><strong>Yuvasree / Shishu Sathi</strong></td><td>2013</td><td>Yuvasree: ₹1,500/mo employment assistance. Shishu Sathi: free child heart surgery.</td></tr>
+              <tr><td><strong>Sabooj Sathi</strong></td><td>2015</td><td>Free bicycles to students of <strong>Classes IX–XII</strong>.</td></tr>
+              <tr><td><strong>Swasthya Sathi</strong></td><td>2016</td><td><strong>₹5 Lakh/year</strong> cashless cover; smart card in <strong>eldest female member's name</strong>.</td></tr>
+              <tr><td><strong>Rupashree Prakalpa</strong></td><td>2018</td><td><strong>₹25,000</strong> one-time marriage grant for adult girls (18+).</td></tr>
+              <tr><td><strong>Krishak Bandhu</strong></td><td>2019</td><td>Up to <strong>₹10,000/yr</strong> assistance + ₹2 Lakh death benefit for farmers.</td></tr>
+              <tr><td><strong>Student Credit Card</strong></td><td>2021</td><td>Education loan up to <strong>₹10 Lakhs</strong> at <strong>4% simple interest</strong>.</td></tr>
+              <tr><td><strong>Taruner Swapna</strong></td><td>2021</td><td><strong>₹10,000</strong> DBT for Class XI/XII students (tablets/smartphones).</td></tr>
+              <tr><td><strong>BHARSHA (Yuva Shakti)</strong></td><td>2026–27</td><td><strong>₹1,500/mo</strong> (Madhyamik/HS/UG) &amp; <strong>₹2,000/mo</strong> (Graduates/ITI) for up to 5 years.</td></tr>
+            </tbody>
+          </table>`,
+          body_bn: `<table class="pattern-table">
+            <thead><tr><th>প্রকল্প</th><th>সাল</th><th>প্রধান সুবিধা</th></tr></thead>
+            <tbody>
+              <tr><td><strong>কন্যাশ্রী</strong></td><td>২০১৩</td><td>১৮ বছরে <strong>২৫,০০০ টাকা</strong>। ২০১৭ সালে রাষ্ট্রসংঘের জনসেবা পুরস্কার লাভ।</td></tr>
+              <tr><td><strong>যুবশ্রী / শিশু সাথী</strong></td><td>২০১৩</td><td>যুবশ্রী: মাসিক ১,৫০০ টাকা ভাতা। শিশু সাথী: শিশুদের বিনামূল্যে হার্ট সার্জারি।</td></tr>
+              <tr><td><strong>সবুজ সাথী</strong></td><td>২০১৫</td><td>নবম–দ্বাদশ শ্রেণির ছাত্রছাত্রীদের বিনামূল্যে সাইকেল।</td></tr>
+              <tr><td><strong>স্বাস্থ্য সাথী</strong></td><td>২০১৬</td><td>বার্ষিক <strong>৫ লক্ষ টাকা</strong> স্বাস্থ্যবিমা; পরিবারের বয়োজ্যেষ্ঠ মহিলার নামে কার্ড।</td></tr>
+              <tr><td><strong>রূপশ্রী</strong></td><td>২০১৮</td><td>প্রাপ্তবয়স্ক কন্যার বিবাহে এককালীন <strong>২৫,০০০ টাকা</strong>।</td></tr>
+              <tr><td><strong>কৃষক বন্ধু</strong></td><td>২০১৯</td><td>বার্ষিক সর্বোচ্চ <strong>১০,০০০ টাকা</strong> + ২ লক্ষ টাকা মৃত্যুজনিত সহায়তা।</td></tr>
+              <tr><td><strong>স্টুডেন্ট ক্রেডিট কার্ড</strong></td><td>২০২১</td><td><strong>৪% সরল সুদে</strong> সর্বোচ্চ <strong>১০ লক্ষ টাকা</strong> শিক্ষাঋণ।</td></tr>
+              <tr><td><strong>তরুণের স্বপ্ন</strong></td><td>২০২১</td><td>ট্যাব/স্মার্টফোন কেনার জন্য <strong>১০,০০০ টাকা</strong>।</td></tr>
+              <tr><td><strong>ভরসা (BHARSHA)</strong></td><td>২০২৬–২৭</td><td><strong>₹১,৫০০/মাস</strong> (মাধ্যমিক/HS/UG) ও <strong>₹২,০০০/মাস</strong> (স্নাতক/ITI)।</td></tr>
+            </tbody>
+          </table>`
         },
         {
-          heading: "2. GI Tags, UNESCO Sites & State Symbols",
-          heading_bn: "২. জিআই ট্যাগ, ইউনেস্কো সাইট ও রাজ্য প্রতীক",
+          heading: "2. GI Tags, UNESCO Sites, Firsts & Literature",
+          heading_bn: "২. জিআই ট্যাগ, ইউনেস্কো সাইট, প্রথম ও বাংলা সাহিত্য",
           body: `<ul>
-            <li><strong>GI Tags:</strong> Darjeeling Tea (2004, India's 1st), Banglar Rasogolla (2017), Bardhaman Mihidana &amp; Sitabhog, Purulia Chhau Mask, Bankura Baluchari &amp; Terracotta.</li>
-            <li><strong>UNESCO &amp; Ramsar:</strong> Sundarbans (1987), Darjeeling Himalayan Railway (1999), <strong>Santiniketan (2023)</strong>, <strong>Durga Puja (2021)</strong>. Ramsar: East Kolkata Wetlands (2002) &amp; Sundarban Wetland (2019).</li>
-            <li><strong>State Symbols:</strong> Animal: Fishing Cat; Bird: White-throated Kingfisher; Tree: Chatim; Flower: Shiuli.</li>
+            <li><strong>GI Tags of WB:</strong> <strong>Darjeeling Tea (2004 — 1st in India)</strong>, Banglar Rasogolla (2017), Bardhaman Mihidana &amp; Sitabhog, Purulia Chhau Mask, Bankura Baluchari &amp; Panchmura Terracotta, Gobindobhog &amp; Tulaipanji Rice, Joynagarer Moa.</li>
+            <li><strong>UNESCO &amp; Ramsar:</strong> Sundarbans NP (1987), Darjeeling Himalayan Railway (1999), <strong>Santiniketan (2023)</strong>; Intangible: <strong>Durga Puja in Kolkata (2021)</strong>. Ramsar: East Kolkata Wetlands (2002), Sundarban Wetland (2019).</li>
+            <li><strong>Firsts in WB:</strong> 1st CM: <strong>Dr. Prafulla Chandra Ghosh</strong>; 1st Railway in Eastern India: Howrah–Hooghly (1854); 1st Metro in India: Kolkata Metro (24 Oct 1984); 1st Nobel Laureate of Asia: Rabindranath Tagore (1913, <em>Gitanjali</em>).</li>
+            <li><strong>State Symbols:</strong> Animal: <em>Fishing Cat</em>; Bird: <em>White-throated Kingfisher</em>; Tree: <em>Chatim</em>; Flower: <em>Shiuli</em>.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>জিআই ট্যাগ:</strong> দার্জিলিং চা (২০০৪, ভারতের প্রথম), বাংলার রসগোল্লা (২০১৭), বর্ধমানের মিহিদানা ও সীতাভোগ, পুরুলিয়ার ছৌ মুখোশ, বাঁকুড়ার বালুচরী ও টেরাকোটা।</li>
-            <li><strong>ইউনেস্কো ও রামসার:</strong> সুন্দরবন (১৯৮৭), দার্জিলিং টয় ট্রেন (১৯৯৯), <strong>শান্তিনিকেতন (২০২৩)</strong>, <strong>দুর্গাপূজা (২০২১)</strong>। রামসার: পূর্ব কলকাতা জলাভূমি (২০০২) ও সুন্দরবন জলাভূমি (২০১৯)।</li>
+            <li><strong>জিআই ট্যাগ:</strong> <strong>দার্জিলিং চা (২০০৪ — ভারতের প্রথম)</strong>, বাংলার রসগোল্লা (২০১৭), মিহিদানা ও সীতাভোগ, পুরুলিয়ার ছৌ মুখোশ, বালুচরী ও পাঁচমুড়া টেরাকোটা, গোবিন্দভোগ চাল।</li>
+            <li><strong>ইউনেস্কো ও রামসার:</strong> সুন্দরবন (১৯৮৭), দার্জিলিং টয় ট্রেন (১৯৯৯), <strong>শান্তিনিকেতন (২০২৩)</strong>, <strong>দুর্গাপূজা (২০২১)</strong>। রামসার: পূর্ব কলকাতা (২০০২), সুন্দরবন (২০১৯)।</li>
+            <li><strong>পশ্চিমবঙ্গে প্রথম:</strong> ১ম মুখ্যমন্ত্রী: ড. প্রফুল্লচন্দ্র ঘোষ; পূর্ব ভারতের ১ম রেল: হাওড়া–হুগলি (১৮৫৪); ভারতের ১ম মেট্রো: কলকাতা (১৯৮৪); এশিয়ার ১ম নোবেল: রবীন্দ্রনাথ ঠাকুর (১৯১৩)।</li>
             <li><strong>রাজ্য প্রতীক:</strong> পশু: মেছো বিড়াল; পাখি: শ্বেতকণ্ঠ মাছরাঙা; গাছ: ছাতিম; ফুল: শিউলি।</li>
           </ul>`
         }
       ]
     },
+
+    // ==================== 6. ARITHMETIC ====================
     {
       id: "Arithmetic",
       title: "Arithmetic Shortcuts & Worked Examples",
@@ -283,25 +497,59 @@ window.WBPSC_STUDY = {
       examTag: "Food SI (50 Marks) • Clerkship (30) • Misc (50)",
       sections: [
         {
-          heading: "1. Core Formulas & Exam Shortcuts",
-          heading_bn: "১. প্রধান সূত্র ও শর্টকাট টেকনিক",
+          heading: "1. Number System, HCF/LCM, Ratio & Mixture",
+          heading_bn: "১. সংখ্যা তত্ত্ব, ল.সা.গু/গ.সা.গু, অনুপাত ও মিশ্রণ",
           body: `<ul>
-            <li><strong>Percentage (Price vs Consumption):</strong> If price rises by $R\\%$, reduce consumption by $\\frac{R}{100+R}\\times 100\\%$.<br><em>Example:</em> Sugar +25% → Reduce by $\\frac{25}{125}\\times 100 = 20\\%$.</li>
-            <li><strong>Same SP Profit &amp; Loss:</strong> Selling 2 items at the same SP (one +x%, one -x%) always gives a <strong>Net Loss of $(x/10)^2\\%$</strong>.<br><em>Example:</em> +20% and -20% → $(20/10)^2 = 4\\%$ loss.</li>
-            <li><strong>SI &amp; CI Tricks:</strong> SI Multiples: $\\frac{T_1}{T_2} = \\frac{n_1-1}{n_2-1}$. CI 2-Year Diff: $CI - SI = P\\left(\\frac{R}{100}\\right)^2$.</li>
-            <li><strong>Time &amp; Work (LCM Method):</strong> Total Work = LCM of days; Efficiency = Work / Days.</li>
-            <li><strong>Boats &amp; Streams:</strong> Boat $u = \\frac{D+U}{2}$, Stream $v = \\frac{D-U}{2}$.</li>
+            <li><strong>HCF × LCM Rule:</strong> Product of two numbers = HCF × LCM. Greatest number dividing $a,b,c$ leaving same remainder $r$ = $\\text{HCF}(a-r, b-r, c-r)$.</li>
+            <li><strong>Divisibility of 11:</strong> Difference between sum of odd-place and even-place digits = 0 or multiple of 11.</li>
+            <li><strong>Mixture Replacement:</strong> After $n$ replacements of $x$ litres from total $V$, remaining pure liquid = $V\\left(1 - \\frac{x}{V}\\right)^n$.</li>
+            <li><strong>Alligation Rule:</strong> $\\frac{\\text{Cheaper}}{\\text{Dearer}} = \\frac{\\text{Dearer Price} - \\text{Mean}}{\\text{Mean} - \\text{Cheaper Price}}$.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>শতকরা:</strong> দাম R% বাড়লে ব্যবহার কমাতে হবে = [R / (100 + R)] × 100%।<br><em>উদাহরণ:</em> চিনির দাম ২৫% বাড়লে ব্যবহার কমাতে হবে (২৫/১২৫) × ১০০ = ২০%।</li>
-            <li><strong>একই বিক্রয়মূল্যে লাভ-ক্ষতি:</strong> x% লাভ ও x% ক্ষতি হলে সর্বদা <strong>(x/10)²% ক্ষতি</strong> হয়।<br><em>উদাহরণ:</em> ২০% লাভ ও ২০% ক্ষতি → (২০/১০)² = ৪% ক্ষতি।</li>
-            <li><strong>সুদকষা:</strong> সরল সুদে T₁/T₂ = (n₁-1)/(n₂-1)। ২ বছরের CI - SI = P(R/100)²।</li>
-            <li><strong>সময় ও কার্য (ল.সা.গু পদ্ধতি):</strong> মোট কাজ = দিনগুলোর ল.সা.গু; দক্ষতা = মোট কাজ / দিন।</li>
-            <li><strong>নৌকা ও স্রোত:</strong> নৌকার বেগ = (D + U)/2, স্রোতের বেগ = (D - U)/2।</li>
+            <li><strong>ল.সা.গু × গ.সা.গু:</strong> দুটি সংখ্যার গুণফল = গ.সা.গু × ল.সা.গু। একই ভাগশেষ r রাখতে বৃহত্তম ভাজক = HCF(a-r, b-r, c-r)।</li>
+            <li><strong>১১ দ্বারা বিভাজ্যতা:</strong> বিজোড় ও জোড় স্থানের অঙ্কগুলোর যোগফলের পার্থক্য ০ বা ১১-এর গুণিতক।</li>
+            <li><strong>মিশ্রণ প্রতিস্থাপন:</strong> V লিটার থেকে n বার x লিটার তুলে জল ঢাললে অবশিষ্ট খাঁটি তরল = V × (1 - x/V)ⁿ।</li>
+            <li><strong>অ্যালিগেশন সূত্র:</strong> সস্তা ও দামি উপাদানের অনুপাত = (দামি − গড়) : (গড় − সস্তা)।</li>
+          </ul>`
+        },
+        {
+          heading: "2. Percentage, Profit & Loss, SI & CI Shortcuts",
+          heading_bn: "২. শতকরা, লাভ-ক্ষতি, সরল ও চক্রবৃদ্ধি সুদের শর্টকাট",
+          body: `<ul>
+            <li><strong>Fraction Equivalents:</strong> $50\\%=\\frac{1}{2}$, $33\\frac{1}{3}\\%=\\frac{1}{3}$, $25\\%=\\frac{1}{4}$, $20\\%=\\frac{1}{5}$, $16\\frac{2}{3}\\%=\\frac{1}{6}$, $14\\frac{2}{7}\\%=\\frac{1}{7}$, $12\\frac{1}{2}\\%=\\frac{1}{8}$, $11\\frac{1}{9}\\%=\\frac{1}{9}$.</li>
+            <li><strong>Price vs Consumption:</strong> Price +$R\\%$ → reduce consumption by $\\frac{R}{100+R}\\times 100\\%$.</li>
+            <li><strong>Same SP Trick:</strong> +$x\\%$ profit &amp; -$x\\%$ loss at same SP → ALWAYS net loss of $(x/10)^2\\%$.</li>
+            <li><strong>Dishonest Dealer:</strong> Profit% = $\\frac{\\text{Error}}{\\text{True} - \\text{Error}}\\times 100$. (e.g., 900g for 1kg → $\\frac{100}{900}\\times 100 = 11\\frac{1}{9}\\%$).</li>
+            <li><strong>SI Multiples:</strong> $\\frac{T_1}{T_2} = \\frac{n_1-1}{n_2-1}$. <strong>CI − SI (2 yrs):</strong> $P\\left(\\frac{R}{100}\\right)^2$.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>ভগ্নাংশের মান:</strong> ৫০%=১/২, ৩৩⅓%=১/৩, ২৫%=১/৪, ২০%=১/৫, ১৬⅔%=১/৬, ১২½%=১/৮, ১১⅑%=১/৯।</li>
+            <li><strong>দাম ও ব্যবহার:</strong> দাম R% বাড়লে ব্যবহার কমান = [R/(100+R)]×100%।</li>
+            <li><strong>একই বিক্রয়মূল্য:</strong> x% লাভ ও x% ক্ষতি হলে সর্বদা (x/10)²% ক্ষতি।</li>
+            <li><strong>অসাধু ব্যবসায়ী:</strong> ১ কেজির বদলে ৯০০ গ্রাম দিলে লাভ = (১০০/৯০০)×১০০ = ১১⅑%।</li>
+            <li><strong>সুদকষা:</strong> সরল সুদে T₁/T₂ = (n₁-1)/(n₂-1)। ২ বছরের CI − SI = P(R/100)²।</li>
+          </ul>`
+        },
+        {
+          heading: "3. Time & Work, Trains, Boats & Clock",
+          heading_bn: "৩. সময়-কার্য, ট্রেন, নৌকা-স্রোত ও ঘড়ি",
+          body: `<ul>
+            <li><strong>LCM Method (Time &amp; Work):</strong> Total Work = LCM of individual days. Efficiency = Work / Days. Together = $\\frac{ab}{a+b}$.</li>
+            <li><strong>Trains &amp; Speed:</strong> km/h $\\times \\frac{5}{18} =$ m/s. Average speed (equal distances) = $\\frac{2xy}{x+y}$.</li>
+            <li><strong>Boats &amp; Streams:</strong> Boat speed $u = \\frac{D+U}{2}$; Stream speed $v = \\frac{D-U}{2}$.</li>
+            <li><strong>Watch Hands Together:</strong> Between $H$ and $H+1$ o'clock, hands coincide at $\\frac{60}{11} \\times H$ min past $H$ (e.g., 9–10 o'clock → $49\\frac{1}{11}$ min past 9).</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>সময় ও কার্য:</strong> মোট কাজ = দিনগুলোর ল.সা.গু। দুজনে একসাথে = (a×b)/(a+b) দিন।</li>
+            <li><strong>ট্রেন ও বেগ:</strong> কিমি/ঘণ্টা × ৫/১৮ = মি/সে। সমান দূরত্বের গড় বেগ = 2xy/(x+y)।</li>
+            <li><strong>নৌকা ও স্রোত:</strong> নৌকার বেগ = (D+U)/2; স্রোতের বেগ = (D−U)/2।</li>
+            <li><strong>ঘড়ির কাঁটা একসাথে:</strong> H ও H+1 টার মধ্যে একসাথে হয় (60/11)×H মিনিটে।</li>
           </ul>`
         }
       ]
     },
+
+    // ==================== 7. ENGLISH ====================
     {
       id: "English",
       title: "English Grammar & Clerkship Part-II Descriptive",
@@ -309,33 +557,58 @@ window.WBPSC_STUDY = {
       examTag: "Clerkship (30+50 Marks) • WBCS • Misc",
       sections: [
         {
-          heading: "1. High-Yield Grammar Rules",
-          heading_bn: "১. গুরুত্বপূর্ণ গ্রামার নিয়ম",
+          heading: "1. Fixed Prepositions (WBPSC Most Repeated)",
+          heading_bn: "১. গুরুত্বপূর্ণ Fixed Preposition (বারবার পরীক্ষায় আসে)",
           body: `<ul>
-            <li><strong>Fixed Prepositions:</strong> Senior/Junior/Prefer + <strong>to</strong>; Die <strong>of</strong> (disease) / <strong>from</strong> (overwork); Deal <strong>in</strong> (goods) / <strong>with</strong> (person); Acquitted <strong>of</strong>; Abide <strong>by</strong>.</li>
-            <li><strong>Phrasal Verbs:</strong> <em>Call off</em> (cancel), <em>Put off</em> (postpone), <em>Put out</em> (extinguish), <em>Break out</em> (spread suddenly), <em>Break into</em> (enter by force), <em>Look into</em> (investigate), <em>Take after</em> (resemble).</li>
-            <li><strong>Tense &amp; Subject-Verb:</strong> <em>No sooner...than</em>; <em>Hardly...when</em>; <em>Lest...should</em>; <em>It is high time + Subject + V2</em>; <em>One of + Plural Noun + Singular Verb</em>.</li>
+            <li><strong>Abide by</strong> (rules) • <strong>Accede to</strong> (request) • <strong>Acquitted of</strong> (charges) • <strong>Addicted to</strong> • <strong>Adhere to</strong></li>
+            <li><strong>Blind to</strong> (faults) / <strong>Blind in</strong> (one eye) • <strong>Boast of</strong> • <strong>Comply with</strong> • <strong>Congratulate on</strong></li>
+            <li><strong>Deal in</strong> (goods) / <strong>Deal with</strong> (person) • <strong>Die of</strong> (disease) / <strong>Die from</strong> (overwork/wound)</li>
+            <li><strong>Good at</strong> (subject) • <strong>Inferior/Senior/Junior/Superior/Prefer + to</strong> (never <em>than</em>) • <strong>Search for</strong> (look for)</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>Preposition:</strong> Senior/Junior/Prefer-এর পর সর্বদা <strong>to</strong>; রোগে মারা গেলে Die <strong>of</strong> / পরিশ্রমে Die <strong>from</strong>; ব্যবসায় Deal <strong>in</strong> / ব্যবহারে Deal <strong>with</strong>।</li>
-            <li><strong>Phrasal Verb:</strong> <em>Call off</em> (বাতিল করা), <em>Put off</em> (স্থগিত রাখা), <em>Put out</em> (নেভানো), <em>Break out</em> (প্রাদুর্ভাব ঘটা), <em>Look into</em> (তদন্ত করা), <em>Take after</em> (দেখতে একরকম হওয়া)।</li>
-            <li><strong>বাক্য গঠন:</strong> <em>No sooner...than</em>; <em>Hardly...when</em>; <em>Lest...should</em>; <em>It is high time + Subject + Past Tense</em>।</li>
+            <li><strong>Abide by</strong> (মেনে চলা) • <strong>Accede to</strong> (রাজি হওয়া) • <strong>Acquitted of</strong> (মুক্ত) • <strong>Congratulate on</strong> (অভিনন্দন)।</li>
+            <li><strong>Deal in</strong> (ব্যবসা) / <strong>Deal with</strong> (ব্যবহার) • <strong>Die of</strong> (রোগে) / <strong>Die from</strong> (পরিশ্রমে বা আঘাতে)।</li>
+            <li><strong>Senior / Junior / Superior / Inferior / Prefer</strong>-এর পর সর্বদা <strong>to</strong> বসে ('than' নয়)।</li>
           </ul>`
         },
         {
-          heading: "2. Descriptive Part-II Templates (Report & Précis)",
-          heading_bn: "২. ডেসক্রিপটিভ ফরম্যাট (Report ও Précis)",
+          heading: "2. Phrasal Verbs & Grammar Error Spotting Rules",
+          heading_bn: "২. Phrasal Verb ও গ্রামারের প্রধান নিয়ম",
           body: `<ul>
-            <li><strong>Report Writing:</strong> Crisp Headline (no full stop) → <em>By a Staff Reporter</em> → <strong>Place, Date:</strong> → Objective 3rd-person Past Tense (150–200 words).</li>
-            <li><strong>Précis Writing:</strong> Always add a short Title. Condense strictly to <strong>1/3rd length</strong> in your own words (3rd person, no examples/quotes).</li>
+            <li><strong>Phrasal Verbs:</strong> <em>Call off</em> (cancel), <em>Put off</em> (postpone), <em>Put out</em> (extinguish), <em>Put up with</em> (tolerate), <em>Break out</em> (spread suddenly), <em>Break into</em> (enter by force), <em>Look into</em> (investigate), <em>Look down upon</em> (despise), <em>Take after</em> (resemble), <em>Bear with</em> (tolerate).</li>
+            <li><strong>Error Spotting Rules:</strong>
+              <ul>
+                <li><em>One of the + Plural Noun + Singular Verb</em></li>
+                <li><em>Neither...nor / Either...or</em> → verb agrees with <strong>nearest subject</strong>.</li>
+                <li><em>As well as / Along with</em> → verb agrees with <strong>first subject</strong>.</li>
+                <li><em>No sooner...than</em> | <em>Hardly/Scarcely...when</em> | <em>Lest...should</em> (no <em>not</em>).</li>
+                <li><em>It is high time + Subject + V2 (Past Indefinite)</em>.</li>
+                <li>Passive voice: <em>I know him</em> → <em>He is known <strong>to</strong> me</em> (not <em>by</em>).</li>
+              </ul>
+            </li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>Report Writing:</strong> শিরোনাম → <em>By a Staff Reporter</em> → <strong>Place, Date:</strong> → নিরপেক্ষভাবে Past Tense ও 3rd person-এ মূল পয়েন্টগুলো লিখুন।</li>
-            <li><strong>Précis Writing:</strong> উপযুক্ত শিরোনাম দিন এবং মূল অনুচ্ছেদের ঠিক <strong>১/৩ ভাগ</strong> শব্দে নিজের ভাষায় সারাংশ লিখুন।</li>
+            <li><strong>Phrasal Verb:</strong> <em>Call off</em> (বাতিল), <em>Put off</em> (স্থগিত), <em>Put out</em> (নেভানো), <em>Put up with</em> (সহ্য করা), <em>Break out</em> (প্রাদুর্ভাব), <em>Look into</em> (তদন্ত), <em>Take after</em> (দেখতে একরকম)।</li>
+            <li><strong>Error Spotting:</strong> <em>One of the + Plural Noun + Singular Verb</em>; <em>No sooner...than</em>; <em>Hardly...when</em>; <em>Lest...should</em>; <em>It is high time + Subject + V2</em>; Passive-এ <em>known to me</em>।</li>
+          </ul>`
+        },
+        {
+          heading: "3. Descriptive Part-II Templates (Report, Précis & Translation)",
+          heading_bn: "৩. ডেসক্রিপটিভ ফরম্যাট (Report, Précis ও Translation)",
+          body: `<ul>
+            <li><strong>Report Writing (150–200 words):</strong> Crisp Headline (no full stop) → <em>By a Staff Reporter</em> → <strong>Place, Date:</strong> → Objective 3rd-person Past Tense. Never use <em>I, we, you</em>.</li>
+            <li><strong>Précis Writing:</strong> Add a short relevant Title. Strictly <strong>1/3rd length</strong> of original passage, in your own words, indirect speech, no examples.</li>
+            <li><strong>Common Topics:</strong> Blood Donation Camp, Dengue Awareness Drive, Tree Plantation, Public Library Opening, Cyclone/Train Relief.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>Report Writing:</strong> শিরোনাম → <em>By a Staff Reporter</em> → <strong>Place, Date:</strong> → নিরপেক্ষভাবে Past Tense ও 3rd person-এ লিখুন (১৫০–২০০ শব্দ)।</li>
+            <li><strong>Précis Writing:</strong> শিরোনামসহ মূল অনুচ্ছেদের ঠিক <strong>১/৩ ভাগ</strong> শব্দে নিজের ভাষায় লিখুন।</li>
           </ul>`
         }
       ]
     },
+
+    // ==================== 8. BENGALI ====================
     {
       id: "Bengali",
       title: "বাংলা ব্যাকরণ ও প্রতিবেদন/সারাংশ গাইড",
@@ -343,33 +616,47 @@ window.WBPSC_STUDY = {
       examTag: "Clerkship Part-II (50 Marks) • Misc Mains • Panchayat",
       sections: [
         {
-          heading: "১. বাংলা ব্যাকরণের মূল অধ্যায়",
-          heading_bn: "১. বাংলা ব্যাকরণের মূল অধ্যায়",
+          heading: "১. সন্ধি, সমাস ও কারক-বিভক্তি",
+          heading_bn: "১. সন্ধি, সমাস ও কারক-বিভক্তি",
           body: `<ul>
-            <li><strong>সন্ধি:</strong> বিদ্যা + আলয় = বিদ্যালয় (স্বরসন্ধি); গো + এষণা = গবেষণা; উৎ + চারণ = উচ্চারণ (ব্যঞ্জনসন্ধি)।</li>
-            <li><strong>সমাস:</strong> সিংহাসন (মধ্যপদলোপী কর্মধারয়); হাতেখড়ি (অলুক বহুব্রীহি); পিতামাতা (দ্বন্দ্ব)।</li>
-            <li><strong>কারক-বিভক্তি:</strong> 'তিলে তৈল আছে' (অধিকরণ); 'তিল থেকে তৈল হয়' / 'বাজার থেকে' (অপাদান)।</li>
-            <li><strong>শুদ্ধ বানান ও বাগধারা:</strong> সমীচীন, মুহুর্মুহু; ডুমুরের ফুল (অদৃশ্য বস্তু), আকাশকুসুম (অলীক কল্পনা)।</li>
+            <li><strong>সন্ধি:</strong> বিদ্যা + আলয় = বিদ্যালয় (স্বরসন্ধি); গো + এষণা = গবেষণা; নে + অন = নয়ন; উৎ + চারণ = উচ্চারণ (ব্যঞ্জনসন্ধি); নমঃ + কার = নমস্কার (বিসর্গ সন্ধি)।</li>
+            <li><strong>সমাস:</strong> সিংহ চিহ্নিত আসন = <em>সিংহাসন</em> (মধ্যপদলোপী কর্মধারয়); হাতে খড়ি দেওয়া হয় যাতে = <em>হাতেখড়ি</em> (অলুক বহুব্রীহি); পিতা ও মাতা = <em>পিতামাতা</em> (দ্বন্দ্ব); দশ আনন যার = <em>দশানন</em> (বহুব্রীহি)।</li>
+            <li><strong>কারক-বিভক্তি:</strong> 'তিলে তৈল আছে' (আধার → <strong>অধিকরণ</strong>); 'তিল থেকে তৈল হয়' / 'বাজার থেকে' (বিচ্যুতি/গ্রহণ → <strong>অপাদান</strong>); 'কলম দিয়ে লিখি' (উপায় → <strong>করণ</strong>)।</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>সন্ধি:</strong> বিদ্যা + আলয় = বিদ্যালয় (স্বরসন্ধি); গো + এষণা = গবেষণা; উৎ + চারণ = উচ্চারণ (ব্যঞ্জনসন্ধি)।</li>
-            <li><strong>সমাস:</strong> সিংহাসন (মধ্যপদলোপী কর্মধারয়); হাতেখড়ি (অলুক বহুব্রীহি); পিতামাতা (দ্বন্দ্ব)।</li>
-            <li><strong>কারক-বিভক্তি:</strong> 'তিলে তৈল আছে' (অধিকরণ); 'তিল থেকে তৈল হয়' / 'বাজার থেকে' (অপাদান)।</li>
-            <li><strong>শুদ্ধ বানান ও বাগধারা:</strong> সমীচীন, মুহুর্মুহু; ডুমুরের ফুল (অদৃশ্য বস্তু), আকাশকুসুম (অলীক কল্পনা)।</li>
+            <li><strong>সন্ধি:</strong> বিদ্যা + আলয় = বিদ্যালয় (স্বরসন্ধি); গো + এষণা = গবেষণা; নে + অন = নয়ন; উৎ + চারণ = উচ্চারণ (ব্যঞ্জনসন্ধি); নমঃ + কার = নমস্কার (বিসর্গ সন্ধি)।</li>
+            <li><strong>সমাস:</strong> সিংহাসন (মধ্যপদলোপী কর্মধারয়); হাতেখড়ি (অলুক বহুব্রীহি); পিতামাতা (দ্বন্দ্ব); দশানন (বহুব্রীহি)।</li>
+            <li><strong>কারক:</strong> 'তিলে তৈল আছে' (অধিকরণ); 'তিল থেকে তৈল হয়' (অপাদান); 'কলম দিয়ে লিখি' (করণ)।</li>
           </ul>`
         },
         {
-          heading: "২. প্রতিবেদন, সারাংশ ও বঙ্গানুবাদ",
-          heading_bn: "২. প্রতিবেদন, সারাংশ ও বঙ্গানুবাদ",
+          heading: "২. শুদ্ধ বানান, বাগধারা, এক কথায় প্রকাশ ও বিপরীত শব্দ",
+          heading_bn: "২. শুদ্ধ বানান, বাগধারা, এক কথায় প্রকাশ ও বিপরীত শব্দ",
           body: `<ul>
-            <li><strong>প্রতিবেদন:</strong> শিরোনাম → <em>নিজস্ব সংবাদদাতা, স্থান, তারিখ:</em> → চলিত গদ্যে, নিরপেক্ষ ও তথ্যভিত্তিক।</li>
-            <li><strong>সারাংশ:</strong> মূল অংশের ১/৩ অংশে, উপমা ও উদ্ধৃতি বর্জন করে শিরোনামসহ।</li>
-            <li><strong>বঙ্গানুবাদ:</strong> ভাবানুবাদ করুন (আক্ষরিক নয়); কাল (Tense) ঠিক রাখুন।</li>
+            <li><strong>শুদ্ধ বানান:</strong> সমীচীন (সব ঈ-কার), মুহুর্মুহু (সব উ-কার), বাল্মীকি, পিপীলিকা, সান্ত্বনা, মরীচিকা, শিরশ্ছেদ।</li>
+            <li><strong>বাগধারা:</strong> ডুমুরের ফুল (অদৃশ্য বস্তু), আকাশকুসুম (অলীক কল্পনা), অগাধ জলের মাছ (খুব চালাক), গোঁফ খেজুরে (অলস), তাসের ঘর (ক্ষণস্থায়ী বস্তু)।</li>
+            <li><strong>এক কথায় প্রকাশ:</strong> যিনি ন্যায়শাস্ত্র জানেন = <em>নৈয়ায়িক</em>; যা পূর্বে ছিল এখন নেই = <em>ভূতপূর্ব</em>; যা পূর্বে কখনো ঘটেনি = <em>অভূতপূর্ব</em>; যা জলে ও স্থলে চরে = <em>উভচর</em>।</li>
+            <li><strong>বিপরীত শব্দ:</strong> সঞ্চয় ↔ অপচয়; আয় ↔ ব্যয়; অমৃত ↔ গরল; আকুঞ্চন ↔ প্রসারণ; অর্বাচীন ↔ প্রাচীন।</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>শুদ্ধ বানান:</strong> সমীচীন, মুহুর্মুহু, বাল্মীকি, পিপীলিকা, সান্ত্বনা, মরীচিকা, শিরশ্ছেদ।</li>
+            <li><strong>বাগধারা:</strong> ডুমুরের ফুল (অদৃশ্য বস্তু), আকাশকুসুম (অলীক কল্পনা), অগাধ জলের মাছ (খুব চালাক), তাসের ঘর (ক্ষণস্থায়ী)।</li>
+            <li><strong>এক কথায় প্রকাশ:</strong> নৈয়ায়িক, ভূতপূর্ব, অভূতপূর্ব, উভচর।</li>
+            <li><strong>বিপরীত শব্দ:</strong> সঞ্চয় ↔ অপচয়; আয় ↔ ব্যয়; অমৃত ↔ গরল; অর্বাচীন ↔ প্রাচীন।</li>
+          </ul>`
+        },
+        {
+          heading: "৩. প্রতিবেদন, সারাংশ ও বঙ্গানুবাদ রচনার নিয়ম",
+          heading_bn: "৩. প্রতিবেদন, সারাংশ ও বঙ্গানুবাদ রচনার নিয়ম",
+          body: `<ul>
+            <li><strong>প্রতিবেদন:</strong> শিরোনাম → <em>নিজস্ব সংবাদদাতা, স্থান, তারিখ:</em> → চলিত গদ্যে, নিরপেক্ষ ও তথ্যভিত্তিক (সাধু-চলিত মিশ্রণ বর্জনীয়)।</li>
+            <li><strong>সারাংশ:</strong> মূল অংশের ১/৩ অংশে, উপমা ও উদ্ধৃতি বর্জন করে শিরোনামসহ লিখুন।</li>
+            <li><strong>বঙ্গানুবাদ:</strong> আক্ষরিক অনুবাদ নয়, সহজবোধ্য ভাবানুবাদ করুন এবং Tense সঠিক রাখুন।</li>
           </ul>`,
           body_bn: `<ul>
             <li><strong>প্রতিবেদন:</strong> শিরোনাম → <em>নিজস্ব সংবাদদাতা, স্থান, তারিখ:</em> → চলিত গদ্যে, নিরপেক্ষ ও তথ্যভিত্তিক।</li>
             <li><strong>সারাংশ:</strong> মূল অংশের ১/৩ অংশে, উপমা ও উদ্ধৃতি বর্জন করে শিরোনামসহ।</li>
-            <li><strong>বঙ্গানুবাদ:</strong> ভাবানুবাদ করুন (আক্ষরিক নয়); কাল (Tense) ঠিক রাখুন।</li>
+            <li><strong>বঙ্গানুবাদ:</strong> ভাবানুবাদ করুন এবং Tense সঠিক রাখুন।</li>
           </ul>`
         }
       ]
