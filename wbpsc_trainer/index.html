@@ -305,6 +305,15 @@
           <h4>Subject-wise Performance</h4>
           <div id="subject-breakdown" class="breakdown-list"></div>
 
+          <div class="share-box">
+            <div class="share-row">
+              <input type="text" id="student-name-result" class="student-name-input" placeholder="Enter your name (optional)" />
+              <button class="btn success" id="btn-share-whatsapp">💬 Share on WhatsApp</button>
+              <button class="btn outline" id="btn-copy-report">📋 Copy Score Card</button>
+            </div>
+            <pre id="score-report-preview" class="report-preview"></pre>
+          </div>
+
           <div class="result-actions">
             <button class="btn primary" onclick="switchView('home')">Back to Dashboard</button>
             <button class="btn outline" id="btn-retry-wrong">Retry Wrong Questions</button>
@@ -374,7 +383,14 @@
       <div class="card">
         <div class="review-header">
           <h3>Your Test History &amp; Weak-Area Log</h3>
-          <button class="btn danger small" id="btn-clear-history">Reset Progress</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn success small" id="btn-share-history-wa">💬 Share Progress</button>
+            <button class="btn outline small" id="btn-copy-history">📋 Copy Summary</button>
+            <button class="btn danger small" id="btn-clear-history">Reset Progress</button>
+          </div>
+        </div>
+        <div class="share-row" style="margin-bottom:14px;">
+          <input type="text" id="student-name-history" class="student-name-input" placeholder="Your name for shared progress reports (optional)" />
         </div>
         <div id="history-list" class="history-list">
           <p class="muted">No tests recorded yet. Complete a quiz to see your analytics here.</p>

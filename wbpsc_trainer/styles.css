@@ -386,6 +386,38 @@ code { background: var(--bg); padding: 2px 5px; border-radius: 4px; }
 }
 .muted { color: var(--muted); }
 
+/* SHAREABLE SCORE CARD */
+.share-box {
+  margin: 18px 0;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+.share-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.student-name-input {
+  flex: 1 1 200px;
+  min-width: 180px;
+}
+.report-preview {
+  margin: 12px 0 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.82rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--text);
+}
+.result-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+
 /* STUDY GUIDE & DAILY CA */
 .study-topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 .study-layout { display: grid; grid-template-columns: 270px 1fr; gap: 20px; align-items: start; }

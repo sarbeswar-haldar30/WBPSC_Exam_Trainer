@@ -350,8 +350,10 @@ function submitQuiz() {
 
   const bd = document.getElementById("subject-breakdown");
   bd.innerHTML = "";
+  const subLines = [];
   Object.entries(bySub).forEach(([sub, s]) => {
     const pct = Math.round((s.ok / s.total) * 100);
+    subLines.push(`• ${sub.replace("_", " ")}: ${s.ok}/${s.total} (${pct}%)`);
     bd.innerHTML += `
       <div class="bar-row">
         <span>${fmtSubject(sub)}</span>
@@ -359,6 +361,22 @@ function submitQuiz() {
         <strong>${s.ok}/${s.total} (${pct}%)</strong>
       </div>`;
   });
+
+  state.lastResult = {
+    title: qz.title,
+    date: new Date().toLocaleString(),
+    net: net.toFixed(2),
+    maxScore,
+    pos: qz.pos,
+    neg: qz.neg,
+    correct,
+    wrong,
+    skipped,
+    accuracy,
+    timeTaken: `${minsTaken}m ${secsTaken}s`,
+    subLines
+  };
+  updateScoreReportPreview();
 
   const retryBtn = document.getElementById("btn-retry-wrong");
   retryBtn.style.display = wrongQs.length ? "inline-block" : "none";
@@ -503,6 +521,117 @@ document.getElementById("btn-clear-history").addEventListener("click", () => {
   localStorage.removeItem("wbpsc_mastered");
   renderHistory();
   updateDashboardStats();
+});
+
+// ================= SHAREABLE SCORE CARD (WHATSAPP / COPY) =================
+function getStudentName() {
+  return (localStorage.getItem("wbpsc_student_name") || "").trim();
+}
+
+function setStudentName(val) {
+  const clean = (val || "").trim();
+  localStorage.setItem("wbpsc_student_name", clean);
+  const r = document.getElementById("student-name-result");
+  const h = document.getElementById("student-name-history");
+  if (r && r.value !== clean) r.value = clean;
+  if (h && h.value !== clean) h.value = clean;
+  if (state.lastResult) updateScoreReportPreview();
+}
+
+function buildScoreReportText() {
+  const r = state.lastResult;
+  if (!r) return "";
+  const name = getStudentName();
+  const lines = [
+    "📊 *WBPSC Exam Trainer — Score Card*",
+    name ? `👤 Student: ${name}` : null,
+    `📝 Test: ${r.title}`,
+    `📅 Date: ${r.date}`,
+    `🏆 Net Score: *${r.net} / ${r.maxScore}* (+${r.pos} / -${r.neg})`,
+    `🎯 Accuracy: *${r.accuracy}%* | ⏱ Time: ${r.timeTaken}`,
+    `✅ Correct: ${r.correct} | ❌ Wrong: ${r.wrong} | ⏭ Skipped: ${r.skipped}`,
+    "",
+    "*Subject-wise Breakdown:*",
+    ...r.subLines,
+    "",
+    "🔗 Practice: https://sarbeswar-haldar30.github.io/WBPSC_Exam_Trainer/"
+  ].filter(Boolean);
+  return lines.join("\n");
+}
+
+function buildProgressSummaryText() {
+  const name = getStudentName();
+  const total = state.history.length;
+  const avg = total ? Math.round(state.history.reduce((s, h) => s + h.accuracy, 0) / total) : 0;
+  const recent = state.history.slice(0, 5).map(h =>
+    `• ${h.title}: ${h.net}/${h.maxScore} (${h.accuracy}%)`
+  );
+  const lines = [
+    "📈 *WBPSC Exam Trainer — Progress Report*",
+    name ? `👤 Student: ${name}` : null,
+    `📝 Tests Taken: *${total}*`,
+    `🎯 Avg Accuracy: *${avg}%*`,
+    `🃏 Flashcards Mastered: *${state.mastered.length}*`,
+    recent.length ? "\n*Recent Tests:*" : null,
+    ...recent,
+    "",
+    "🔗 Practice: https://sarbeswar-haldar30.github.io/WBPSC_Exam_Trainer/"
+  ].filter(Boolean);
+  return lines.join("\n");
+}
+
+function updateScoreReportPreview() {
+  const pre = document.getElementById("score-report-preview");
+  if (pre) pre.textContent = buildScoreReportText();
+}
+
+function copyTextWithFeedback(text, btn, doneLabel) {
+  if (!text) return;
+  const orig = btn.textContent;
+  const finish = () => {
+    btn.textContent = doneLabel;
+    setTimeout(() => { btn.textContent = orig; }, 2000);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(finish).catch(() => fallbackCopy(text, finish));
+  } else {
+    fallbackCopy(text, finish);
+  }
+}
+
+function fallbackCopy(text, cb) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); } catch (e) {}
+  document.body.removeChild(ta);
+  cb();
+}
+
+function openWhatsAppShare(text) {
+  if (!text) return;
+  window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+}
+
+["student-name-result", "student-name-history"].forEach(id => {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.value = getStudentName();
+  el.addEventListener("input", e => setStudentName(e.target.value));
+});
+
+document.getElementById("btn-copy-report").addEventListener("click", e => {
+  copyTextWithFeedback(buildScoreReportText(), e.currentTarget, "✓ Copied!");
+});
+document.getElementById("btn-share-whatsapp").addEventListener("click", () => {
+  openWhatsAppShare(buildScoreReportText());
+});
+document.getElementById("btn-copy-history").addEventListener("click", e => {
+  copyTextWithFeedback(buildProgressSummaryText(), e.currentTarget, "✓ Copied!");
+});
+document.getElementById("btn-share-history-wa").addEventListener("click", () => {
+  openWhatsAppShare(buildProgressSummaryText());
 });
 
 // ================= STUDY GUIDE (PATTERNS & CHAPTERS) =================
