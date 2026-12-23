@@ -4,7 +4,8 @@ const PRESETS = {
   clerkship: { name: "WBPSC Clerkship Part-I", pos: 1, neg: 0.25, mins: 25, count: 30, fullMins: 90, fullCount: 100 },
   misc: { name: "WBPSC Miscellaneous Prelims", pos: 2, neg: 0.5, mins: 35, count: 40 },
   foodsi: { name: "WBPSC Food SI Written", pos: 1, neg: 0.33, mins: 35, count: 40 },
-  wbcs: { name: "WBCS Prelims Sprint", pos: 1, neg: 0.25, mins: 40, count: 50 }
+  wbcs: { name: "WBCS Prelims Sprint", pos: 1, neg: 0.25, mins: 40, count: 50 },
+  ido: { name: "WBPSC IDO Written Sprint", pos: 1, neg: 0.25, mins: 25, count: 30 }
 };
 
 const SUBJECT_BN = {
@@ -15,7 +16,10 @@ const SUBJECT_BN = {
   WB_GK: "পশ্চিমবঙ্গ প্রকল্প ও স্ট্যাটিক জিকে",
   Arithmetic: "পাটিগণিত (শর্টকাট)",
   English: "ইংরেজি ব্যাকরণ",
-  Bengali: "বাংলা ব্যাকরণ"
+  Bengali: "বাংলা ব্যাকরণ",
+  Reasoning: "রিজনিং ও মানসিক দক্ষতা",
+  IDO_Industry_Safety: "শিল্প, MSME, নিরাপত্তা ও দূষণ (IDO)",
+  Computer: "প্রাথমিক কম্পিউটার জ্ঞান"
 };
 
 let state = {
@@ -962,7 +966,8 @@ const DEFAULT_EXAM_DATES = {
   clerkship: "2026-12-26", // Official WBPSC Clerkship 2026 Part-I (Dec 26–27, 2026)
   misc: "",                // Leave blank until official date is announced
   wbcs: "",                // Leave blank until official date is announced
-  foodsi: ""               // Leave blank until official date is announced
+  foodsi: "",              // Leave blank until official date is announced
+  ido: ""                  // Leave blank until official date is announced
 };
 
 function calcCountdown(dateStr) {

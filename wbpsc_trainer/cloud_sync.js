@@ -278,12 +278,95 @@
     });
   }
 
+  async function loadContentFromSupabase() {
+    if (!supabaseClient) return;
+    try {
+      const [exRes, chRes, qRes, fcRes, caRes, suRes] = await Promise.all([
+        supabaseClient.from("exam_patterns").select("*").order("sort_order", { ascending: true }),
+        supabaseClient.from("study_chapters").select("*").order("sort_order", { ascending: true }),
+        supabaseClient.from("questions").select("*"),
+        supabaseClient.from("flashcards").select("*"),
+        supabaseClient.from("current_affairs").select("*").order("date", { ascending: false }),
+        supabaseClient.from("study_updates").select("*").order("date", { ascending: false })
+      ]);
+
+      if (exRes.data && exRes.data.length) {
+        window.WBPSC_STUDY = window.WBPSC_STUDY || {};
+        window.WBPSC_STUDY.exams = exRes.data.map(r => ({
+          id: r.id, name: r.name, name_bn: r.name_bn, qual: r.qual, qual_bn: r.qual_bn,
+          stages: r.stages || [], focus: r.focus, focus_bn: r.focus_bn, modules: r.modules || []
+        }));
+        exRes.data.forEach(r => {
+          if (typeof DEFAULT_EXAM_DATES !== "undefined" && r.default_date !== undefined) {
+            DEFAULT_EXAM_DATES[r.id] = r.default_date || "";
+          }
+        });
+      }
+
+      if (chRes.data && chRes.data.length) {
+        window.WBPSC_STUDY = window.WBPSC_STUDY || {};
+        window.WBPSC_STUDY.chapters = chRes.data.map(r => ({
+          id: r.id, title: r.title, title_bn: r.title_bn, examTag: r.exam_tag, sections: r.sections || []
+        }));
+      }
+
+      if (qRes.data && qRes.data.length) {
+        const bank = [];
+        const pyqs = {};
+        qRes.data.forEach(r => {
+          const obj = {
+            id: r.id, subject: r.subject, q: r.q, q_bn: r.q_bn || undefined,
+            options: r.options || [], options_bn: r.options_bn || undefined,
+            ans: r.ans, exp: r.exp || "", exp_bn: r.exp_bn || undefined
+          };
+          if (r.source_type === "pyq" && r.exam_key) {
+            pyqs[r.exam_key] = pyqs[r.exam_key] || [];
+            pyqs[r.exam_key].push(obj);
+          } else {
+            bank.push(obj);
+          }
+        });
+        window.WBPSC_DATA = window.WBPSC_DATA || {};
+        window.WBPSC_DATA.questions = bank;
+        window.WBPSC_PYQS = pyqs;
+      }
+
+      if (fcRes.data && fcRes.data.length) {
+        window.WBPSC_DATA = window.WBPSC_DATA || {};
+        window.WBPSC_DATA.flashcards = fcRes.data;
+      }
+
+      if (caRes.data && caRes.data.length) {
+        window.WBPSC_CA = caRes.data.map(r => ({
+          id: r.id, date: r.date, category: r.category, title: r.title, title_bn: r.title_bn,
+          summary: r.summary, summary_bn: r.summary_bn, examTip: r.exam_tip, mcq: r.mcq || null
+        }));
+      }
+
+      if (suRes.data && suRes.data.length) {
+        window.WBPSC_STUDY_UPDATES = suRes.data.map(r => ({
+          id: r.id, date: r.date, topicGroup: r.topic_group, title: r.title, summary: r.summary
+        }));
+      }
+
+      if (typeof renderExamPatterns === "function") renderExamPatterns();
+      if (typeof renderStudyChapters === "function") renderStudyChapters();
+      if (typeof renderStudyUpdates === "function") renderStudyUpdates();
+      if (typeof renderCAFeed === "function") renderCAFeed();
+      if (typeof loadFlashcards === "function") loadFlashcards();
+      if (typeof renderExamTracker === "function") renderExamTracker();
+    } catch (err) {
+      // Tables not created yet or offline — continue smoothly
+    }
+  }
+
   async function initCloud() {
     updateCloudButton();
     if (!isConfigured) return;
     try {
       await loadSupabaseSDK();
       supabaseClient = window.supabase.createClient(cfg.url, cfg.anonKey);
+      loadContentFromSupabase();
       const { data } = await supabaseClient.auth.getSession();
       if (data && data.session && data.session.user) {
         currentUser = data.session.user;

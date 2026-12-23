@@ -61,6 +61,20 @@ window.WBPSC_STUDY = {
       focus: "50% of the entire written exam is Madhyamik-standard Arithmetic (50/100 marks) with 1/3rd negative marking. Mastering Ratio, Percentage, Profit & Loss, SI/CI, Time & Work, and Nutrition/Vitamins in GS is the fastest route to clearing Food SI.",
       focus_bn: "লিখিত পরীক্ষার ৫০% নম্বরই মাধ্যমিক স্তরের পাটিগণিত (৫০/১০০) এবং ভুল উত্তরে ১/৩ নম্বর কাটা যায়। অনুপাত, শতকরা, লাভ-ক্ষতি, সুদকষা, সময়-কার্য এবং বিজ্ঞানে ভিটামিন ও পুষ্টি অধ্যায়গুলো ভালোভাবে আয়ত্ত করা জরুরি।",
       modules: ["Arithmetic", "Science", "WB_GK", "History", "Geography"]
+    },
+    {
+      id: "ido",
+      name: "WBPSC IDO (Industrial Development Officer)",
+      name_bn: "WBPSC আই.ডি.ও. (IDO)",
+      qual: "Bachelor's Degree OR Diploma in Engineering / Technology / Handloom / Leather",
+      qual_bn: "স্নাতক অথবা ইঞ্জিনিয়ারিং / টেকনোলজি / হ্যান্ডলুম / লেদার ডিপ্লোমা",
+      stages: [
+        { stage: "Written Screening (OMR MCQ)", marks: "100 Marks (100 Qs)", time: "90 Mins", neg: "-0.25 per wrong" },
+        { stage: "Interview / Personality Test", marks: "15 Marks (Total 115)", time: "—", neg: "—" }
+      ],
+      focus: "Unique 7-part official syllabus (Advt. 15/2024): Mental Ability & Arithmetic (20), English (15), Environmental Issues & Renewable Energy (15), Physical Science (15), Industrial Scenario & Potential in WB (15), Industrial Safety & Pollution Control (10), and Elementary Computer Knowledge (10).",
+      focus_bn: "IDO-এর ৭টি নির্ধারিত বিভাগ (Advt. 15/2024): রিজনিং ও পাটিগণিত (২০), ইংরেজি (১৫), পরিবেশ ও পুনর্নবীকরণযোগ্য শক্তি (১৫), ভৌতবিজ্ঞান (১৫), পশ্চিমবঙ্গের শিল্প পরিস্থিতি ও MSME সম্ভাবনা (১৫), শিল্প নিরাপত্তা ও দূষণ নিয়ন্ত্রণ (১০) এবং প্রাথমিক কম্পিউটার জ্ঞান (১০)।",
+      modules: ["Reasoning", "Arithmetic", "IDO_Industry_Safety", "Computer", "Science", "English"]
     }
   ],
 
@@ -657,6 +671,101 @@ window.WBPSC_STUDY = {
             <li><strong>প্রতিবেদন:</strong> শিরোনাম → <em>নিজস্ব সংবাদদাতা, স্থান, তারিখ:</em> → চলিত গদ্যে, নিরপেক্ষ ও তথ্যভিত্তিক।</li>
             <li><strong>সারাংশ:</strong> মূল অংশের ১/৩ অংশে, উপমা ও উদ্ধৃতি বর্জন করে শিরোনামসহ।</li>
             <li><strong>বঙ্গানুবাদ:</strong> ভাবানুবাদ করুন এবং Tense সঠিক রাখুন।</li>
+          </ul>`
+        }
+      ]
+    },
+
+    // ==================== 9. IDO: WB INDUSTRY, SAFETY & POLLUTION ====================
+    {
+      id: "IDO_Industry_Safety",
+      title: "WB Industrial Scenario, MSME, Safety & Pollution Control",
+      title_bn: "পশ্চিমবঙ্গের শিল্প পরিস্থিতি, MSME, নিরাপত্তা ও দূষণ নিয়ন্ত্রণ (IDO)",
+      examTag: "WBPSC IDO (25 Marks: 15 Industry + 10 Safety/Pollution)",
+      sections: [
+        {
+          heading: "1. West Bengal Industrial Scenario & MSME Clusters",
+          heading_bn: "১. পশ্চিমবঙ্গের শিল্প পরিস্থিতি ও MSME ক্লাস্টার",
+          body: `<ul>
+            <li><strong>Major Industrial Belts:</strong> <em>Asansol–Durgapur Belt</em> (steel, coal, engineering — SAIL Durgapur, IISCO Burnpur, Chittaranjan Locomotive Works); <em>Hooghly Industrial Belt</em> (jute, cotton, chemical); <em>Haldia</em> (petrochemicals, port); <em>Siliguri–Darjeeling</em> (tea, tourism, agro-processing).</li>
+            <li><strong>MSME Classification (Composite Criteria):</strong> <em>Micro:</em> Investment ≤ ₹1 Cr, Turnover ≤ ₹5 Cr; <em>Small:</em> ≤ ₹10 Cr / ≤ ₹50 Cr; <em>Medium:</em> ≤ ₹50 Cr / ≤ ₹250 Cr.</li>
+            <li><strong>Key WB MSME Hubs:</strong> Bantala (Leather Complex), Kharagpur (Vidyasagar Industrial Park), Baruipur (surgical/engineering), Bankura/Bishnupur (Baluchari/terracotta), Shantipur/Dhaniakhali (handloom), Howrah (foundry &amp; light engineering).</li>
+            <li><strong>State Industrial Bodies &amp; Policy:</strong> <strong>WBIDC</strong> (West Bengal Industrial Development Corporation), <strong>WBSIDCL</strong> (Small Industries), <strong>Silpa Sathi</strong> (single-window portal), <strong>West Bengal Investment Promotion Policy, 2026</strong>.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>প্রধান শিল্পাঞ্চল:</strong> <em>আসানসোল–দুর্গাপুর</em> (ইস্পাত, কয়লা, চিত্তরঞ্জন লোকোমোটিভ); <em>হুগলি</em> (পাট, বস্ত্র, রাসায়নিক); <em>হলদিয়া</em> (পেট্রোকেমিক্যাল, বন্দর); <em>শিলিগুড়ি–দার্জিলিং</em> (চা, পর্যটন)।</li>
+            <li><strong>MSME শ্রেণিবিভাগ:</strong> ক্ষুদ্রতম (Micro): বিনিয়োগ ≤ ₹১ কোটি, টার্নওভার ≤ ₹৫ কোটি; ক্ষুদ্র (Small): ≤ ₹১০/৫০ কোটি; মাঝারি (Medium): ≤ ₹৫০/২৫০ কোটি।</li>
+            <li><strong>রাজ্যের সংস্থা ও পোর্টাল:</strong> <strong>WBIDC</strong>, <strong>WBSIDCL</strong>, <strong>শিল্প সাথী</strong> (সিঙ্গল-উইন্ডো পোর্টাল), <strong>পশ্চিমবঙ্গ বিনিয়োগ প্রসার নীতি ২০২৬</strong>।</li>
+          </ul>`
+        },
+        {
+          heading: "2. Industrial Safety, PPE, Hazards & Pollution Control",
+          heading_bn: "২. শিল্প নিরাপত্তা, PPE, দুর্ঘটনা প্রতিরোধ ও দূষণ নিয়ন্ত্রণ",
+          body: `<ul>
+            <li><strong>Fire Classes &amp; Extinguishers:</strong> Class A (solids: wood/paper → water); Class B (flammable liquids → foam/$CO_2$); Class C (gases); Class D (metals); Class E/Electrical ($CO_2$ / dry powder — never water).</li>
+            <li><strong>PPE (Personal Protective Equipment):</strong> Helmet (head), Goggles (eyes), Earplugs (noise >85 dB), Respirator/Mask (dust/fumes), Safety harness (height >2 m), Insulated gloves &amp; boots.</li>
+            <li><strong>Safety &amp; Labour Laws:</strong> Factories Act (1948), Occupational Safety, Health &amp; Working Conditions Code (2020), Hierarchy of Controls (Elimination → Substitution → Engineering → Administrative → PPE).</li>
+            <li><strong>Pollution Control &amp; Renewable Energy:</strong> <strong>CPCB / WBPCB</strong>; Air Act (1981), Water Act (1974), Environment Protection Act (1986). Equipment: <em>Electrostatic Precipitator (ESP)</em> &amp; <em>Baghouse</em> (particulate matter), <em>Scrubber</em> (SO₂/gases), <em>ETP/STP</em> (effluent treatment). Energy Conservation Act (2001, <strong>BEE</strong>).</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>অগ্নিকাণ্ডের শ্রেণিবিভাগ:</strong> Class A (কাঠ/কাগজ → জল); Class B (তরল জ্বালানি → ফোম/$CO_2$); Class C (গ্যাস); Class D (ধাতু); বৈদ্যুতিক আগুন ($CO_2$/ড্রাই পাউডার — কখনোই জল নয়)।</li>
+            <li><strong>PPE:</strong> হেলমেট, গগলস, ইয়ারপ্লাগ (>৮৫ ডেসিবেল), মাস্ক/রেসপিরেটর, সেফটি হার্নেস, গ্লাভস ও বুট।</li>
+            <li><strong>দূষণ নিয়ন্ত্রণ ও শক্তি সংরক্ষণ:</strong> বায়ু আইন (১৯৮১), জল আইন (১৯৭৪), পরিবেশ সুরক্ষা আইন (১৯৮৬), শক্তি সংরক্ষণ আইন (২০০১, <strong>BEE</strong>)। যন্ত্রপাতি: <em>ESP</em> ও <em>ব্যাগহাউস</em> (ধূলিকণা), <em>স্ক্রাবার</em> ($SO_2$/গ্যাস), <em>ETP/STP</em> (বর্জ্য জল শোধন)।</li>
+          </ul>`
+        }
+      ]
+    },
+
+    // ==================== 10. REASONING / MENTAL ABILITY ====================
+    {
+      id: "Reasoning",
+      title: "General Mental Ability & Logical Reasoning",
+      title_bn: "রিজনিং ও সাধারণ মানসিক দক্ষতা",
+      examTag: "WBCS Prelims (25 Marks) • WBPSC IDO (20 Marks)",
+      sections: [
+        {
+          heading: "1. Core Reasoning Topics & Quick Rules",
+          heading_bn: "১. রিজনিং-এর প্রধান অধ্যায় ও শর্টকাট সূত্র",
+          body: `<ul>
+            <li><strong>Alphabet Position (EJOTY):</strong> E=5, J=10, O=15, T=20, Y=25. Opposite letters sum to <strong>27</strong> (A↔Z, B↔Y, C↔X...).</li>
+            <li><strong>Direction Sense:</strong> Turn Right = +90° clockwise; Turn Left = -90° anticlockwise. Shortest distance = Pythagoras theorem $\\sqrt{x^2 + y^2}$.</li>
+            <li><strong>Ranking &amp; Order:</strong> Total = $(\\text{Left} + \\text{Right}) - 1$.</li>
+            <li><strong>Clock &amp; Calendar:</strong> Angle between hands = $|30H - 5.5M|$. Ordinary year = 365 days (1 odd day); Leap year = 366 days (2 odd days).</li>
+            <li><strong>Dice &amp; Syllogism:</strong> Opposite faces sum to 7 on a standard die. In Syllogism, use Venn diagrams carefully for <em>All / Some / No</em> statements.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>বর্ণমালার অবস্থান (EJOTY):</strong> E=5, J=10, O=15, T=20, Y=25। বিপরীত অক্ষর দুটির যোগফল সর্বদা <strong>২৭</strong>।</li>
+            <li><strong>দিকনির্ণয়:</strong> ডানদিক = ৯০° ঘড়ির কাঁটার দিকে; বামদিক = ৯০° বিপরীতে। ন্যূনতম দূরত্ব = √(x² + y²)।</li>
+            <li><strong>ক্রম ও অবস্থান:</strong> মোট সংখ্যা = (বাম দিকের স্থান + ডান দিকের স্থান) − ১।</li>
+            <li><strong>ঘড়ি ও ক্যালেন্ডার:</strong> কাঁটা দুটির কোণ = |30H − 5.5M|। সাধারণ বছরে ১টি ও লিপ ইয়ারে ২টি অতিরিক্ত দিন (Odd day) থাকে।</li>
+            <li><strong>ছক্কা (Dice):</strong> স্ট্যান্ডার্ড ডাইসে বিপরীত তলের যোগফল ৭।</li>
+          </ul>`
+        }
+      ]
+    },
+
+    // ==================== 11. ELEMENTARY COMPUTER KNOWLEDGE ====================
+    {
+      id: "Computer",
+      title: "Elementary Computer Knowledge",
+      title_bn: "প্রাথমিক কম্পিউটার জ্ঞান",
+      examTag: "WBPSC IDO (10 Marks) • Clerkship Typing • Misc",
+      sections: [
+        {
+          heading: "1. Hardware, Memory, OS & Networking Essentials",
+          heading_bn: "১. হার্ডওয়্যার, মেমোরি, অপারেটিং সিস্টেম ও নেটওয়ার্কিং",
+          body: `<ul>
+            <li><strong>Memory Units:</strong> 1 Byte = 8 Bits | 1 KB = 1024 Bytes | 1 MB = 1024 KB | 1 GB = 1024 MB | 1 TB = 1024 GB.</li>
+            <li><strong>RAM vs ROM:</strong> <strong>RAM</strong> = Volatile (temporary); <strong>ROM</strong> = Non-volatile (permanent, stores <strong>BIOS</strong>). Cache memory (fastest, near CPU).</li>
+            <li><strong>Input vs Output:</strong> Input: Keyboard, Mouse, Scanner, MICR, OCR. Output: Monitor, Printer, Plotter, Speaker.</li>
+            <li><strong>Common Full Forms:</strong> CPU (Central Processing Unit), HTTP/HTTPS (HyperText Transfer Protocol Secure), URL (Uniform Resource Locator), DNS (Domain Name System), PDF (Portable Document Format), LAN/WAN.</li>
+            <li><strong>MS Office Shortcuts:</strong> Ctrl+C (Copy), Ctrl+V (Paste), Ctrl+Z (Undo), Ctrl+Y (Redo), Ctrl+S (Save), F2 (Rename), F5 (Refresh / Slideshow).</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>মেমোরি একক:</strong> ১ বাইট = ৮ বিট | ১ KB = ১০২৪ বাইট | ১ MB = ১০২৪ KB | ১ GB = ১০২৪ MB | ১ TB = ১০২৪ GB।</li>
+            <li><strong>RAM ও ROM:</strong> <strong>RAM</strong> অস্থায়ী (Volatile); <strong>ROM</strong> স্থায়ী (Non-volatile, এতে <strong>BIOS</strong> থাকে)।</li>
+            <li><strong>ইনপুট ও আউটপুট:</strong> ইনপুট: কিবোর্ড, মাউস, স্ক্যানার, MICR, OCR। আউটপুট: মনিটর, প্রিন্টার, প্লটার।</li>
+            <li><strong>শর্টকাট:</strong> Ctrl+C (কপি), Ctrl+V (পেস্ট), Ctrl+Z (আন্ডু), Ctrl+S (সেভ), F2 (রিনেম), F5 (রিফ্রেশ/স্লাইডশো)।</li>
           </ul>`
         }
       ]
