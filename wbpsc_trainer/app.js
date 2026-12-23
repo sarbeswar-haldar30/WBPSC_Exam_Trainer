@@ -335,6 +335,7 @@ function submitQuiz() {
   });
   state.history = state.history.slice(0, 30);
   localStorage.setItem("wbpsc_history", JSON.stringify(state.history));
+  if (window.wbpscCloudPush) window.wbpscCloudPush();
 
   document.getElementById("quiz-active").classList.add("hidden");
   document.getElementById("quiz-result").classList.remove("hidden");
@@ -489,6 +490,7 @@ document.getElementById("fc-master").addEventListener("click", () => {
   if (c && !state.mastered.includes(c.id)) {
     state.mastered.push(c.id);
     localStorage.setItem("wbpsc_mastered", JSON.stringify(state.mastered));
+    if (window.wbpscCloudPush) window.wbpscCloudPush();
   }
   renderFlashcard();
 });
@@ -531,6 +533,7 @@ function getStudentName() {
 function setStudentName(val) {
   const clean = (val || "").trim();
   localStorage.setItem("wbpsc_student_name", clean);
+  if (window.wbpscCloudPush) window.wbpscCloudPush();
   const r = document.getElementById("student-name-result");
   const h = document.getElementById("student-name-history");
   if (r && r.value !== clean) r.value = clean;
@@ -910,6 +913,7 @@ document.getElementById("btn-save-ca").addEventListener("click", () => {
     mcq: null
   });
   localStorage.setItem("wbpsc_custom_ca", JSON.stringify(state.customCA));
+  if (window.wbpscCloudPush) window.wbpscCloudPush();
   document.getElementById("ca-new-title").value = "";
   document.getElementById("ca-new-title-bn").value = "";
   document.getElementById("ca-new-summary").value = "";

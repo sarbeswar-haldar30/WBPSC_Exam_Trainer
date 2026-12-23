@@ -29,6 +29,7 @@
         <button class="lang-btn" data-lang="bn">বাংলা</button>
         <button class="lang-btn" data-lang="en">EN</button>
       </div>
+      <button class="btn outline small cloud-btn" id="btn-cloud-auth" title="Cloud Sync">☁ Cloud</button>
       <button class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode">🌓</button>
     </div>
   </header>
@@ -399,11 +400,53 @@
     </section>
   </main>
 
+  <!-- CLOUD LOGIN / SYNC MODAL -->
+  <div id="cloud-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cloud-modal-title">
+    <div class="modal-card card">
+      <div class="review-header" style="margin-bottom:12px;">
+        <h3 id="cloud-modal-title" style="margin:0;">☁ Cloud Account &amp; Sync</h3>
+        <button class="btn outline small" id="btn-close-cloud">✕</button>
+      </div>
+
+      <div id="cloud-unconfigured" class="hidden">
+        <p style="margin-top:0;">Cloud login is <strong>optional</strong>—your progress already saves automatically on this device.</p>
+        <div class="feedback-box" style="margin-bottom:0;">
+          To enable free Email/Password login &amp; phone↔laptop sync, follow <code>wbpsc_trainer/CLOUD_SYNC_SETUP.md</code> and paste your Supabase Project URL &amp; <code>anon</code> key into <code>wbpsc_trainer/supabase_config.js</code>.
+        </div>
+      </div>
+
+      <form id="cloud-auth-form" class="hidden">
+        <div class="filter-pills" style="margin-bottom:14px;">
+          <button type="button" class="pill active" id="cloud-tab-signin">Sign In</button>
+          <button type="button" class="pill" id="cloud-tab-signup">Create Account</button>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:14px;">
+          <input type="email" id="cloud-email" placeholder="Email address" required />
+          <input type="password" id="cloud-password" placeholder="Password (min 6 chars)" minlength="6" required />
+        </div>
+        <button type="submit" class="btn primary" id="cloud-auth-submit" style="width:100%;">Sign In</button>
+      </form>
+
+      <div id="cloud-account-box" class="hidden">
+        <p style="margin:0 0 6px;">Signed in as <strong id="cloud-user-email"></strong></p>
+        <p class="muted" style="margin:0 0 14px;font-size:0.85rem;" id="cloud-last-sync"></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn primary" id="btn-cloud-sync-now">🔄 Sync Now</button>
+          <button class="btn outline" id="btn-cloud-signout">Sign Out</button>
+        </div>
+      </div>
+
+      <div id="cloud-msg" class="cloud-msg hidden"></div>
+    </div>
+  </div>
+
   <script src="data.js"></script>
   <script src="pyq_data.js"></script>
   <script src="study_data.js"></script>
   <script src="study_updates.js"></script>
   <script src="current_affairs.js"></script>
+  <script src="supabase_config.js"></script>
   <script src="app.js"></script>
+  <script src="cloud_sync.js"></script>
 </body>
 </html>

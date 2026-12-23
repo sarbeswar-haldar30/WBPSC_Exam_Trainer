@@ -418,6 +418,45 @@ code { background: var(--bg); padding: 2px 5px; border-radius: 4px; }
 }
 .result-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
 
+/* CLOUD LOGIN MODAL */
+.cloud-btn.synced {
+  border-color: var(--success);
+  color: var(--success);
+}
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+}
+.modal-card {
+  width: 100%;
+  max-width: 440px;
+  margin: 0;
+}
+.modal-card input[type="email"],
+.modal-card input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.94rem;
+}
+.cloud-msg {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+.cloud-msg.ok { background: rgba(22, 163, 74, 0.14); color: var(--success); }
+.cloud-msg.error { background: rgba(220, 38, 38, 0.14); color: var(--danger); }
+
 /* STUDY GUIDE & DAILY CA */
 .study-topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 .study-layout { display: grid; grid-template-columns: 270px 1fr; gap: 20px; align-items: start; }
