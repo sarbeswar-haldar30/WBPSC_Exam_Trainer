@@ -3,6 +3,6 @@
 // Note: The Supabase "anon" key is safe for public GitHub Pages when Row-Level Security (RLS) is enabled.
 
 window.WBPSC_SUPABASE_CONFIG = {
-  url: "",     // e.g. "https://abcdefghijklm.supabase.co"
-  anonKey: ""  // e.g. "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+  url: "https://ritmhfzclhymnrkblmfe.supabase.co",     // e.g. "https://abcdefghijklm.supabase.co"
+  anonKey: "sb_publishable_kWEdFYQMio6cdJOLMVMIyw_Q93tPIdD"  // e.g. "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
 };
