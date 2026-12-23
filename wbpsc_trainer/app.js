@@ -30,7 +30,9 @@ let state = {
   caDate: "",
   customCA: JSON.parse(localStorage.getItem("wbpsc_custom_ca") || "[]"),
   history: JSON.parse(localStorage.getItem("wbpsc_history") || "[]"),
-  mastered: JSON.parse(localStorage.getItem("wbpsc_mastered") || "[]")
+  mastered: JSON.parse(localStorage.getItem("wbpsc_mastered") || "[]"),
+  targetExams: JSON.parse(localStorage.getItem("wbpsc_target_exams") || "[]"),
+  completedChapters: JSON.parse(localStorage.getItem("wbpsc_completed_chapters") || "[]")
 };
 
 // Bilingual formatting helpers
@@ -119,6 +121,7 @@ function updateDashboardStats() {
     : 0;
   document.getElementById("stat-accuracy").textContent = `${avg}%`;
   document.getElementById("stat-cards").textContent = state.mastered.length;
+  renderExamTracker();
 }
 
 // Start Presets
@@ -724,14 +727,16 @@ function renderStudyChapters() {
   const list = document.getElementById("chapter-list");
   list.innerHTML = "";
   window.WBPSC_STUDY.chapters.forEach(ch => {
+    const done = state.completedChapters.includes(ch.id);
     const b = document.createElement("button");
-    b.className = `chap-btn ${ch.id === state.activeChapter ? "active" : ""}`;
-    b.textContent = fmtInline(ch.title, ch.title_bn);
+    b.className = `chap-btn ${ch.id === state.activeChapter ? "active" : ""} ${done ? "done-chap" : ""}`;
+    b.textContent = `${done ? "✓ " : ""}${fmtInline(ch.title, ch.title_bn)}`;
     b.onclick = () => { state.activeChapter = ch.id; renderStudyChapters(); };
     list.appendChild(b);
   });
 
   const ch = window.WBPSC_STUDY.chapters.find(c => c.id === state.activeChapter) || window.WBPSC_STUDY.chapters[0];
+  const isDone = state.completedChapters.includes(ch.id);
   const content = document.getElementById("chapter-content");
   const secsHtml = ch.sections.map(sec => `
     <div class="study-section">
@@ -745,10 +750,23 @@ function renderStudyChapters() {
         <span class="badge">${ch.examTag}</span>
         <h3 style="margin:8px 0 0;">${fmtText(ch.title, ch.title_bn)}</h3>
       </div>
-      <button class="btn primary" onclick="practiceChapter('${ch.id}')">Practice ${ch.id} MCQs →</button>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn ${isDone ? "success" : "outline"}" onclick="toggleChapterDone('${ch.id}')">${isDone ? "✓ Completed" : "Mark Completed"}</button>
+        <button class="btn primary" onclick="practiceChapter('${ch.id}')">Practice ${ch.id} MCQs →</button>
+      </div>
     </div>
     ${secsHtml}
   `;
+}
+
+function toggleChapterDone(chapId) {
+  const idx = state.completedChapters.indexOf(chapId);
+  if (idx >= 0) state.completedChapters.splice(idx, 1);
+  else state.completedChapters.push(chapId);
+  localStorage.setItem("wbpsc_completed_chapters", JSON.stringify(state.completedChapters));
+  if (window.wbpscCloudPush) window.wbpscCloudPush();
+  renderStudyChapters();
+  renderExamTracker();
 }
 
 function practiceChapter(sub) {
@@ -937,6 +955,144 @@ document.getElementById("btn-ca-quiz").addEventListener("click", () => {
     instant: true,
     customQuestions: caQs
   });
+});
+
+// ================= TARGET EXAM COUNTDOWN & PREP % TRACKER =================
+const DEFAULT_EXAM_DATES = {
+  clerkship: "2027-03-15",
+  misc: "2027-05-10",
+  wbcs: "2027-06-20",
+  foodsi: "2027-04-18"
+};
+
+function calcCountdown(dateStr) {
+  if (!dateStr) return { text: "Set exam date", urgent: false };
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  const target = new Date(`${dateStr}T00:00:00`);
+  const diff = Math.round((target - today) / (1000 * 60 * 60 * 24));
+  if (Number.isNaN(diff)) return { text: "Set exam date", urgent: false };
+  if (diff === 0) return { text: "🔥 Exam Today!", urgent: true };
+  if (diff < 0) return { text: "Past — Update date", urgent: true };
+  return { text: `⏳ ${diff} day${diff === 1 ? "" : "s"} left`, urgent: diff <= 30 };
+}
+
+function calcPrepPercent(exam) {
+  const mods = exam.modules || [];
+  const chapDone = mods.filter(m => state.completedChapters.includes(m)).length;
+  const chapPct = mods.length ? (chapDone / mods.length) * 100 : 0;
+
+  // Quiz/mock activity: 5 tests = 100% of quiz-volume milestone, scaled gently by accuracy
+  const testsPct = Math.min(100, state.history.length * 20);
+  const totalCards = (window.WBPSC_DATA && window.WBPSC_DATA.flashcards ? window.WBPSC_DATA.flashcards.length : 52);
+  const cardPct = Math.min(100, (state.mastered.length / Math.max(1, totalCards)) * 100);
+
+  const overall = Math.round(chapPct * 0.4 + testsPct * 0.35 + cardPct * 0.25);
+  return { overall, chapDone, chapTotal: mods.length, cardPct: Math.round(cardPct) };
+}
+
+function getMotiveLine(pct, daysObj) {
+  if (pct >= 80) return "🚀 Exam-ready zone! Focus on full mocks & revision.";
+  if (pct >= 50) return "💪 Halfway there! Target weak areas & PYQs next.";
+  if (pct >= 20) return "✨ Good momentum! Complete one chapter & 1 drill today.";
+  if (daysObj.urgent) return "⚡ Crunch time! Start with high-yield chapters & PYQs.";
+  return "🌱 Great time to start — finish your first chapter today!";
+}
+
+function renderExamTracker() {
+  const panel = document.getElementById("exam-tracker-panel");
+  if (!panel || !window.WBPSC_STUDY) return;
+  const selected = state.targetExams || [];
+  if (!selected.length) {
+    panel.innerHTML = `
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:0;">
+        <div>
+          <h4 style="margin:0 0 4px;">🎯 Track Your WBPSC Exam Countdown &amp; Preparation %</h4>
+          <p class="muted" style="margin:0;font-size:0.88rem;">Pick the exam(s) you're preparing for to see live days remaining and your preparation score.</p>
+        </div>
+        <button class="btn primary" onclick="openTargetExamsModal()">Choose Target Exam(s)</button>
+      </div>`;
+    return;
+  }
+
+  const cards = selected.map(sel => {
+    const ex = window.WBPSC_STUDY.exams.find(e => e.id === sel.id);
+    if (!ex) return "";
+    const cd = calcCountdown(sel.date);
+    const pr = calcPrepPercent(ex);
+    const motive = getMotiveLine(pr.overall, cd);
+    return `
+      <div class="tracker-card">
+        <div class="tracker-top">
+          <div>
+            <h4 style="margin:0;">${fmtInline(ex.name, ex.name_bn)}</h4>
+            <small class="muted">Target date: ${sel.date || "Not set"}</small>
+          </div>
+          <span class="countdown-badge ${cd.urgent ? "urgent" : ""}">${cd.text}</span>
+        </div>
+        <div>
+          <div class="prep-row">
+            <span>Preparation Progress</span>
+            <span>${pr.overall}%</span>
+          </div>
+          <div class="prep-track"><div class="prep-fill" style="width:${pr.overall}%"></div></div>
+          <small class="muted">${pr.chapDone}/${pr.chapTotal} chapters • ${state.history.length} tests • ${state.mastered.length} flashcards</small>
+        </div>
+        <div class="motive-line">${motive}</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn outline small" onclick="switchView('study'); openStudyChapter('${ex.modules[0]}')">📖 Study</button>
+          <button class="btn primary small" onclick="document.querySelector('.start-preset[data-preset=\\'${ex.id}\\']').click()">▶ Take Mock</button>
+        </div>
+      </div>`;
+  }).join("");
+
+  panel.innerHTML = `
+    <div class="tracker-header">
+      <h3 class="section-title" style="margin:0;">Your Exam Countdown &amp; Preparation</h3>
+      <button class="btn outline small" onclick="openTargetExamsModal()">✎ Edit Target Exams</button>
+    </div>
+    <div class="tracker-grid">${cards}</div>
+  `;
+}
+
+function openTargetExamsModal() {
+  const modal = document.getElementById("target-exams-modal");
+  const container = document.getElementById("target-exams-choices");
+  if (!modal || !container || !window.WBPSC_STUDY) return;
+  const existingMap = new Map((state.targetExams || []).map(x => [x.id, x.date]));
+  container.innerHTML = window.WBPSC_STUDY.exams.map(ex => {
+    const checked = existingMap.has(ex.id) ? "checked" : "";
+    const dateVal = existingMap.get(ex.id) || DEFAULT_EXAM_DATES[ex.id] || "";
+    return `
+      <div class="exam-choice-row">
+        <label>
+          <input type="checkbox" class="target-exam-cb" value="${ex.id}" ${checked} />
+          <span>${fmtInline(ex.name, ex.name_bn)}</span>
+        </label>
+        <input type="date" class="target-exam-date" data-id="${ex.id}" value="${dateVal}" title="Exam date (editable)" />
+      </div>`;
+  }).join("");
+  modal.classList.remove("hidden");
+}
+
+function closeTargetExamsModal() {
+  document.getElementById("target-exams-modal").classList.add("hidden");
+}
+
+document.getElementById("btn-close-target").addEventListener("click", closeTargetExamsModal);
+document.getElementById("btn-skip-target").addEventListener("click", closeTargetExamsModal);
+document.getElementById("btn-save-target").addEventListener("click", () => {
+  const chosen = [];
+  document.querySelectorAll(".target-exam-cb:checked").forEach(cb => {
+    const id = cb.value;
+    const dateEl = document.querySelector(`.target-exam-date[data-id="${id}"]`);
+    chosen.push({ id, date: dateEl ? dateEl.value : "" });
+  });
+  state.targetExams = chosen;
+  localStorage.setItem("wbpsc_target_exams", JSON.stringify(chosen));
+  if (window.wbpscCloudPush) window.wbpscCloudPush();
+  closeTargetExamsModal();
+  renderExamTracker();
 });
 
 // Init

@@ -97,6 +97,8 @@
       history: JSON.parse(localStorage.getItem("wbpsc_history") || "[]"),
       mastered: JSON.parse(localStorage.getItem("wbpsc_mastered") || "[]"),
       custom_ca: JSON.parse(localStorage.getItem("wbpsc_custom_ca") || "[]"),
+      target_exams: JSON.parse(localStorage.getItem("wbpsc_target_exams") || "[]"),
+      completed_chapters: JSON.parse(localStorage.getItem("wbpsc_completed_chapters") || "[]"),
       lang: localStorage.getItem("wbpsc_lang") || "bi",
       dark: localStorage.getItem("wbpsc_dark") === "1"
     };
@@ -125,16 +127,21 @@
     localStorage.setItem("wbpsc_history", JSON.stringify(merged.history));
     localStorage.setItem("wbpsc_mastered", JSON.stringify(merged.mastered));
     localStorage.setItem("wbpsc_custom_ca", JSON.stringify(merged.custom_ca));
+    localStorage.setItem("wbpsc_target_exams", JSON.stringify(merged.target_exams || []));
+    localStorage.setItem("wbpsc_completed_chapters", JSON.stringify(merged.completed_chapters || []));
     if (merged.student_name) localStorage.setItem("wbpsc_student_name", merged.student_name);
     if (typeof state !== "undefined") {
       state.history = merged.history;
       state.mastered = merged.mastered;
       state.customCA = merged.custom_ca;
+      state.targetExams = merged.target_exams || [];
+      state.completedChapters = merged.completed_chapters || [];
     }
     if (typeof updateDashboardStats === "function") updateDashboardStats();
     if (typeof renderHistory === "function") renderHistory();
     if (typeof renderFlashcard === "function") renderFlashcard();
     if (typeof renderCAFeed === "function") renderCAFeed();
+    if (typeof renderStudyChapters === "function") renderStudyChapters();
     if (merged.student_name && typeof setStudentName === "function") {
       setStudentName(merged.student_name);
     }
@@ -161,22 +168,35 @@
           history: mergeHistory(local.history, data.history),
           mastered: Array.from(new Set([...(data.mastered || []), ...local.mastered])),
           custom_ca: mergeById(local.custom_ca, data.custom_ca),
+          target_exams: (local.target_exams && local.target_exams.length) ? local.target_exams : (data.target_exams || []),
+          completed_chapters: Array.from(new Set([...(data.completed_chapters || []), ...(local.completed_chapters || [])])),
           lang: local.lang,
           dark: local.dark
         }
       : local;
 
-    const { error: upErr } = await supabaseClient
+    const baseRow = {
+      user_id: currentUser.id,
+      email: currentUser.email,
+      student_name: merged.student_name,
+      history: merged.history,
+      mastered: merged.mastered,
+      custom_ca: merged.custom_ca,
+      updated_at: new Date().toISOString()
+    };
+
+    let upErr = (await supabaseClient
       .from("user_progress")
       .upsert({
-        user_id: currentUser.id,
-        email: currentUser.email,
-        student_name: merged.student_name,
-        history: merged.history,
-        mastered: merged.mastered,
-        custom_ca: merged.custom_ca,
-        updated_at: new Date().toISOString()
-      });
+        ...baseRow,
+        target_exams: merged.target_exams,
+        completed_chapters: merged.completed_chapters
+      })).error;
+
+    // Graceful fallback if optional columns aren't added in Supabase SQL yet
+    if (upErr && /column/i.test(upErr.message || "")) {
+      upErr = (await supabaseClient.from("user_progress").upsert(baseRow)).error;
+    }
 
     if (upErr) {
       setMsg(`Upload failed: ${upErr.message}`, true);
@@ -223,6 +243,11 @@
       updateCloudButton();
       renderModalState();
       await syncNow();
+      const savedTargets = JSON.parse(localStorage.getItem("wbpsc_target_exams") || "[]");
+      if (!savedTargets.length && typeof openTargetExamsModal === "function") {
+        closeModal();
+        openTargetExamsModal();
+      }
     } catch (err) {
       setMsg("Network error. You can keep studying offline!", true);
     }

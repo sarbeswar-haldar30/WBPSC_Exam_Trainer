@@ -49,6 +49,8 @@
         </div>
       </div>
 
+      <div id="exam-tracker-panel" class="exam-tracker-panel"></div>
+
       <h3 class="section-title">Quick Start: Exam-Mode Mock Tests</h3>
       <div class="grid-cards">
         <div class="mode-card" data-preset="clerkship">
@@ -399,6 +401,22 @@
       </div>
     </section>
   </main>
+
+  <!-- TARGET EXAMS & COUNTDOWN PICKER MODAL -->
+  <div id="target-exams-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="target-modal-title">
+    <div class="modal-card card" style="max-width:520px;">
+      <div class="review-header" style="margin-bottom:10px;">
+        <h3 id="target-modal-title" style="margin:0;">🎯 Choose Your Target WBPSC Exam(s)</h3>
+        <button class="btn outline small" id="btn-close-target">✕</button>
+      </div>
+      <p class="muted" style="margin-top:0;font-size:0.88rem;">Select the exam(s) you are preparing for and set the exam date (editable anytime once WBPSC announces official dates).</p>
+      <div id="target-exams-choices" class="target-choices"></div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px;">
+        <button class="btn outline" id="btn-skip-target">Maybe Later</button>
+        <button class="btn primary" id="btn-save-target">Save &amp; Track Progress</button>
+      </div>
+    </div>
+  </div>
 
   <!-- CLOUD LOGIN / SYNC MODAL -->
   <div id="cloud-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cloud-modal-title">

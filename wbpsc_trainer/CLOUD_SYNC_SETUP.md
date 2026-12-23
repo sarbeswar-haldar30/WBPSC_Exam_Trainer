@@ -20,8 +20,15 @@ create table if not exists public.user_progress (
   history jsonb default '[]'::jsonb,
   mastered jsonb default '[]'::jsonb,
   custom_ca jsonb default '[]'::jsonb,
+  target_exams jsonb default '[]'::jsonb,
+  completed_chapters jsonb default '[]'::jsonb,
   updated_at timestamptz default now()
 );
+
+-- If you already created user_progress earlier, run this too:
+alter table public.user_progress
+  add column if not exists target_exams jsonb default '[]'::jsonb,
+  add column if not exists completed_chapters jsonb default '[]'::jsonb;
 
 alter table public.user_progress enable row level security;
 
