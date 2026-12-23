@@ -1,0 +1,815 @@
+// WBPSC Exam Trainer — Bilingual (EN / বাংলা / EN+বাং) Quiz & Flashcard Engine
+
+const PRESETS = {
+  clerkship: { name: "WBPSC Clerkship Part-I", pos: 1, neg: 0.25, mins: 25, count: 30, fullMins: 90, fullCount: 100 },
+  misc: { name: "WBPSC Miscellaneous Prelims", pos: 2, neg: 0.5, mins: 35, count: 40 },
+  foodsi: { name: "WBPSC Food SI Written", pos: 1, neg: 0.33, mins: 35, count: 40 },
+  wbcs: { name: "WBCS Prelims Sprint", pos: 1, neg: 0.25, mins: 40, count: 50 }
+};
+
+const SUBJECT_BN = {
+  History: "ইতিহাস ও স্বাধীনতা সংগ্রাম",
+  Geography: "ভূগোল (ভারত ও পশ্চিমবঙ্গ)",
+  Polity: "ভারতীয় সংবিধান ও অর্থনীতি",
+  Science: "সাধারণ বিজ্ঞান ও পরিবেশ",
+  WB_GK: "পশ্চিমবঙ্গ প্রকল্প ও স্ট্যাটিক জিকে",
+  Arithmetic: "পাটিগণিত (শর্টকাট)",
+  English: "ইংরেজি ব্যাকরণ",
+  Bengali: "বাংলা ব্যাকরণ"
+};
+
+let state = {
+  lang: localStorage.getItem("wbpsc_lang") || "bi", // "bi" | "bn" | "en"
+  quiz: null,
+  fcDeck: [],
+  fcIdx: 0,
+  activeExam: "clerkship",
+  activeChapter: "History",
+  caFilter: "ALL",
+  caMonth: "ALL",
+  caDate: "",
+  customCA: JSON.parse(localStorage.getItem("wbpsc_custom_ca") || "[]"),
+  history: JSON.parse(localStorage.getItem("wbpsc_history") || "[]"),
+  mastered: JSON.parse(localStorage.getItem("wbpsc_mastered") || "[]")
+};
+
+// Bilingual formatting helpers
+function fmtText(en, bn) {
+  if (state.lang === "bn") return bn || en;
+  if (state.lang === "en") return en || bn;
+  if (!bn || bn === en) return en;
+  return `${en}<br><span class="bn-sub">${bn}</span>`;
+}
+
+function fmtInline(en, bn) {
+  if (state.lang === "bn") return bn || en;
+  if (state.lang === "en") return en || bn;
+  if (!bn || bn === en) return en;
+  return `${en} / ${bn}`;
+}
+
+function fmtSubject(sub) {
+  const en = sub.replace("_", " ");
+  const bn = SUBJECT_BN[sub] || en;
+  if (state.lang === "bn") return bn;
+  if (state.lang === "en") return en;
+  return `${en} (${bn})`;
+}
+
+// Language Switcher
+function applyLangButtons() {
+  document.querySelectorAll(".lang-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.lang === state.lang);
+  });
+}
+
+document.querySelectorAll(".lang-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    state.lang = btn.dataset.lang;
+    localStorage.setItem("wbpsc_lang", state.lang);
+    applyLangButtons();
+    if (state.quiz) {
+      if (!document.getElementById("quiz-active").classList.contains("hidden")) renderQuestion();
+      if (!document.getElementById("quiz-result").classList.contains("hidden")) renderReview("all");
+    }
+    renderFlashcard();
+    renderExamPatterns();
+    renderStudyChapters();
+    renderCAFeed();
+  });
+});
+
+// Navigation
+function switchView(name) {
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
+  document.getElementById(`view-${name}`).classList.add("active");
+  document.getElementById(`nav-${name}`).classList.add("active");
+  if (name === "home") updateDashboardStats();
+  if (name === "study") { renderExamPatterns(); renderStudyChapters(); renderStudyUpdates(); }
+  if (name === "ca") renderCAFeed();
+  if (name === "history") renderHistory();
+}
+
+document.querySelectorAll(".nav-btn").forEach(btn => {
+  btn.addEventListener("click", () => switchView(btn.dataset.view));
+});
+
+// Theme Toggle
+const themeBtn = document.getElementById("theme-toggle");
+if (localStorage.getItem("wbpsc_dark") === "1") document.body.classList.add("dark");
+themeBtn.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+  localStorage.setItem("wbpsc_dark", document.body.classList.contains("dark") ? "1" : "0");
+});
+
+function shuffle(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function updateDashboardStats() {
+  document.getElementById("stat-tests").textContent = state.history.length;
+  const avg = state.history.length
+    ? Math.round(state.history.reduce((s, h) => s + h.accuracy, 0) / state.history.length)
+    : 0;
+  document.getElementById("stat-accuracy").textContent = `${avg}%`;
+  document.getElementById("stat-cards").textContent = state.mastered.length;
+}
+
+// Start Presets
+document.querySelectorAll(".start-preset").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const p = PRESETS[btn.dataset.preset];
+    startQuiz({ title: p.name, subject: "ALL", count: p.count, pos: p.pos, neg: p.neg, mins: p.mins, instant: false });
+  });
+});
+
+document.querySelectorAll(".start-preset-full").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const p = PRESETS[btn.dataset.preset];
+    startQuiz({ title: `${p.name} (Full)`, subject: "ALL", count: p.fullCount, pos: p.pos, neg: p.neg, mins: p.fullMins, instant: false });
+  });
+});
+
+document.querySelectorAll(".start-pyq").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const key = btn.dataset.pyq;
+    const qs = (window.WBPSC_PYQS && window.WBPSC_PYQS[key]) || [];
+    if (!qs.length) return;
+    const cfg = {
+      clerkship2024: { title: "WBPSC Clerkship 2024 PYQ", pos: 1, neg: 0.25 },
+      foodsi2019: { title: "WBPSC Food SI 2019 PYQ", pos: 1, neg: 0.33 },
+      misc2024: { title: "WBPSC Miscellaneous 2018 & 2024 PYQ", pos: 2, neg: 0.5 },
+      wbcs2023: { title: "WBCS Prelims 2023 PYQ", pos: 1, neg: 0.25 }
+    }[key];
+    startQuiz({ title: cfg.title, subject: "ALL", count: qs.length, pos: cfg.pos, neg: cfg.neg, mins: 20, instant: true, customQuestions: qs });
+  });
+});
+
+document.getElementById("start-custom-btn").addEventListener("click", () => {
+  const subject = document.getElementById("custom-subject").value;
+  const count = parseInt(document.getElementById("custom-count").value, 10);
+  const mode = document.getElementById("custom-mode").value;
+  startQuiz({
+    title: subject === "ALL" ? "Mixed Topic Drill" : `${subject} Drill`,
+    subject,
+    count,
+    pos: 1,
+    neg: mode === "exam" ? 0.25 : 0,
+    mins: Math.max(10, count),
+    instant: mode === "practice"
+  });
+});
+
+function startQuiz({ title, subject, count, pos, neg, mins, instant, customQuestions }) {
+  if (state.quiz && state.quiz.timerId) clearInterval(state.quiz.timerId);
+
+  let pool = customQuestions || window.WBPSC_DATA.questions.filter(q => subject === "ALL" || q.subject === subject);
+  pool = shuffle(pool).slice(0, Math.min(count, pool.length));
+
+  state.quiz = {
+    title,
+    questions: pool,
+    answers: new Array(pool.length).fill(null),
+    marked: new Array(pool.length).fill(false),
+    idx: 0,
+    pos,
+    neg,
+    instant,
+    totalSecs: mins * 60,
+    secsLeft: mins * 60,
+    timerId: null
+  };
+
+  document.getElementById("quiz-empty").classList.add("hidden");
+  document.getElementById("quiz-result").classList.add("hidden");
+  document.getElementById("quiz-active").classList.remove("hidden");
+  switchView("quiz");
+
+  renderQuestion();
+  renderPalette();
+  startTimer();
+}
+
+function startTimer() {
+  const display = document.getElementById("timer-display");
+  const update = () => {
+    const m = Math.floor(state.quiz.secsLeft / 60);
+    const s = state.quiz.secsLeft % 60;
+    display.textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    if (state.quiz.secsLeft <= 0) {
+      clearInterval(state.quiz.timerId);
+      submitQuiz();
+    }
+    state.quiz.secsLeft--;
+  };
+  update();
+  state.quiz.timerId = setInterval(update, 1000);
+}
+
+function renderQuestion() {
+  const qz = state.quiz;
+  const q = qz.questions[qz.idx];
+  document.getElementById("q-subject-badge").textContent = fmtSubject(q.subject);
+  document.getElementById("q-counter").textContent = `Question ${qz.idx + 1} of ${qz.questions.length}`;
+  document.getElementById("q-text").innerHTML = fmtText(q.q, q.q_bn);
+
+  const optContainer = document.getElementById("q-options");
+  optContainer.innerHTML = "";
+  const chosen = qz.answers[qz.idx];
+
+  q.options.forEach((opt, i) => {
+    const optBn = q.options_bn ? q.options_bn[i] : null;
+    const btn = document.createElement("button");
+    btn.className = "option-btn";
+    if (chosen === i) btn.classList.add("selected");
+    if (qz.instant && chosen !== null) {
+      if (i === q.ans) btn.classList.add("correct");
+      else if (chosen === i) btn.classList.add("wrong");
+    }
+    btn.innerHTML = `<strong>(${String.fromCharCode(65 + i)})</strong> <span>${fmtInline(opt, optBn)}</span>`;
+    btn.addEventListener("click", () => selectOption(i));
+    optContainer.appendChild(btn);
+  });
+
+  const fb = document.getElementById("instant-feedback");
+  if (qz.instant && chosen !== null) {
+    fb.classList.remove("hidden");
+    const isOk = chosen === q.ans;
+    const statusLabel = isOk
+      ? (state.lang === "bn" ? "✓ সঠিক উত্তর!" : "✓ Correct!")
+      : (state.lang === "bn" ? "✗ ভুল উত্তর।" : "✗ Incorrect.");
+    fb.innerHTML = `<strong>${statusLabel}</strong> ${fmtText(q.exp, q.exp_bn)}`;
+  } else {
+    fb.classList.add("hidden");
+  }
+}
+
+function selectOption(optIdx) {
+  if (!state.quiz) return;
+  state.quiz.answers[state.quiz.idx] = optIdx;
+  renderQuestion();
+  renderPalette();
+}
+
+function renderPalette() {
+  const qz = state.quiz;
+  const pal = document.getElementById("q-palette");
+  pal.innerHTML = "";
+  qz.questions.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pal-btn";
+    b.textContent = i + 1;
+    if (qz.answers[i] !== null) b.classList.add("answered");
+    if (qz.marked[i]) b.classList.add("marked");
+    if (i === qz.idx) b.classList.add("current");
+    b.addEventListener("click", () => {
+      qz.idx = i;
+      renderQuestion();
+      renderPalette();
+    });
+    pal.appendChild(b);
+  });
+}
+
+document.getElementById("btn-prev").addEventListener("click", () => {
+  if (state.quiz && state.quiz.idx > 0) { state.quiz.idx--; renderQuestion(); renderPalette(); }
+});
+document.getElementById("btn-next").addEventListener("click", () => {
+  if (state.quiz && state.quiz.idx < state.quiz.questions.length - 1) { state.quiz.idx++; renderQuestion(); renderPalette(); }
+});
+document.getElementById("btn-mark").addEventListener("click", () => {
+  if (state.quiz) { state.quiz.marked[state.quiz.idx] = !state.quiz.marked[state.quiz.idx]; renderPalette(); }
+});
+document.getElementById("btn-clear").addEventListener("click", () => {
+  if (state.quiz) { state.quiz.answers[state.quiz.idx] = null; renderQuestion(); renderPalette(); }
+});
+document.getElementById("btn-submit").addEventListener("click", submitQuiz);
+
+function submitQuiz() {
+  const qz = state.quiz;
+  if (!qz) return;
+  clearInterval(qz.timerId);
+
+  let correct = 0, wrong = 0, skipped = 0;
+  const bySub = {};
+  const wrongQs = [];
+
+  qz.questions.forEach((q, i) => {
+    if (!bySub[q.subject]) bySub[q.subject] = { total: 0, ok: 0 };
+    bySub[q.subject].total++;
+    const ans = qz.answers[i];
+    if (ans === null) {
+      skipped++;
+    } else if (ans === q.ans) {
+      correct++;
+      bySub[q.subject].ok++;
+    } else {
+      wrong++;
+      wrongQs.push(q);
+    }
+  });
+
+  const net = (correct * qz.pos) - (wrong * qz.neg);
+  const maxScore = qz.questions.length * qz.pos;
+  const attempted = correct + wrong;
+  const accuracy = attempted ? Math.round((correct / attempted) * 100) : 0;
+  const elapsed = Math.max(0, qz.totalSecs - Math.max(0, qz.secsLeft));
+  const minsTaken = Math.floor(elapsed / 60);
+  const secsTaken = elapsed % 60;
+
+  state.history.unshift({
+    date: new Date().toLocaleString(),
+    title: qz.title,
+    net: net.toFixed(2),
+    maxScore,
+    accuracy,
+    correct,
+    wrong,
+    skipped
+  });
+  state.history = state.history.slice(0, 30);
+  localStorage.setItem("wbpsc_history", JSON.stringify(state.history));
+
+  document.getElementById("quiz-active").classList.add("hidden");
+  document.getElementById("quiz-result").classList.remove("hidden");
+
+  document.getElementById("res-title").textContent = `${qz.title} — Scorecard`;
+  document.getElementById("res-meta").textContent = `Marking: +${qz.pos} / -${qz.neg} • Max Marks: ${maxScore}`;
+  document.getElementById("res-net").textContent = `${net.toFixed(2)} / ${maxScore}`;
+  document.getElementById("res-correct").textContent = correct;
+  document.getElementById("res-wrong").textContent = wrong;
+  document.getElementById("res-skipped").textContent = skipped;
+  document.getElementById("res-acc").textContent = `${accuracy}%`;
+  document.getElementById("res-time").textContent = `${minsTaken}m ${secsTaken}s`;
+
+  const bd = document.getElementById("subject-breakdown");
+  bd.innerHTML = "";
+  Object.entries(bySub).forEach(([sub, s]) => {
+    const pct = Math.round((s.ok / s.total) * 100);
+    bd.innerHTML += `
+      <div class="bar-row">
+        <span>${fmtSubject(sub)}</span>
+        <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+        <strong>${s.ok}/${s.total} (${pct}%)</strong>
+      </div>`;
+  });
+
+  const retryBtn = document.getElementById("btn-retry-wrong");
+  retryBtn.style.display = wrongQs.length ? "inline-block" : "none";
+  retryBtn.onclick = () => startQuiz({
+    title: "Wrong Questions Retry",
+    subject: "ALL",
+    count: wrongQs.length,
+    pos: 1,
+    neg: 0,
+    mins: Math.max(5, wrongQs.length),
+    instant: true,
+    customQuestions: wrongQs
+  });
+
+  renderReview("all");
+  document.querySelectorAll(".filter-pills .pill").forEach(p => {
+    p.onclick = () => {
+      document.querySelectorAll(".filter-pills .pill").forEach(x => x.classList.remove("active"));
+      p.classList.add("active");
+      renderReview(p.dataset.filter);
+    };
+  });
+}
+
+function renderReview(filter) {
+  const qz = state.quiz;
+  const list = document.getElementById("review-list");
+  list.innerHTML = "";
+
+  qz.questions.forEach((q, i) => {
+    const ans = qz.answers[i];
+    const isCorrect = ans === q.ans;
+    const isWrong = ans !== null && !isCorrect;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "marked" && !qz.marked[i]) return;
+
+    const tag = ans === null
+      ? `<span class="status-tag skip">SKIPPED</span>`
+      : isCorrect
+        ? `<span class="status-tag ok">CORRECT</span>`
+        : `<span class="status-tag bad">WRONG</span>`;
+
+    const yourOpt = ans === null ? "None" : fmtInline(q.options[ans], q.options_bn ? q.options_bn[ans] : null);
+    const yourText = ans === null ? "None" : `(${String.fromCharCode(65 + ans)}) ${yourOpt}`;
+    const ansText = `(${String.fromCharCode(65 + q.ans)}) ${fmtInline(q.options[q.ans], q.options_bn ? q.options_bn[q.ans] : null)}`;
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div>${tag} <strong>Q${i + 1}.</strong> ${fmtText(q.q, q.q_bn)}</div>
+      <div style="margin:6px 0;font-size:0.9rem;">
+        Your answer: <strong>${yourText}</strong> • Correct: <strong style="color:var(--success)">${ansText}</strong>
+      </div>
+      <div class="muted" style="font-size:0.86rem;">💡 ${fmtText(q.exp, q.exp_bn)}</div>
+    `;
+    list.appendChild(div);
+  });
+}
+
+// Keyboard Shortcuts for Quiz
+document.addEventListener("keydown", e => {
+  if (!document.getElementById("view-quiz").classList.contains("active")) return;
+  if (!state.quiz || document.getElementById("quiz-active").classList.contains("hidden")) return;
+  if (["1", "2", "3", "4"].includes(e.key)) selectOption(parseInt(e.key, 10) - 1);
+  else if (e.key.toLowerCase() === "n") document.getElementById("btn-next").click();
+  else if (e.key.toLowerCase() === "p") document.getElementById("btn-prev").click();
+  else if (e.key.toLowerCase() === "m") document.getElementById("btn-mark").click();
+});
+
+// ================= FLASHCARDS =================
+function loadFlashcards() {
+  const deck = document.getElementById("fc-deck").value;
+  state.fcDeck = window.WBPSC_DATA.flashcards.filter(c => deck === "ALL" || c.deck === deck);
+  state.fcIdx = 0;
+  renderFlashcard();
+}
+
+function renderFlashcard() {
+  const cardEl = document.getElementById("flashcard");
+  cardEl.classList.remove("flipped");
+  if (!state.fcDeck.length) return;
+  const c = state.fcDeck[state.fcIdx];
+  const isMastered = state.mastered.includes(c.id);
+  document.getElementById("fc-tag").textContent = isMastered ? `${c.deck} • Mastered ✓` : c.deck;
+  document.getElementById("fc-front-text").innerHTML = fmtText(c.front, c.front_bn);
+  document.getElementById("fc-back-text").innerHTML = fmtText(c.back, c.back_bn);
+  document.getElementById("fc-counter").textContent = `Card ${state.fcIdx + 1} / ${state.fcDeck.length}`;
+}
+
+document.getElementById("fc-deck").addEventListener("change", loadFlashcards);
+document.getElementById("flashcard").addEventListener("click", () => {
+  document.getElementById("flashcard").classList.toggle("flipped");
+});
+document.getElementById("fc-flip").addEventListener("click", () => {
+  document.getElementById("flashcard").classList.toggle("flipped");
+});
+document.getElementById("fc-prev").addEventListener("click", () => {
+  if (state.fcIdx > 0) { state.fcIdx--; renderFlashcard(); }
+});
+document.getElementById("fc-next").addEventListener("click", () => {
+  if (state.fcIdx < state.fcDeck.length - 1) { state.fcIdx++; renderFlashcard(); }
+});
+document.getElementById("fc-shuffle").addEventListener("click", () => {
+  state.fcDeck = shuffle(state.fcDeck);
+  state.fcIdx = 0;
+  renderFlashcard();
+});
+document.getElementById("fc-master").addEventListener("click", () => {
+  const c = state.fcDeck[state.fcIdx];
+  if (c && !state.mastered.includes(c.id)) {
+    state.mastered.push(c.id);
+    localStorage.setItem("wbpsc_mastered", JSON.stringify(state.mastered));
+  }
+  renderFlashcard();
+});
+
+// ================= HISTORY =================
+function renderHistory() {
+  const list = document.getElementById("history-list");
+  if (!state.history.length) {
+    list.innerHTML = `<p class="muted">No tests recorded yet. Complete a quiz to see your analytics here.</p>`;
+    return;
+  }
+  list.innerHTML = state.history.map(h => `
+    <div class="history-row">
+      <div>
+        <strong>${h.title}</strong>
+        <div class="muted" style="font-size:0.82rem;">${h.date}</div>
+      </div>
+      <div>
+        <strong>${h.net} / ${h.maxScore}</strong> • Accuracy: <strong>${h.accuracy}%</strong>
+        <span class="muted">(✓${h.correct} ✗${h.wrong} –${h.skipped})</span>
+      </div>
+    </div>
+  `).join("");
+}
+
+document.getElementById("btn-clear-history").addEventListener("click", () => {
+  state.history = [];
+  state.mastered = [];
+  localStorage.removeItem("wbpsc_history");
+  localStorage.removeItem("wbpsc_mastered");
+  renderHistory();
+  updateDashboardStats();
+});
+
+// ================= STUDY GUIDE (PATTERNS & CHAPTERS) =================
+document.querySelectorAll("#study-subtabs .pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#study-subtabs .pill").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    const tab = btn.dataset.study;
+    document.getElementById("study-patterns-panel").classList.toggle("hidden", tab !== "patterns");
+    document.getElementById("study-materials-panel").classList.toggle("hidden", tab !== "materials");
+    document.getElementById("study-updates-panel").classList.toggle("hidden", tab !== "updates");
+    if (tab === "updates") renderStudyUpdates();
+  });
+});
+
+function renderStudyUpdates() {
+  const list = document.getElementById("study-updates-list");
+  if (!list) return;
+  const items = window.WBPSC_STUDY_UPDATES || [];
+  if (!items.length) {
+    list.innerHTML = `<div class="card"><p class="muted">No exam topic updates yet. Run the daily updater script to fetch latest topics.</p></div>`;
+    return;
+  }
+  list.innerHTML = items.map(it => `
+    <div class="card ca-card">
+      <div class="ca-meta">
+        <span class="badge">${it.topicGroup}</span>
+        <span>📅 ${it.date}</span>
+      </div>
+      <h4 style="margin:0 0 6px;">${it.title}</h4>
+      <p style="margin:0;">${it.summary}</p>
+    </div>`).join("");
+}
+
+function renderExamPatterns() {
+  if (!window.WBPSC_STUDY) return;
+  const sel = document.getElementById("exam-selector");
+  sel.innerHTML = "";
+  window.WBPSC_STUDY.exams.forEach(ex => {
+    const b = document.createElement("button");
+    b.className = `pill ${ex.id === state.activeExam ? "active" : ""}`;
+    b.textContent = fmtInline(ex.name, ex.name_bn);
+    b.onclick = () => { state.activeExam = ex.id; renderExamPatterns(); };
+    sel.appendChild(b);
+  });
+
+  const ex = window.WBPSC_STUDY.exams.find(e => e.id === state.activeExam) || window.WBPSC_STUDY.exams[0];
+  const detail = document.getElementById("exam-pattern-detail");
+  const rows = ex.stages.map(s => `
+    <tr>
+      <td><strong>${s.stage}</strong></td>
+      <td>${s.marks}</td>
+      <td>${s.time}</td>
+      <td>${s.neg}</td>
+    </tr>`).join("");
+
+  const modBtns = ex.modules.map(m =>
+    `<button class="btn outline small" onclick="openStudyChapter('${m}')">📖 ${fmtSubject(m)}</button>`
+  ).join(" ");
+
+  detail.innerHTML = `
+    <h3 style="margin-top:0;">${fmtText(ex.name, ex.name_bn)}</h3>
+    <p><strong>Qualification:</strong> ${fmtInline(ex.qual, ex.qual_bn)}</p>
+    <table class="pattern-table">
+      <thead><tr><th>Stage</th><th>Marks &amp; Pattern</th><th>Duration</th><th>Negative Marking</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <div class="feedback-box">${fmtText(ex.focus, ex.focus_bn)}</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px;">
+      <strong>Recommended Study Modules:</strong> ${modBtns}
+    </div>
+  `;
+}
+
+function openStudyChapter(chapId) {
+  state.activeChapter = chapId;
+  document.querySelectorAll("#study-subtabs .pill").forEach(p => {
+    p.classList.toggle("active", p.dataset.study === "materials");
+  });
+  document.getElementById("study-patterns-panel").classList.add("hidden");
+  document.getElementById("study-materials-panel").classList.remove("hidden");
+  renderStudyChapters();
+}
+
+function renderStudyChapters() {
+  if (!window.WBPSC_STUDY) return;
+  const list = document.getElementById("chapter-list");
+  list.innerHTML = "";
+  window.WBPSC_STUDY.chapters.forEach(ch => {
+    const b = document.createElement("button");
+    b.className = `chap-btn ${ch.id === state.activeChapter ? "active" : ""}`;
+    b.textContent = fmtInline(ch.title, ch.title_bn);
+    b.onclick = () => { state.activeChapter = ch.id; renderStudyChapters(); };
+    list.appendChild(b);
+  });
+
+  const ch = window.WBPSC_STUDY.chapters.find(c => c.id === state.activeChapter) || window.WBPSC_STUDY.chapters[0];
+  const content = document.getElementById("chapter-content");
+  const secsHtml = ch.sections.map(sec => `
+    <div class="study-section">
+      <h4>${fmtText(sec.heading, sec.heading_bn)}</h4>
+      <div>${state.lang === "bn" ? (sec.body_bn || sec.body) : state.lang === "en" ? sec.body : `${sec.body}<div class="bn-sub" style="margin-top:8px;">${sec.body_bn || ""}</div>`}</div>
+    </div>`).join("");
+
+  content.innerHTML = `
+    <div class="review-header">
+      <div>
+        <span class="badge">${ch.examTag}</span>
+        <h3 style="margin:8px 0 0;">${fmtText(ch.title, ch.title_bn)}</h3>
+      </div>
+      <button class="btn primary" onclick="practiceChapter('${ch.id}')">Practice ${ch.id} MCQs →</button>
+    </div>
+    ${secsHtml}
+  `;
+}
+
+function practiceChapter(sub) {
+  startQuiz({
+    title: `${sub} Practice Drill`,
+    subject: sub,
+    count: 15,
+    pos: 1,
+    neg: 0,
+    mins: 15,
+    instant: true
+  });
+}
+
+// ================= DAILY CURRENT AFFAIRS =================
+function getAllCA() {
+  const base = window.WBPSC_CA || [];
+  return [...state.customCA, ...base].sort((a, b) => b.date.localeCompare(a.date));
+}
+
+function renderCAMonthFilters() {
+  const container = document.getElementById("ca-month-filters");
+  if (!container) return;
+  const months = [...new Set(getAllCA().map(i => (i.date || "").slice(0, 7)).filter(Boolean))].sort().reverse();
+  const fmtMonth = ym => {
+    const [y, m] = ym.split("-");
+    const names = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    return `${names[parseInt(m, 10) - 1] || m} ${y}`;
+  };
+  const allBtn = `<button class="pill ${state.caMonth === "ALL" ? "active" : ""}" data-month="ALL">All (${getAllCA().length})</button>`;
+  const mBtns = months.map(ym => {
+    const cnt = getAllCA().filter(i => i.date.startsWith(ym)).length;
+    return `<button class="pill ${state.caMonth === ym ? "active" : ""}" data-month="${ym}">${fmtMonth(ym)} (${cnt})</button>`;
+  }).join("");
+  container.innerHTML = allBtn + mBtns;
+  container.querySelectorAll(".pill").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.caMonth = btn.dataset.month;
+      renderCAMonthFilters();
+      renderCAFeed();
+    });
+  });
+}
+
+function renderCAFeed() {
+  renderCAMonthFilters();
+  const feed = document.getElementById("ca-feed");
+  if (!feed) return;
+  const items = getAllCA().filter(item => {
+    const matchCat = state.caFilter === "ALL" || item.category === state.caFilter;
+    const matchMonth = state.caMonth === "ALL" || item.date.startsWith(state.caMonth);
+    const matchDate = !state.caDate || item.date === state.caDate;
+    return matchCat && matchMonth && matchDate;
+  });
+  if (!items.length) {
+    feed.innerHTML = `<div class="card"><p class="muted">No current affairs entries match this filter. Try selecting "All" or add a daily entry above.</p></div>`;
+    return;
+  }
+  feed.innerHTML = items.map(item => `
+    <div class="card ca-card">
+      <div class="ca-meta">
+        <span class="badge">${item.category}</span>
+        <span>📅 ${item.date}</span>
+      </div>
+      <h3 style="margin:0 0 8px;">${fmtText(item.title, item.title_bn)}</h3>
+      <div>${fmtText(item.summary, item.summary_bn)}</div>
+      ${item.examTip ? `<div class="ca-tip">🎯 <strong>Exam Tip:</strong> ${item.examTip}</div>` : ""}
+    </div>`).join("");
+}
+
+document.getElementById("ca-date-filter").addEventListener("change", e => {
+  state.caDate = e.target.value;
+  renderCAFeed();
+});
+
+document.getElementById("btn-clear-ca-date").addEventListener("click", () => {
+  state.caDate = "";
+  document.getElementById("ca-date-filter").value = "";
+  renderCAFeed();
+});
+
+document.querySelectorAll("#ca-cat-filters .pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#ca-cat-filters .pill").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    state.caFilter = btn.dataset.cat;
+    renderCAFeed();
+  });
+});
+
+document.getElementById("btn-sync-ca-mobile").addEventListener("click", async () => {
+  const btn = document.getElementById("btn-sync-ca-mobile");
+  const orig = btn.textContent;
+  btn.textContent = "⏳ Fetching...";
+  btn.disabled = true;
+  const feeds = [
+    ["West Bengal", "https://news.google.com/rss/search?q=West+Bengal+government+OR+WBPSC+when:2d&hl=en-IN&gl=IN&ceid=IN:en"],
+    ["National", "https://news.google.com/rss/search?q=India+RBI+OR+ISRO+OR+Cabinet+when:2d&hl=en-IN&gl=IN&ceid=IN:en"]
+  ];
+  let added = 0;
+  const seen = new Set(getAllCA().map(i => (i.title || "").toLowerCase()));
+  try {
+    for (const [cat, rssUrl] of feeds) {
+      const api = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
+      const res = await fetch(api);
+      if (!res.ok) continue;
+      const data = await res.json();
+      (data.items || []).slice(0, 3).forEach(it => {
+        const title = (it.title || "").replace(/\s+-\s+[^-]+$/, "").trim();
+        if (!title || seen.has(title.toLowerCase())) return;
+        seen.add(title.toLowerCase());
+        const date = (it.pubDate || "").slice(0, 10) || new Date().toISOString().slice(0, 10);
+        state.customCA.unshift({
+          id: `CA-MOB-${Date.now()}-${added}`,
+          date,
+          category: cat,
+          title,
+          title_bn: "",
+          summary: title,
+          summary_bn: "",
+          examTip: `Live browser sync (${cat}).`,
+          mcq: null
+        });
+        added++;
+      });
+    }
+    if (added > 0) localStorage.setItem("wbpsc_custom_ca", JSON.stringify(state.customCA));
+    renderCAFeed();
+    btn.textContent = added > 0 ? `✓ Added ${added} New` : "✓ Up to Date";
+  } catch (err) {
+    btn.textContent = "⚠ Offline / Blocked";
+  } finally {
+    setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500);
+  }
+});
+
+document.getElementById("btn-toggle-add-ca").addEventListener("click", () => {
+  const box = document.getElementById("add-ca-form");
+  box.classList.toggle("hidden");
+  const dateInput = document.getElementById("ca-new-date");
+  if (!dateInput.value) dateInput.value = new Date().toISOString().slice(0, 10);
+});
+
+document.getElementById("btn-save-ca").addEventListener("click", () => {
+  const date = document.getElementById("ca-new-date").value || new Date().toISOString().slice(0, 10);
+  const category = document.getElementById("ca-new-cat").value;
+  const title = document.getElementById("ca-new-title").value.trim();
+  const title_bn = document.getElementById("ca-new-title-bn").value.trim();
+  const summary = document.getElementById("ca-new-summary").value.trim();
+  const summary_bn = document.getElementById("ca-new-summary-bn").value.trim();
+  if (!title && !title_bn) return;
+
+  state.customCA.unshift({
+    id: `CA-USER-${Date.now()}`,
+    date,
+    category,
+    title: title || title_bn,
+    title_bn: title_bn || title,
+    summary: summary || summary_bn,
+    summary_bn: summary_bn || summary,
+    examTip: "User-added daily update",
+    mcq: null
+  });
+  localStorage.setItem("wbpsc_custom_ca", JSON.stringify(state.customCA));
+  document.getElementById("ca-new-title").value = "";
+  document.getElementById("ca-new-title-bn").value = "";
+  document.getElementById("ca-new-summary").value = "";
+  document.getElementById("ca-new-summary-bn").value = "";
+  document.getElementById("add-ca-form").classList.add("hidden");
+  renderCAFeed();
+});
+
+document.getElementById("btn-ca-quiz").addEventListener("click", () => {
+  const caQs = getAllCA()
+    .filter(item => item.mcq)
+    .map((item, idx) => ({ id: `CAQ${idx}`, subject: "WB_GK", ...item.mcq }));
+  if (!caQs.length) return;
+  startQuiz({
+    title: "Daily Current Affairs Quiz",
+    subject: "ALL",
+    count: caQs.length,
+    pos: 1,
+    neg: 0.25,
+    mins: Math.max(5, caQs.length),
+    instant: true,
+    customQuestions: caQs
+  });
+});
+
+// Init
+applyLangButtons();
+updateDashboardStats();
+loadFlashcards();
+renderExamPatterns();
+renderStudyChapters();
+renderCAFeed();

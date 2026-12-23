@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WBPSC Exam Trainer — Interactive Quiz & Flashcards</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">WBPSC</span>
+      <div>
+        <h1>WBPSC Exam Trainer</h1>
+        <p class="subtitle">Clerkship • Miscellaneous • WBCS • Food SI</p>
+      </div>
+    </div>
+    <nav class="nav-tabs" role="tablist">
+      <button class="nav-btn active" data-view="home" id="nav-home">Dashboard</button>
+      <button class="nav-btn" data-view="study" id="nav-study">Study Guide</button>
+      <button class="nav-btn" data-view="ca" id="nav-ca">Daily CA</button>
+      <button class="nav-btn" data-view="quiz" id="nav-quiz">Mock &amp; Drills</button>
+      <button class="nav-btn" data-view="flashcards" id="nav-flashcards">Flashcards</button>
+      <button class="nav-btn" data-view="history" id="nav-history">Progress</button>
+    </nav>
+    <div class="header-controls">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="bi">EN+বাং</button>
+        <button class="lang-btn" data-lang="bn">বাংলা</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode">🌓</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- DASHBOARD VIEW -->
+    <section id="view-home" class="view active">
+      <div class="hero-card">
+        <div>
+          <h2>Train Smart for WBPSC Exams</h2>
+          <p>Realistic negative-marking mock tests, subject-wise drills with step-by-step explanations, and active-recall flashcards—100% offline.</p>
+        </div>
+        <div class="hero-stats" id="dashboard-stats">
+          <div class="stat-pill"><span id="stat-tests">0</span><small>Tests Taken</small></div>
+          <div class="stat-pill"><span id="stat-accuracy">0%</span><small>Avg Accuracy</small></div>
+          <div class="stat-pill"><span id="stat-cards">0</span><small>Cards Mastered</small></div>
+        </div>
+      </div>
+
+      <h3 class="section-title">Quick Start: Exam-Mode Mock Tests</h3>
+      <div class="grid-cards">
+        <div class="mode-card" data-preset="clerkship">
+          <div class="mode-tag">Part-I Pattern</div>
+          <h4>WBPSC Clerkship</h4>
+          <p>Balanced GS, Arithmetic &amp; English • <strong>+1 / -0.25</strong></p>
+          <button class="btn primary start-preset" data-preset="clerkship">Start 30Q Sprint (25m)</button>
+          <button class="btn outline start-preset-full" data-preset="clerkship">Full 100Q Mock (90m)</button>
+        </div>
+        <div class="mode-card" data-preset="misc">
+          <div class="mode-tag">Prelims Pattern</div>
+          <h4>WBPSC Miscellaneous</h4>
+          <p>GS (75%) &amp; Arithmetic (25%) • <strong>+2 / -0.50</strong></p>
+          <button class="btn primary start-preset" data-preset="misc">Start 40Q Sprint (35m)</button>
+        </div>
+        <div class="mode-card" data-preset="foodsi">
+          <div class="mode-tag">Written Pattern</div>
+          <h4>WBPSC Food SI</h4>
+          <p>GS (50%) &amp; Arithmetic (50%) • <strong>+1 / -0.33</strong></p>
+          <button class="btn primary start-preset" data-preset="foodsi">Start 40Q Sprint (35m)</button>
+        </div>
+        <div class="mode-card" data-preset="wbcs">
+          <div class="mode-tag">Prelims Pattern</div>
+          <h4>WBCS Prelims</h4>
+          <p>History, Polity, Geo, Science &amp; Math • <strong>+1 / -0.25</strong></p>
+          <button class="btn primary start-preset" data-preset="wbcs">Start 50Q Sprint (40m)</button>
+        </div>
+      </div>
+
+      <h3 class="section-title">Previous Year Question Papers (Solved PYQs 2018–2024)</h3>
+      <div class="grid-cards">
+        <div class="mode-card">
+          <div class="mode-tag">Official PYQ</div>
+          <h4>Clerkship 2024 (S1)</h4>
+          <p>15 Verified PYQs (GK, Math, English) • <strong>+1 / -0.25</strong></p>
+          <button class="btn primary start-pyq" data-pyq="clerkship2024">Practice 2024 PYQ</button>
+        </div>
+        <div class="mode-card">
+          <div class="mode-tag">Official PYQ</div>
+          <h4>Food SI 2019</h4>
+          <p>15 Verified PYQs (GK &amp; Arithmetic) • <strong>+1 / -0.33</strong></p>
+          <button class="btn primary start-pyq" data-pyq="foodsi2019">Practice 2019 PYQ</button>
+        </div>
+        <div class="mode-card">
+          <div class="mode-tag">Official PYQ</div>
+          <h4>Misc 2018 &amp; 2024</h4>
+          <p>15 Verified PYQs (GS &amp; Arithmetic) • <strong>+2 / -0.50</strong></p>
+          <button class="btn primary start-pyq" data-pyq="misc2024">Practice Misc PYQ</button>
+        </div>
+        <div class="mode-card">
+          <div class="mode-tag">Official PYQ</div>
+          <h4>WBCS Prelims 2023</h4>
+          <p>15 Verified PYQs (Hist, Geo, Pol, Sci) • <strong>+1 / -0.25</strong></p>
+          <button class="btn primary start-pyq" data-pyq="wbcs2023">Practice 2023 PYQ</button>
+        </div>
+      </div>
+
+      <h3 class="section-title">Custom Topic Drill</h3>
+      <div class="custom-builder card">
+        <div class="form-row">
+          <label>
+            <span>Subject / Topic</span>
+            <select id="custom-subject">
+              <option value="ALL">All Subjects (Mixed)</option>
+              <option value="History">Indian History &amp; National Movement</option>
+              <option value="Geography">Geography (India &amp; West Bengal)</option>
+              <option value="Polity">Indian Polity &amp; Economy</option>
+              <option value="Science">General Science &amp; EVS</option>
+              <option value="WB_GK">West Bengal Schemes &amp; Static GK</option>
+              <option value="Arithmetic">Arithmetic (Shortcuts)</option>
+              <option value="English">English Grammar &amp; Vocab</option>
+              <option value="Bengali">বাংলা ব্যাকরণ (Bengali Grammar)</option>
+            </select>
+          </label>
+          <label>
+            <span>Questions</span>
+            <select id="custom-count">
+              <option value="10">10 Questions</option>
+              <option value="20" selected>20 Questions</option>
+              <option value="30">30 Questions</option>
+              <option value="50">50 Questions</option>
+            </select>
+          </label>
+          <label>
+            <span>Mode</span>
+            <select id="custom-mode">
+              <option value="practice">Practice (Instant Feedback)</option>
+              <option value="exam">Timed Exam (-0.25 Negative)</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn primary" id="start-custom-btn">Launch Custom Drill</button>
+      </div>
+    </section>
+
+    <!-- STUDY GUIDE VIEW -->
+    <section id="view-study" class="view">
+      <div class="card study-topbar">
+        <div>
+          <h2 style="margin:0;">WBPSC Structured Study Guide</h2>
+          <p class="muted" style="margin:4px 0 0;">Separate exam patterns with distinctive subject materials &amp; explanations.</p>
+        </div>
+        <div class="filter-pills" id="study-subtabs">
+          <button class="pill active" data-study="patterns">Exam Patterns</button>
+          <button class="pill" data-study="materials">Subject Materials</button>
+          <button class="pill" data-study="updates">Latest Exam Topics</button>
+        </div>
+      </div>
+
+      <div id="study-patterns-panel">
+        <div class="filter-pills" id="exam-selector" style="margin-bottom:16px;"></div>
+        <div id="exam-pattern-detail" class="card"></div>
+      </div>
+
+      <div id="study-materials-panel" class="hidden">
+        <div class="study-layout">
+          <aside class="card study-sidebar">
+            <h4 style="margin-top:0;">Chapters</h4>
+            <div id="chapter-list" class="chapter-list"></div>
+          </aside>
+          <div id="chapter-content" class="card study-content"></div>
+        </div>
+      </div>
+
+      <div id="study-updates-panel" class="hidden">
+        <div id="study-updates-list" class="ca-feed"></div>
+      </div>
+    </section>
+
+    <!-- DAILY CURRENT AFFAIRS VIEW -->
+    <section id="view-ca" class="view">
+      <div class="card">
+        <div class="review-header">
+          <div>
+            <h2 style="margin:0;">Daily Current Affairs (দৈনিক সাম্প্রতিক ঘটনাবলি)</h2>
+            <p class="muted" style="margin:4px 0 0;">Updated with WB &amp; National/International exam-focused news.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn outline" id="btn-sync-ca-mobile" title="Fetch today's live news in browser (works on smartphones)">🔄 Fetch Today's News</button>
+            <button class="btn outline" id="btn-toggle-add-ca">+ Add Daily CA</button>
+            <button class="btn primary" id="btn-ca-quiz">Take CA Quiz</button>
+          </div>
+        </div>
+
+        <div id="add-ca-form" class="add-ca-box hidden">
+          <div class="form-row">
+            <label><span>Date</span><input type="date" id="ca-new-date" /></label>
+            <label><span>Category</span>
+              <select id="ca-new-cat">
+                <option value="West Bengal">West Bengal</option>
+                <option value="National">National</option>
+                <option value="International">International</option>
+                <option value="Awards & Sports">Awards &amp; Sports</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row">
+            <label><span>Title (English)</span><input type="text" id="ca-new-title" placeholder="Headline in English" /></label>
+            <label><span>শিরোনাম (বাংলা — ঐচ্ছিক)</span><input type="text" id="ca-new-title-bn" placeholder="বাংলা শিরোনাম" /></label>
+          </div>
+          <div class="form-row">
+            <label><span>Summary &amp; Exam Fact (English)</span><textarea id="ca-new-summary" rows="2" placeholder="Key facts for WBPSC"></textarea></label>
+            <label><span>সংক্ষিপ্ত বিবরণ (বাংলা — ঐচ্ছিক)</span><textarea id="ca-new-summary-bn" rows="2" placeholder="বাংলা বিবরণ"></textarea></label>
+          </div>
+          <button class="btn success" id="btn-save-ca">Save Entry</button>
+        </div>
+
+        <div class="ca-filter-bar" style="margin-top:12px;">
+          <div class="filter-pills" id="ca-month-filters"></div>
+          <div class="ca-date-picker">
+            <input type="date" id="ca-date-filter" title="Filter by specific date" />
+            <button class="btn outline small" id="btn-clear-ca-date">Clear Date</button>
+          </div>
+        </div>
+        <div class="filter-pills" id="ca-cat-filters" style="margin-top:10px;">
+          <button class="pill active" data-cat="ALL">All</button>
+          <button class="pill" data-cat="West Bengal">West Bengal</button>
+          <button class="pill" data-cat="National">National</button>
+          <button class="pill" data-cat="International">International</button>
+          <button class="pill" data-cat="Awards & Sports">Awards &amp; Sports</button>
+        </div>
+      </div>
+
+      <div id="ca-feed" class="ca-feed"></div>
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section id="view-quiz" class="view">
+      <div id="quiz-empty" class="card center-box">
+        <h3>No Active Test</h3>
+        <p>Select an Exam Preset or Custom Topic Drill from the Dashboard to begin.</p>
+        <button class="btn primary" onclick="switchView('home')">Go to Dashboard</button>
+      </div>
+
+      <div id="quiz-active" class="quiz-layout hidden">
+        <div class="quiz-main card">
+          <div class="quiz-header">
+            <div>
+              <span class="badge" id="q-subject-badge">Subject</span>
+              <span class="q-counter" id="q-counter">Question 1 of 20</span>
+            </div>
+            <div class="timer-box" id="timer-box">⏱ <span id="timer-display">20:00</span></div>
+          </div>
+
+          <div class="question-text" id="q-text">Question text goes here</div>
+          <div class="options-list" id="q-options"></div>
+
+          <div id="instant-feedback" class="feedback-box hidden"></div>
+
+          <div class="quiz-actions">
+            <button class="btn outline" id="btn-prev">← Previous</button>
+            <button class="btn warn" id="btn-mark">⚑ Mark for Review</button>
+            <button class="btn outline" id="btn-clear">Clear</button>
+            <button class="btn primary" id="btn-next">Next →</button>
+            <button class="btn danger" id="btn-submit">Submit Test</button>
+          </div>
+        </div>
+
+        <aside class="quiz-sidebar card">
+          <h4>Question Palette</h4>
+          <div class="palette-legend">
+            <span><i class="dot answered"></i> Answered</span>
+            <span><i class="dot marked"></i> Marked</span>
+            <span><i class="dot current"></i> Current</span>
+          </div>
+          <div class="palette-grid" id="q-palette"></div>
+          <div class="keyboard-hint">
+            Shortcuts: <code>1-4</code> Select • <code>N</code> Next • <code>P</code> Prev • <code>M</code> Mark
+          </div>
+        </aside>
+      </div>
+
+      <!-- RESULT VIEW -->
+      <div id="quiz-result" class="hidden">
+        <div class="card result-summary">
+          <div class="result-top">
+            <div>
+              <h2 id="res-title">Test Completed!</h2>
+              <p id="res-meta"></p>
+            </div>
+            <div class="net-score-box">
+              <small>Net Score</small>
+              <strong id="res-net">0.00</strong>
+            </div>
+          </div>
+
+          <div class="result-metrics">
+            <div class="metric"><span id="res-correct">0</span><small>Correct</small></div>
+            <div class="metric"><span id="res-wrong">0</span><small>Wrong</small></div>
+            <div class="metric"><span id="res-skipped">0</span><small>Skipped</small></div>
+            <div class="metric"><span id="res-acc">0%</span><small>Accuracy</small></div>
+            <div class="metric"><span id="res-time">0m 0s</span><small>Time Taken</small></div>
+          </div>
+
+          <h4>Subject-wise Performance</h4>
+          <div id="subject-breakdown" class="breakdown-list"></div>
+
+          <div class="result-actions">
+            <button class="btn primary" onclick="switchView('home')">Back to Dashboard</button>
+            <button class="btn outline" id="btn-retry-wrong">Retry Wrong Questions</button>
+          </div>
+        </div>
+
+        <div class="card review-card">
+          <div class="review-header">
+            <h3>Detailed Answer Review</h3>
+            <div class="filter-pills">
+              <button class="pill active" data-filter="all">All</button>
+              <button class="pill" data-filter="wrong">Wrong Only</button>
+              <button class="pill" data-filter="marked">Marked Only</button>
+            </div>
+          </div>
+          <div id="review-list" class="review-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLASHCARDS VIEW -->
+    <section id="view-flashcards" class="view">
+      <div class="card fc-controls">
+        <div class="fc-deck-select">
+          <label>
+            <span>Select Deck:</span>
+            <select id="fc-deck">
+              <option value="ALL">All Flashcards</option>
+              <option value="Articles">Constitutional Articles &amp; Polity</option>
+              <option value="Schemes">West Bengal Schemes &amp; Static GK</option>
+              <option value="English">Prepositions &amp; Phrasal Verbs</option>
+              <option value="Arithmetic">Arithmetic Short Tricks</option>
+              <option value="Science">Science: Vitamins, Diseases &amp; Units</option>
+              <option value="HistoryGeo">History &amp; WB Geography</option>
+              <option value="Bengali">বাংলা ব্যাকরণ (সন্ধি, সমাস, বাগধারা)</option>
+            </select>
+          </label>
+          <span class="fc-progress" id="fc-counter">Card 1 / 1</span>
+        </div>
+        <button class="btn outline" id="fc-shuffle">🔀 Shuffle</button>
+      </div>
+
+      <div class="flashcard-stage">
+        <div class="flashcard" id="flashcard">
+          <div class="flashcard-face flashcard-front">
+            <span class="badge" id="fc-tag">Deck</span>
+            <h3 id="fc-front-text">Click card or press Space to flip</h3>
+            <small class="hint">Click to reveal answer</small>
+          </div>
+          <div class="flashcard-face flashcard-back">
+            <span class="badge">Answer</span>
+            <div id="fc-back-text">Answer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fc-actions">
+        <button class="btn outline" id="fc-prev">← Prev</button>
+        <button class="btn warn" id="fc-flip">Flip Card</button>
+        <button class="btn success" id="fc-master">✓ Mark Mastered</button>
+        <button class="btn primary" id="fc-next">Next →</button>
+      </div>
+    </section>
+
+    <!-- PROGRESS / HISTORY VIEW -->
+    <section id="view-history" class="view">
+      <div class="card">
+        <div class="review-header">
+          <h3>Your Test History &amp; Weak-Area Log</h3>
+          <button class="btn danger small" id="btn-clear-history">Reset Progress</button>
+        </div>
+        <div id="history-list" class="history-list">
+          <p class="muted">No tests recorded yet. Complete a quiz to see your analytics here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="pyq_data.js"></script>
+  <script src="study_data.js"></script>
+  <script src="study_updates.js"></script>
+  <script src="current_affairs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

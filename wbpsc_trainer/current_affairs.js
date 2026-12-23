@@ -1,0 +1,610 @@
+// 6-Month+ Daily Current Affairs Database (Bilingual: EN + বাংলা)
+// Auto-updated by update_daily_ca.py or via the in-app '+ Add Daily CA' button.
+
+window.WBPSC_CA = [
+  {
+    "id": "CA-2026-12-23-1",
+    "date": "2026-12-23",
+    "category": "West Bengal",
+    "title": "West Bengal BHARSHA Scheme (Yuva Shakti Bharosa) — Jan 2027 Rollout",
+    "title_bn": "পশ্চিমবঙ্গের 'ভরসা' (BHARSHA) প্রকল্প — ২০২৭ সালের জানুয়ারিতে চালু হচ্ছে",
+    "summary": "Notified by the WB Dept. of Youth Services & Sports (Dec 2026 verification guidelines), the BHARSHA scheme provides monthly DBT financial assistance for up to 5 years to educated unemployed youth: ₹1,500/month (Madhyamik/HS/UG) and ₹2,000/month (Graduates/ITI).",
+    "summary_bn": "পশ্চিমবঙ্গের যুব কল্যাণ ও ক্রীড়া দপ্তর কর্তৃক ঘোষিত 'ভরসা' (BHARSHA) প্রকল্পে শিক্ষিত বেকার যুবকদের সর্বোচ্চ ৫ বছর পর্যন্ত মাসিক আর্থিক সহায়তা দেওয়া হবে: ₹১,৫০০/মাস (মাধ্যমিক/উচ্চমাধ্যমিক/স্নাতক পাঠরত) এবং ₹২,০০০/মাস (স্নাতক/ITI উত্তীর্ণ)।",
+    "examTip": "Remember the 2 slabs (₹1,500 vs ₹2,000) and the nodal department (Youth Services & Sports).",
+    "mcq": {
+      "q": "Under West Bengal's BHARSHA scheme (notified Dec 2026), what is the monthly assistance for completed Graduates/ITI trainees?",
+      "q_bn": "পশ্চিমবঙ্গের 'ভরসা' (BHARSHA) প্রকল্পে স্নাতক/ITI উত্তীর্ণদের মাসিক কত টাকা দেওয়া হবে?",
+      "options": [
+        "₹1,000",
+        "₹1,500",
+        "₹2,000",
+        "₹2,500"
+      ],
+      "options_bn": [
+        "১,০০০ টাকা",
+        "১,৫০০ টাকা",
+        "২,০০০ টাকা",
+        "২,৫০০ টাকা"
+      ],
+      "ans": 2,
+      "exp": "Tier 1 (Madhyamik/HS/UG) gets ₹1,500/month; Tier 2 (Graduates/ITI) gets ₹2,000/month.",
+      "exp_bn": "প্রথম স্তরে ₹১,৫০০/মাস এবং স্নাতক/ITI উত্তীর্ণরা ₹২,০০০/মাস পাবেন।"
+    }
+  },
+  {
+    "id": "CA-2026-12-22-1",
+    "date": "2026-12-22",
+    "category": "National",
+    "title": "Pavan Kapoor Appointed New Foreign Secretary of India",
+    "title_bn": "ভারতের নতুন বিদেশ সচিব (Foreign Secretary) নিযুক্ত হলেন পবন কাপুর",
+    "summary": "The Appointments Committee of the Cabinet (ACC) appointed senior diplomat and Deputy NSA Pavan Kapoor as India's new Foreign Secretary, succeeding Vikram Misri.",
+    "summary_bn": "ক্যাবিনেটের নিয়োগ কমিটি (ACC) প্রবীণ কূটনীতিক ও ডেপুটি NSA পবন কাপুরকে ভারতের নতুন বিদেশ সচিব হিসেবে নিযুক্ত করেছে; তিনি বিক্রম মিস্রির স্থলাভিষিক্ত হলেন।",
+    "examTip": "High-probability appointment question for Clerkship & Misc Prelims.",
+    "mcq": {
+      "q": "Who was appointed as India's new Foreign Secretary in December 2026, succeeding Vikram Misri?",
+      "q_bn": "২০২৬ সালের ডিসেম্বরে বিক্রম মিস্রির স্থলাভিষিক্ত হয়ে ভারতের নতুন বিদেশ সচিব কে নিযুক্ত হয়েছেন?",
+      "options": [
+        "Vinay Mohan Kwatra",
+        "Pavan Kapoor",
+        "S. Jaishankar",
+        "Harsh Vardhan Shringla"
+      ],
+      "options_bn": [
+        "বিনয় মোহন কোয়াত্রা",
+        "পবন কাপুর",
+        "এস. জয়শঙ্কর",
+        "হর্ষবর্ধন শ্রিংলা"
+      ],
+      "ans": 1,
+      "exp": "Senior diplomat Pavan Kapoor succeeded Vikram Misri as Foreign Secretary.",
+      "exp_bn": "পবন কাপুর বিক্রম মিস্রির পর ভারতের নতুন বিদেশ সচিব হিসেবে নিযুক্ত হয়েছেন।"
+    }
+  },
+  {
+    "id": "CA-2026-12-18-1",
+    "date": "2026-12-18",
+    "category": "West Bengal",
+    "title": "WBSEDCL 25-Year Power Purchase Agreement & 467 Jan Aushadhi Kendras",
+    "title_bn": "WBSEDCL-এর ২৫ বছরের বিদ্যুৎ চুক্তি ও পশ্চিমবঙ্গে ৪৬৭টি জন ঔষধি কেন্দ্র",
+    "summary": "WBSEDCL finalized a 25-year power purchase agreement on Dec 18, 2026 for state grid stability. State health announcements also highlighted 467 PM Jan Aushadhi Kendras and 100 AMRIT pharmacies across West Bengal.",
+    "summary_bn": "১৮ ডিসেম্বর ২০২৬-এ WBSEDCL রাজ্যের বিদ্যুৎ গ্রিড স্থিতিশীল রাখতে ২৫ বছরের বিদ্যুৎ ক্রয় চুক্তি চূড়ান্ত করেছে। পাশাপাশি রাজ্যে ৪৬৭টি জন ঔষধি কেন্দ্র ও ১০০টি অমৃত ফার্মেসি খোলার কথা ঘোষণা করা হয়েছে।",
+    "examTip": "Track WBSEDCL clean-power tie-ups and state health infrastructure numbers.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-15-1",
+    "date": "2026-12-15",
+    "category": "National",
+    "title": "Union Cabinet Approves ₹4,371 Crore VISTAR Scheme for Official Statistics",
+    "title_bn": "সরকারি পরিসংখ্যান আধুনিকীকরণে ₹৪,৩৭১ কোটির VISTAR প্রকল্প অনুমোদন",
+    "summary": "The Union Cabinet approved the VISTAR Scheme with an outlay of ₹4,371.10 crore (FY 2026–27 to 2030–31), implemented via MoSPI to modernize official statistics and economic censuses.",
+    "summary_bn": "কেন্দ্রীয় মন্ত্রিসভা ২০২৬–২৭ থেকে ২০৩০–৩১ অর্থবর্ষের জন্য MoSPI-এর মাধ্যমে ₹৪,৩৭১.১০ কোটি টাকার VISTAR প্রকল্প অনুমোদন করেছে।",
+    "examTip": "VISTAR Scheme = MoSPI, ₹4,371.10 crore outlay.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-12-1",
+    "date": "2026-12-12",
+    "category": "Awards & Sports",
+    "title": "Prof. Ashoke Sen Wins Oskar Klein Medal 2026; Supreme Court Reaches 38 Judges",
+    "title_bn": "অধ্যাপক অশোক সেন পেলেন 'অস্কার ক্লেইন মেডেল ২০২৬'; সুপ্রিম কোর্টে ৩৮ বিচারপতি",
+    "summary": "Theoretical physicist Prof. Ashoke Sen became the first Indian scientist to win the Oskar Klein Medal for string theory. Meanwhile, the Supreme Court reached its full sanctioned strength of 38 judges.",
+    "summary_bn": "বিখ্যাত তাত্ত্বিক পদার্থবিদ অধ্যাপক অশোক সেন স্ট্রিং থিওরিতে গবেষণার জন্য প্রথম ভারতীয় হিসেবে অস্কার ক্লেইন মেডেল জিতেছেন। সুপ্রিম কোর্টে ৩৮ জন বিচারপতির পূর্ণ আসন পূরণ হয়েছে।",
+    "examTip": "Prof. Ashoke Sen's award and SC's sanctioned strength (38) are classic WBPSC GK questions.",
+    "mcq": {
+      "q": "Which Indian physicist became the first Indian to win the Oskar Klein Medal 2026?",
+      "q_bn": "২০২৬ সালে প্রথম ভারতীয় হিসেবে কে 'অস্কার ক্লেইন মেডেল' লাভ করেছেন?",
+      "options": [
+        "Abhijit Banerjee",
+        "Ashoke Sen",
+        "C.N.R. Rao",
+        "K. Sivan"
+      ],
+      "options_bn": [
+        "অভিজিৎ বন্দ্যোপাধ্যায়",
+        "অশোক সেন",
+        "সি. এন. আর. রাও",
+        "কে. শিবন"
+      ],
+      "ans": 1,
+      "exp": "Theoretical physicist Prof. Ashoke Sen won the Oskar Klein Medal 2026 for string theory.",
+      "exp_bn": "অধ্যাপক অশোক সেন স্ট্রিং থিওরিতে গবেষণার জন্য ২০২৬ সালে অস্কার ক্লেইন মেডেল পেয়েছেন।"
+    }
+  },
+  {
+    "id": "CA-2026-12-08-1",
+    "date": "2026-12-08",
+    "category": "National",
+    "title": "ISRO Operationalises NVS-03 Navigation Satellite for NavIC Constellation",
+    "title_bn": "ISRO-র NVS-03 নেভিগেশন স্যাটেলাইট NavIC নেটওয়ার্কে সক্রিয় হলো",
+    "summary": "Launched aboard GSLV-F18 from Sriharikota, ISRO operationalized the NVS-03 navigation satellite in early December 2026, strengthening India's indigenous NavIC PNT services.",
+    "summary_bn": "শ্রীহরিকোটা থেকে GSLV-F18 রকেটের মাধ্যমে উৎক্ষেপিত NVS-03 স্যাটেলাইট ডিসেম্বর ২০২৬-এর শুরুতে সক্রিয় হয়ে ভারতের নিজস্ব NavIC পরিষেবাকে শক্তিশালী করেছে।",
+    "examTip": "NVS-03 = GSLV-F18, NavIC navigation system.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-05-1",
+    "date": "2026-12-05",
+    "category": "Awards & Sports",
+    "title": "Indian Women's Hockey Team Wins 4th Asian Champions Trophy; Lakshya Sen Wins Hylo Open",
+    "title_bn": "মহিলা এশিয়ান চ্যাম্পিয়ন্স ট্রফি জিতল ভারত; হাইলো ওপেন জয়ী লক্ষ্য সেন",
+    "summary": "India defeated China 3–1 in Bhopal to clinch their 4th Women's Asian Champions Trophy title. In badminton, Lakshya Sen captured the Hylo Open 2026 men's singles crown.",
+    "summary_bn": "ভোপালে চীনকে ৩–১ গোলে হারিয়ে ভারতীয় মহিলা হকি দল চতুর্থ এশিয়ান চ্যাম্পিয়ন্স ট্রফি জিতেছে। ব্যাডমিন্টনে লক্ষ্য সেন হাইলো ওপেন ২০২৬ পুরুষদের সিঙ্গলস খেতাব জয় করেছেন।",
+    "examTip": "Note the venue (Bhopal) and opponent (China 3–1).",
+    "mcq": {
+      "q": "Whom did the Indian women's hockey team defeat 3–1 in Bhopal to win their 4th Asian Champions Trophy title?",
+      "q_bn": "ভোপালে কাকে ৩–১ গোলে হারিয়ে ভারতীয় মহিলা হকি দল চতুর্থ এশিয়ান চ্যাম্পিয়ন্স ট্রফি জিতেছে?",
+      "options": [
+        "Japan",
+        "South Korea",
+        "China",
+        "Malaysia"
+      ],
+      "options_bn": [
+        "জাপান",
+        "দক্ষিণ কোরিয়া",
+        "চীন",
+        "মালয়েশিয়া"
+      ],
+      "ans": 2,
+      "exp": "India defeated China 3–1 in Bhopal to win their 4th Women's Asian Champions Trophy.",
+      "exp_bn": "ভারত চীনকে ৩–১ গোলে হারিয়ে চতুর্থবার এই খেতাব জিতেছে।"
+    }
+  },
+  {
+    "id": "CA-2026-11-28-1",
+    "date": "2026-11-28",
+    "category": "West Bengal",
+    "title": "West Bengal Investment Promotion Policy, 2026 Notified",
+    "title_bn": "পশ্চিমবঙ্গ বিনিয়োগ প্রসার নীতি, ২০২৬ বিজ্ঞপ্তি জারি",
+    "summary": "Formally notified in late November 2026, the policy provides outcome-linked incentives, time-bound approvals, and a dedicated incentive fund prioritizing thrust sectors and less-industrialized districts in WB.",
+    "summary_bn": "নভেম্বর ২০২৬-এর শেষে প্রকাশিত এই নীতিতে পশ্চিমবঙ্গে শিল্প বিনিয়োগ বাড়াতে সময়সীমাবদ্ধ অনুমোদন ও অনুন্নত জেলাগুলোতে বিশেষ প্রণোদনার ব্যবস্থা করা হয়েছে।",
+    "examTip": "Important for WBCS Mains / Miscellaneous economy & state policy questions.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-11-24-1",
+    "date": "2026-11-24",
+    "category": "International",
+    "title": "PM Modi Visits Canada; Annual Summits & GSOIA Security Pact Signed",
+    "title_bn": "প্রধানমন্ত্রীর কানাডা সফর; বার্ষিক শীর্ষ সম্মেলন ও GSOIA নিরাপত্তা চুক্তি স্বাক্ষর",
+    "summary": "During the first Indian PM visit to Canada since 2015, both nations institutionalized annual summits, signed the General Security of Information Agreement (GSOIA), and targeted a 2027 CEPA trade pact.",
+    "summary_bn": "২০১৫ সালের পর প্রথম ভারতীয় প্রধানমন্ত্রীর কানাডা সফরে বার্ষিক শীর্ষ সম্মেলন, GSOIA তথ্য নিরাপত্তা চুক্তি এবং ২০২৭ সালে CEPA বাণিজ্য চুক্তি স্বাক্ষরের সিদ্ধান্ত হয়।",
+    "examTip": "First Indian PM visit to Canada since 2015; GSOIA signed.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-11-20-1",
+    "date": "2026-11-20",
+    "category": "National",
+    "title": "India-Japan 2+2 Dialogue & Exercise Veer Guardian 2026",
+    "title_bn": "ভারত-জাপান ২+২ মন্ত্রী পর্যায়ের বৈঠক ও 'বীর গার্জিয়ান ২০২৬' মহড়া",
+    "summary": "In Tokyo, India and Japan expanded maritime cooperation, including Japanese fighter jet deployment to India for Exercise Veer Guardian and co-development of the UNICORN naval antenna system.",
+    "summary_bn": "টোকিওতে ভারত-জাপান ২+২ বৈঠকে 'বীর গার্জিয়ান ২০২৬' মহড়া এবং ভারতীয় নৌবাহিনীর জন্য UNICORN অ্যান্টেনা যৌথভাবে নির্মাণের চুক্তি হয়েছে।",
+    "examTip": "UNICORN antenna project = India & Japan.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-11-16-1",
+    "date": "2026-11-16",
+    "category": "National",
+    "title": "MoD Signs ₹1,976 Crore Deal for Barak Missile Upgrade; INS Vindhyagiri Delivered",
+    "title_bn": "নৌবাহিনীর বারাক মিসাইল উন্নয়নে ₹১,৯৭৬ কোটির চুক্তি; প্রজেক্ট ১৭এ-এর 'বিন্ধ্যগিরি' হস্তান্তর",
+    "summary": "The Ministry of Defence signed a ₹1,976.40 crore deal with IAI to upgrade the Navy's Barak missile system, while Project 17A stealth frigate delivery completed with Vindhyagiri.",
+    "summary_bn": "প্রতিরক্ষা মন্ত্রক নৌবাহিনীর বারাক মিসাইল আপগ্রেডের জন্য ইসরায়েলের IAI-এর সাথে ₹১,৯৭৬.৪০ কোটির চুক্তি করেছে এবং প্রজেক্ট ১৭এ-এর শেষ ফ্রিগেট 'বিন্ধ্যগিরি' হস্তান্তরিত হয়েছে।",
+    "examTip": "Project 17A stealth frigates completed with Vindhyagiri.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-11-13-1",
+    "date": "2026-11-13",
+    "category": "Awards & Sports",
+    "title": "National Sports Awards Presented by President Droupadi Murmu (Nov 13, 2026)",
+    "title_bn": "রাষ্ট্রপতি দ্রৌপদী মুর্মু কর্তৃক জাতীয় ক্রীড়া পুরস্কার প্রদান (১৩ নভেম্বর ২০২৬)",
+    "summary": "No Major Dhyan Chand Khel Ratna Award was conferred for this cycle. 17 athletes received the Arjuna Award (Vidit Gujrathi, Divya Deshmukh, Treesa Jolly, Gayatri Gopichand). Veteran footballer I. Arumainayagam won Arjuna Award (Lifetime).",
+    "summary_bn": "এই পর্বে কাউকে মেজর ধ্যানচাঁদ খেলরত্ন পুরস্কার দেওয়া হয়নি। ১৭ জন ক্রীড়াবিদ অর্জুন পুরস্কার এবং প্রাক্তন ফুটবলার আই. আরুমাইনয়াগম আজীবন অর্জুন পুরস্কার পেয়েছেন।",
+    "examTip": "Crucial fact: No Khel Ratna awarded; I. Arumainayagam won Arjuna Lifetime.",
+    "mcq": {
+      "q": "Who received the Arjuna Award (Lifetime) at the National Sports Awards presented on November 13, 2026?",
+      "q_bn": "১৩ নভেম্বর ২০২৬-এ প্রদত্ত জাতীয় ক্রীড়া পুরস্কারে কে আজীবন অর্জুন পুরস্কার (Lifetime) লাভ করেন?",
+      "options": [
+        "Bhaichung Bhutia",
+        "I. Arumainayagam",
+        "P.K. Banerjee",
+        "Sunil Chhetri"
+      ],
+      "options_bn": [
+        "বাইচুং ভুটিয়া",
+        "আই. আরুমাইনয়াগম",
+        "পি. কে. ব্যানার্জি",
+        "সুনীল ছেত্রী"
+      ],
+      "ans": 1,
+      "exp": "Veteran footballer I. Arumainayagam (1962 Asian Games gold squad) received the Arjuna Award (Lifetime).",
+      "exp_bn": "১৯৬২ এশিয়ান গেমস স্বর্ণজয়ী ফুটবলার আই. আরুমাইনয়াগম আজীবন অর্জুন পুরস্কার পেয়েছেন।"
+    }
+  },
+  {
+    "id": "CA-2026-11-09-1",
+    "date": "2026-11-09",
+    "category": "National",
+    "title": "₹14,500 Cr Energy Storage VGF & ₹2,814 Cr Critical Minerals Scheme Rolled Out",
+    "title_bn": "শক্তি সঞ্চয়ে ₹১৪,৫০০ কোটি এবং লিথিয়াম-নিকেল প্রক্রিয়াকরণে ₹২,৮১৪ কোটির প্রকল্প",
+    "summary": "India rolled out a ₹14,500 crore Viability Gap Funding scheme for 92 GWh grid-scale energy storage and a ₹2,814 crore capex scheme for critical mineral processing (lithium & nickel).",
+    "summary_bn": "গ্রিড-স্কেল এনার্জি স্টোরেজের জন্য ₹১৪,৫০০ কোটি এবং লিথিয়াম ও নিকেলের মতো ক্রিটিক্যাল মিনারেল প্রক্রিয়াকরণে ₹২,৮১৪ কোটি টাকার প্রকল্প চালু হয়েছে।",
+    "examTip": "Critical minerals focus: Lithium & Nickel processing plants.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-11-05-1",
+    "date": "2026-11-05",
+    "category": "West Bengal",
+    "title": "Indian Stamp (West Bengal Amendment) Bill & Land Reform Discussions",
+    "title_bn": "ভারতীয় স্ট্যাম্প (পশ্চিমবঙ্গ সংশোধনী) বিল ও ভূমি সংস্কার উদ্যোগ",
+    "summary": "Passed by the West Bengal Assembly to bring legal clarity and transparency to property transactions, safeguarding both landowners and developers while reducing disputes.",
+    "summary_bn": "সম্পত্তি কেনাবেচায় স্বচ্ছতা আনতে এবং জমির মালিক ও ডেভেলপারদের স্বার্থ সুরক্ষিত করতে পশ্চিমবঙ্গ বিধানসভায় ভারতীয় স্ট্যাম্প (পশ্চিমবঙ্গ সংশোধনী) বিল পাস হয়।",
+    "examTip": "Note recent WB Assembly legislative bills for WBCS & Misc.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-10-30-1",
+    "date": "2026-10-30",
+    "category": "National",
+    "title": "ISRO Launches NVS-03 Navigation Satellite Aboard GSLV-F18",
+    "title_bn": "GSLV-F18 রকেটে NVS-03 নেভিগেশন স্যাটেলাইট উৎক্ষেপণ করল ISRO",
+    "summary": "ISRO successfully launched the NVS-03 navigation satellite via GSLV-F18 on Oct 30, 2026, restoring robust Position, Navigation, and Timing (PNT) services for NavIC.",
+    "summary_bn": "৩০ অক্টোবর ২০২৬-এ ISRO শ্রীহরিকোটা থেকে GSLV-F18 রকেটের সাহায্যে NVS-03 নেভিগেশন স্যাটেলাইট সফলভাবে উৎক্ষেপণ করেছে।",
+    "examTip": "NVS-03 launched on October 30, 2026 via GSLV-F18.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-10-24-1",
+    "date": "2026-10-24",
+    "category": "National",
+    "title": "DAC Approves ₹2.12 Lakh Crore Domestic Defence Acquisition; Oct GST ₹2.31 Lakh Cr",
+    "title_bn": "প্রতিষ্ঠা খাতে ₹২.১২ লক্ষ কোটির দেশীয় প্রতিরক্ষা অনুমোদন; অক্টোবরে GST সংগ্রহ ₹২.৩১ লক্ষ কোটি",
+    "summary": "The Defence Acquisition Council cleared ₹2.12 lakh crore of domestic procurement in late October. Gross GST collections hit ₹2.31 lakh crore in October 2026 (+22.9% YoY).",
+    "summary_bn": "প্রতিরক্ষা ক্রয় পরিষদ (DAC) ₹২.১২ লক্ষ কোটির দেশীয় প্রতিরক্ষা সরঞ্জাম কেনার অনুমোদন দিয়েছে। অক্টোবর ২০২৬-এ মোট GST সংগ্রহ হয়েছে ₹২.৩১ লক্ষ কোটি টাকা।",
+    "examTip": "October 2026 gross GST = ₹2.31 lakh crore.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-10-18-1",
+    "date": "2026-10-18",
+    "category": "National",
+    "title": "RBI Hikes Repo Rate by 25 bps to 5.50%; India-New Zealand Trade Pact Enforced",
+    "title_bn": "RBI রেপো রেট ২৫ বেসিস পয়েন্ট বাড়িয়ে ৫.৫০% করল; ভারত-নিউজিল্যান্ড বাণিজ্য চুক্তি কার্যকর",
+    "summary": "In October 2026, the RBI MPC raised the policy repo rate by 25 bps to 5.50% as CPI touched 6.09%. Separately, the bilateral India-New Zealand trade deal came into force.",
+    "summary_bn": "অক্টোবর ২০২৬-এ RBI-এর MPC রেপো রেট ২৫ বেসিস পয়েন্ট বাড়িয়ে ৫.৫০% করেছে। পাশাপাশি ভারত-নিউজিল্যান্ড দ্বিপাক্ষিক বাণিজ্য চুক্তি কার্যকর হয়েছে।",
+    "examTip": "RBI Repo Rate hiked to 5.50% in Oct 2026.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-10-12-1",
+    "date": "2026-10-12",
+    "category": "International",
+    "title": "Nobel Prizes 2026 Announced — Medicine, Peace, Literature & Economics",
+    "title_bn": "নোবেল পুরস্কার ২০২৬ ঘোষণা — চিকিৎসা, শান্তি, সাহিত্য ও অর্থনীতি",
+    "summary": "2026 Nobel Laureates: Medicine — Karl Deisseroth, Peter Hegemann & Georg Nagel (optogenetics); Peace — Navi Pillay (South Africa); Literature — Anne Carson (Canada); Economic Sciences — Robert E. Hall & Michael Woodford.",
+    "summary_bn": "২০২৬ নোবেল বিজয়ী: চিকিৎসা — কার্ল ডেইসেরথ, পিটার হেগেম্যান ও জর্জ নাগেল (অপটোজেনেটিক্স); শান্তি — নাভি পিল্লাই (দক্ষিণ আফ্রিকা); সাহিত্য — অ্যান কারসন (কানাডা); অর্থনীতি — রবার্ট ই. হল ও মাইকেল উডফোর্ড।",
+    "examTip": "Memorize Peace (Navi Pillay) & Literature (Anne Carson) — most frequently asked in WBPSC.",
+    "mcq": {
+      "q": "Who won the 2026 Nobel Peace Prize for promoting peace and international law?",
+      "q_bn": "২০২৬ সালে শান্তিতে নোবেল পুরস্কার কে লাভ করেছেন?",
+      "options": [
+        "Maria Ressa",
+        "Navi Pillay",
+        "Anne Carson",
+        "Narges Mohammadi"
+      ],
+      "options_bn": [
+        "মারিয়া রেসা",
+        "নাভি পিল্লাই",
+        "অ্যান কারসন",
+        "নার্গিস মোহাম্মদি"
+      ],
+      "ans": 1,
+      "exp": "South African jurist Navi Pillay won the 2026 Nobel Peace Prize; Anne Carson won Literature.",
+      "exp_bn": "দক্ষিণ আফ্রিকার নাভি পিল্লাই শান্তিতে এবং কানাডার অ্যান কারসন সাহিত্যে ২০২৬ সালের নোবেল পান।"
+    }
+  },
+  {
+    "id": "CA-2026-10-08-1",
+    "date": "2026-10-08",
+    "category": "National",
+    "title": "10th India Mobile Congress & Sagarmanthan Maritime Summit in New Delhi",
+    "title_bn": "নয়াদিল্লিতে ১০ম ইন্ডিয়া মোবাইল কংগ্রেস ও 'সাগরমন্থন' সামুদ্রিক শীর্ষ সম্মেলন",
+    "summary": "New Delhi hosted the 10th India Mobile Congress at Yashobhoomi and the Sagarmanthan maritime dialogue bringing together leaders from 75 countries.",
+    "summary_bn": "নয়াদিল্লির যশোভূমিতে ১০ম ইন্ডিয়া মোবাইল কংগ্রেস এবং ৭৫টি দেশের প্রতিনিধিদের নিয়ে 'সাগরমন্থন' সামুদ্রিক সম্মেলন অনুষ্ঠিত হয়েছে।",
+    "examTip": "Sagarmanthan = Maritime summit in New Delhi (75 countries).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-10-04-1",
+    "date": "2026-10-04",
+    "category": "Awards & Sports",
+    "title": "20th Asian Games (Aichi-Nagoya, Japan) Concludes — India Wins 85 Medals",
+    "title_bn": "২০তম এশিয়ান গেমস (জাপান) সমাপ্ত — ভারতের ৮৫টি পদক জয়",
+    "summary": "At the 20th Asian Games (Sept 19 – Oct 4, 2026) in Aichi-Nagoya, India finished 4th overall with 85 medals (21 Gold, 27 Silver, 37 Bronze). The Indian women's hockey team won Asian Games gold after 44 years.",
+    "summary_bn": "জাপানের আইচি-নাগোয়াতে অনুষ্ঠিত ২০তম এশিয়ান গেমসে ভারত মোট ৮৫টি পদক (২১ সোনা, ২৭ রুপো, ৩৭ ব্রোঞ্জ) নিয়ে চতুর্থ স্থান অর্জন করেছে। ৪৪ বছর পর ভারতীয় মহিলা হকি দল সোনা জিতেছে।",
+    "examTip": "Remember India's exact Asian Games 2026 tally: 85 medals (21G, 27S, 37B), 4th place.",
+    "mcq": {
+      "q": "How many total medals did India win at the 20th Asian Games (2026) in Aichi-Nagoya, Japan?",
+      "q_bn": "জাপানে অনুষ্ঠিত ২০তম এশিয়ান গেমস (২০২৬)-এ ভারত মোট কতগুলি পদক জিতেছে?",
+      "options": [
+        "71",
+        "85",
+        "92",
+        "107"
+      ],
+      "options_bn": [
+        "৭১টি",
+        "৮৫টি",
+        "৯২টি",
+        "১০৭টি"
+      ],
+      "ans": 1,
+      "exp": "India finished 4th with 85 medals: 21 Gold, 27 Silver, and 37 Bronze.",
+      "exp_bn": "ভারত ২১টি সোনা, ২৭টি রুপো ও ৩৭টি ব্রোঞ্জসহ মোট ৮৫টি পদক জিতে ৪র্থ স্থানে শেষ করেছে।"
+    }
+  },
+  {
+    "id": "CA-2026-10-02-1",
+    "date": "2026-10-02",
+    "category": "West Bengal",
+    "title": "Bengal Ascends 2026 Investment Conclave & Green Power Focus",
+    "title_bn": "'বেঙ্গল অ্যাসেন্ডস ২০২৬' শিল্প সম্মেলন ও গ্রিন পাওয়ার উদ্যোগ",
+    "summary": "The Bengal Ascends 2026 industrial conclave highlighted West Bengal's push for green energy, 24x7 commercial operations, and infrastructure scaling to attract private investment.",
+    "summary_bn": "'বেঙ্গল অ্যাসেন্ডস ২০২৬' শিল্প সম্মেলনে পশ্চিমবঙ্গে গ্রিন পাওয়ার, ২৪ ঘণ্টা বাণিজ্যিক পরিষেবা ও পরিকাঠামো উন্নয়নের ওপর গুরুত্ব দেওয়া হয়েছে।",
+    "examTip": "Connect Bengal Ascends 2026 with WB Investment Promotion Policy 2026.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-09-28-1",
+    "date": "2026-09-28",
+    "category": "International",
+    "title": "ASEAN-India Maritime Exercise (AIME-2026) at Subic Bay & Exercise KAZIND-2026",
+    "title_bn": "ফিলিপাইনের সুবিক বে-তে ASEAN-ভারত সামুদ্রিক মহড়া (AIME-2026) ও KAZIND-2026",
+    "summary": "Indian Navy ships INS Sahyadri and INS Kulish participated in AIME-2026 at Subic Bay, Philippines under the theme 'Anchored in Trust, United at Sea'. The 9th India-Kazakhstan Exercise KAZIND-2026 also began.",
+    "summary_bn": "ফিলিপাইনের সুবিক বে-তে AIME-2026 মহড়ায় ভারতীয় নৌবাহিনীর INS সহ্যাদ্রি ও INS কুলিশ অংশ নেয়। পাশাপাশি ভারত-কাজাখস্তান যৌথ সামরিক মহড়া KAZIND-2026 শুরু হয়।",
+    "examTip": "AIME-2026 ships: INS Sahyadri & INS Kulish (Subic Bay).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-09-19-1",
+    "date": "2026-09-19",
+    "category": "Awards & Sports",
+    "title": "20th Asian Games Opens in Aichi-Nagoya; Spain & Italy FIFA Milestones",
+    "title_bn": "আইচি-নাগোয়াতে ২০তম এশিয়ান গেমস শুরু; ফিফা বিশ্বকাপে স্পেন ও ইতালির সাফল্য",
+    "summary": "The 20th Asian Games kicked off in Japan on Sept 19, 2026. In global football 2026, Spain won the expanded 48-team FIFA World Cup while Italy claimed their maiden FIFA U-17 World Cup title in Qatar.",
+    "summary_bn": "১৯ সেপ্টেম্বর জাপানে ২০তম এশিয়ান গেমস শুরু হয়। আন্তর্জাতিক ফুটবলে স্পেন ৪৮ দলের ফিফা বিশ্বকাপ জিতেছে এবং ইতালি কাতারে প্রথমবার ফিফা অনূর্ধ্ব-১৭ বিশ্বকাপ জিতেছে।",
+    "examTip": "Spain = Senior FIFA World Cup 2026; Italy = FIFA U-17 World Cup 2026.",
+    "mcq": {
+      "q": "Which country won its maiden FIFA U-17 World Cup title in Qatar in 2026?",
+      "q_bn": "২০২৬ সালে কাতারে প্রথমবারের মতো ফিফা অনূর্ধ্ব-১৭ বিশ্বকাপ জিতেছে কোন দেশ?",
+      "options": [
+        "Spain",
+        "Brazil",
+        "Italy",
+        "Argentina"
+      ],
+      "options_bn": [
+        "স্পেন",
+        "ব্রাজিল",
+        "ইতালি",
+        "আর্জেন্টিনা"
+      ],
+      "ans": 2,
+      "exp": "Italy won its maiden FIFA U-17 World Cup title in Qatar; Spain won the senior FIFA World Cup.",
+      "exp_bn": "ইতালি প্রথমবার ফিফা অনূর্ধ্ব-১৭ বিশ্বকাপ জিতেছে এবং স্পেন সিনিয়র ফিফা বিশ্বকাপ জিতেছে।"
+    }
+  },
+  {
+    "id": "CA-2026-09-13-1",
+    "date": "2026-09-13",
+    "category": "International",
+    "title": "India Hosts 18th BRICS Summit in New Delhi; New Delhi Declaration Adopted",
+    "title_bn": "নয়াদিল্লিতে ১৮তম ব্রিকস (BRICS) শীর্ষ সম্মেলন অনুষ্ঠিত; নিউ দিল্লি ঘোষণাপত্র গৃহীত",
+    "summary": "Under its 2026 chairship, India hosted the 18th BRICS Summit (Sept 12–13, 2026) in New Delhi on the theme 'Building for Resilience, Innovation, Cooperation and Sustainability', adopting the New Delhi Declaration.",
+    "summary_bn": "ভারতের সভাপতিত্বে ১২–১৩ সেপ্টেম্বর ২০২৬-এ নয়াদিল্লিতে ১৮তম ব্রিকস শীর্ষ সম্মেলন অনুষ্ঠিত হয় এবং 'নিউ দিল্লি ডিক্লারেশন' গৃহীত হয়।",
+    "examTip": "18th BRICS Summit 2026 Host = India (New Delhi).",
+    "mcq": {
+      "q": "Which country hosted the 18th BRICS Summit in September 2026?",
+      "q_bn": "২০২৬ সালের সেপ্টেম্বরে ১৮তম ব্রিকস (BRICS) শীর্ষ সম্মেলন কোন দেশে অনুষ্ঠিত হয়েছে?",
+      "options": [
+        "Brazil",
+        "Russia",
+        "India",
+        "South Africa"
+      ],
+      "options_bn": [
+        "ব্রাজিল",
+        "রাশিয়া",
+        "ভারত",
+        "দক্ষিণ আফ্রিকা"
+      ],
+      "ans": 2,
+      "exp": "India hosted the 18th BRICS Summit in New Delhi on Sept 12–13, 2026.",
+      "exp_bn": "ভারত নয়াদিল্লিতে ১৮তম ব্রিকস শীর্ষ সম্মেলনের আয়োজন করেছে।"
+    }
+  },
+  {
+    "id": "CA-2026-09-08-1",
+    "date": "2026-09-08",
+    "category": "National",
+    "title": "Khelo India & Sports Infrastructure Outlay Scaled to ₹36,441 Crore",
+    "title_bn": "খেলো ইন্ডিয়া ও ক্রীড়া পরিকাঠামোয় ৩৬,৪৪১ কোটি টাকার বৃহৎ বাজেট বরাদ্দ",
+    "summary": "The Department of Sports announced a ₹36,441 crore multi-year outlay (up to 2030–31) for Khelo India and National Sports Federations, plus a blueprint for 1,000 accredited sports academies nationwide.",
+    "summary_bn": "ক্রীড়া দপ্তর ২০৩০–৩১ সাল পর্যন্ত খেলো ইন্ডিয়া ও ক্রীড়া পরিকাঠামোর জন্য ৩৬,৪৪১ কোটি টাকা বরাদ্দ এবং দেশজুড়ে ১,০০০টি স্বীকৃত স্পোর্টস অ্যাকাডেমি গড়ার পরিকল্পনা ঘোষণা করেছে।",
+    "examTip": "Note the target of 1,000 accredited sports academies and ₹36,441 crore outlay.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-09-04-1",
+    "date": "2026-09-04",
+    "category": "National",
+    "title": "ISRO Launches EOS-05 Geosynchronous Imaging Satellite via GSLV-F17",
+    "title_bn": "GSLV-F17 রকেটে ভারতের প্রথম জিওসিনক্রোনাস ইমেজিং স্যাটেলাইট EOS-05 উৎক্ষেপণ",
+    "summary": "On September 4, 2026, ISRO launched EOS-05 aboard GSLV-F17 from Sriharikota — India's first imaging satellite designed specifically to operate from a geosynchronous orbit.",
+    "summary_bn": "৪ সেপ্টেম্বর ২০২৬-এ ISRO শ্রীহরিকোটা থেকে GSLV-F17 রকেটে EOS-05 উৎক্ষেপণ করেছে, যা জিওসিনক্রোনাস কক্ষপথ থেকে ভারতের প্রথম ইমেজিং স্যাটেলাইট।",
+    "examTip": "EOS-05 = India's 1st geosynchronous imaging satellite (GSLV-F17).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-09-02-1",
+    "date": "2026-09-02",
+    "category": "National",
+    "title": "India's Q1 FY2026–27 Real GDP Grows 7.8%; PMMSY Fisheries Projects Launched",
+    "title_bn": "প্রথম ত্রৈমাসিকে ভারতের GDP বৃদ্ধি ৭.৮%; PMMSY মৎস্য পরিকাঠামো প্রকল্প চালু",
+    "summary": "India's real GDP grew 7.8% in Q1 FY2026–27. Separately, fisheries infrastructure projects worth over ₹36 crore were rolled out under Pradhan Mantri Matsya Sampada Yojana (PMMSY).",
+    "summary_bn": "২০২৬–২৭ অর্থবর্ষের প্রথম ত্রৈমাসিকে ভারতের প্রকৃত GDP বৃদ্ধির হার ছিল ৭.৮%। পাশাপাশি PMMSY প্রকল্পের অধীনে মৎস্য পরিকাঠামো প্রকল্প চালু হয়েছে।",
+    "examTip": "Q1 FY27 GDP growth = 7.8%.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-08-31-1",
+    "date": "2026-08-31",
+    "category": "National",
+    "title": "Air Marshal Sandeep Thareja Appointed DGAFMS; Anurag Jain Named NITI Aayog CEO",
+    "title_bn": "নতুন DGAFMS এয়ার মার্শাল সন্দীপ থারেজা; নীতি আয়োগের CEO অনুরাগ জৈন",
+    "summary": "Air Marshal Sandeep Thareja assumed charge as Director General Armed Forces Medical Services (DGAFMS) on Aug 31, 2026. Anurag Jain took charge as CEO of NITI Aayog.",
+    "summary_bn": "৩১ আগস্ট ২০২৬-এ এয়ার মার্শাল সন্দীপ থারেজা DGAFMS হিসেবে দায়িত্ব গ্রহণ করেন এবং অনুরাগ জৈন নীতি আয়োগের নতুন CEO নিযুক্ত হন।",
+    "examTip": "NITI Aayog CEO = Anurag Jain.",
+    "mcq": {
+      "q": "Who took charge as the CEO of NITI Aayog in mid-2026?",
+      "q_bn": "২০২৬ সালে নীতি আয়োগের নতুন CEO হিসেবে কে দায়িত্ব গ্রহণ করেছেন?",
+      "options": [
+        "B.V.R. Subrahmanyam",
+        "Anurag Jain",
+        "Parameswaran Iyer",
+        "Amitabh Kant"
+      ],
+      "options_bn": [
+        "বি. ভি. আর. সুব্রহ্মণ্যম",
+        "অনুরাগ জৈন",
+        "পরমেশ্বরন আইয়ার",
+        "অমিতাভ কান্ত"
+      ],
+      "ans": 1,
+      "exp": "Anurag Jain took charge as CEO of NITI Aayog.",
+      "exp_bn": "অনুরাগ জৈন নীতি আয়োগের CEO হিসেবে দায়িত্ব গ্রহণ করেছেন।"
+    }
+  },
+  {
+    "id": "CA-2026-08-22-1",
+    "date": "2026-08-22",
+    "category": "International",
+    "title": "8th BRICS Youth Energy Summit Hosted by India; Prof. Bimal Patel Elected to ITLOS",
+    "title_bn": "ভারতে ৮ম ব্রিকস যুব শক্তি সম্মেলন; ITLOS-এর বিচারক নির্বাচিত অধ্যাপক বিমল প্যাটেল",
+    "summary": "India hosted the 8th BRICS Youth Energy Summit under the theme 'Energy for All'. Separately, Indian jurist Prof. Bimal N. Patel was elected Judge of the International Tribunal for the Law of the Sea (ITLOS) for 2026–2035.",
+    "summary_bn": "ভারত 'এনার্জি ফর অল' থিমে ৮ম ব্রিকস যুব শক্তি সম্মেলনের আয়োজন করে। অধ্যাপক বিমল এন. প্যাটেল ২০২৬–২০৩৫ মেয়াদের জন্য ITLOS-এর বিচারক নির্বাচিত হয়েছেন।",
+    "examTip": "Prof. Bimal N. Patel = ITLOS Judge (2026–2035).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-08-18-1",
+    "date": "2026-08-18",
+    "category": "Awards & Sports",
+    "title": "National Sports Awards 2025 Cycle Announced — Army Paralympic Node Honoured",
+    "title_bn": "জাতীয় ক্রীড়া পুরস্কার ঘোষণা — রাষ্ট্রীয় খেল প্রোৎসাহন পুরস্কার পেল আর্মি প্যারালিম্পিক নোড",
+    "summary": "On August 18, 2026, the Ministry of Youth Affairs & Sports announced the National Sports Awards list: 17 Arjuna Awards, Dronacharya Awards, and Rashtriya Khel Protsahan Puraskar to Army Paralympic Node, Pune.",
+    "summary_bn": "১৮ আগস্ট ২০২৬-এ কেন্দ্রীয় ক্রীড়া মন্ত্রক জাতীয় ক্রীড়া পুরস্কার ঘোষণা করে: ১৭ জন অর্জুন, দ্রোণাচার্য এবং পুনের আর্মি প্যারালিম্পিক নোড রাষ্ট্রীয় খেল প্রোৎসাহন পুরস্কারের জন্য নির্বাচিত হয়।",
+    "examTip": "Army Paralympic Node, Pune = Rashtriya Khel Protsahan Puraskar.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-08-10-1",
+    "date": "2026-08-10",
+    "category": "National",
+    "title": "RBI Keeps Repo Rate at 5.25% (Aug 2026); S. Somanath & Anand Mahindra on RBI Board",
+    "title_bn": "RBI রেপো রেট ৫.২৫% অপরিবর্তিত রাখল; RBI বোর্ডে এস. সোমনাথ ও আনন্দ মহিন্দ্রা",
+    "summary": "In August 2026, RBI held the repo rate at 5.25% and raised FY27 GDP growth forecast to 6.7%. Former ISRO chief S. Somanath and Anand Mahindra were appointed part-time directors on the RBI Central Board.",
+    "summary_bn": "আগস্ট ২০২৬-এ RBI রেপো রেট ৫.২৫% অপরিবর্তিত রেখে ২০২৬–২৭ অর্থবর্ষের GDP বৃদ্ধির পূর্বাভাস ৬.৭% করে। প্রাক্তন ISRO প্রধান এস. সোমনাথ ও আনন্দ মহিন্দ্রা RBI সেন্ট্রাল বোর্ডের ডিরেক্টর নিযুক্ত হন।",
+    "examTip": "Former ISRO Chairman S. Somanath appointed to RBI Central Board.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-08-02-1",
+    "date": "2026-08-02",
+    "category": "Awards & Sports",
+    "title": "Glasgow Commonwealth Games 2026 Concludes — India Wins 39 Medals (4th Place)",
+    "title_bn": "গ্লাসগো কমনওয়েলথ গেমস ২০২৬ সমাপ্ত — ৩৯টি পদকসহ ভারত চতুর্থ স্থানে",
+    "summary": "Held from July 23 to August 2, 2026 in Glasgow, India finished 4th in the medal tally with 39 medals (13 Gold, 17 Silver, 9 Bronze). India also advanced its bid for hosting the 2030 Commonwealth Games.",
+    "summary_bn": "২৩ জুলাই থেকে ২ আগস্ট ২০২৬ পর্যন্ত গ্লাসগোতে অনুষ্ঠিত কমনওয়েলথ গেমসে ভারত ১৩টি সোনা, ১৭টি রুপো ও ৯টি ব্রোঞ্জসহ মোট ৩৯টি পদক নিয়ে ৪র্থ স্থান অধিকার করে।",
+    "examTip": "CWG 2026 (Glasgow) India tally: 39 medals (13G, 17S, 9B), 4th place.",
+    "mcq": {
+      "q": "How many medals did India win at the 2026 Commonwealth Games in Glasgow?",
+      "q_bn": "২০২৬ সালের গ্লাসগো কমনওয়েলথ গেমসে ভারত মোট কতগুলি পদক জিতেছে?",
+      "options": [
+        "32",
+        "39",
+        "45",
+        "61"
+      ],
+      "options_bn": [
+        "৩২টি",
+        "৩৯টি",
+        "৪৫টি",
+        "৬১টি"
+      ],
+      "ans": 1,
+      "exp": "India finished 4th at Glasgow CWG 2026 with 39 medals (13 Gold, 17 Silver, 9 Bronze).",
+      "exp_bn": "ভারত ১৩ সোনা, ১৭ রুপো ও ৯ ব্রোঞ্জসহ মোট ৩৯টি পদক নিয়ে ৪র্থ স্থানে ছিল।"
+    }
+  },
+  {
+    "id": "CA-2026-07-28-1",
+    "date": "2026-07-28",
+    "category": "National",
+    "title": "Public Exams (Prevention of Unfair Means) Amendment & Taxation Laws Bill 2026",
+    "title_bn": "পাবলিক এক্সামস (অনিয়ম প্রতিরোধ) সংশোধনী ও কর আইন বিল ২০২৬",
+    "summary": "The Union Government advanced amendments to the Public Examinations (Prevention of Unfair Means) framework with fast-track courts against paper leaks, alongside the Taxation and Other Laws (Amendment) Bill, 2026.",
+    "summary_bn": "প্রশ্নপত্র ফাঁস রুখতে ফাস্ট-ট্র্যাক আদালতসহ পাবলিক এক্সামস সংশোধনী এবং কর ও অন্যান্য আইন (সংশোধনী) বিল ২০২৬ পেশ করা হয়।",
+    "examTip": "Important legislative updates for Polity & Governance.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-07-23-1",
+    "date": "2026-07-23",
+    "category": "National",
+    "title": "National Anti-Doping Act Enforcement & Glasgow CWG Opening",
+    "title_bn": "জাতীয় ডোপিং-বিরোধী আইন কার্যকর ও গ্লাসগো কমনওয়েলথ গেমসের সূচনা",
+    "summary": "The National Anti-Doping Act, 2022 and its amendments came into full force in July 2026, strengthening clean-sport governance across Indian federations as the Glasgow Commonwealth Games opened on July 23.",
+    "summary_bn": "জুলাই ২০২৬-এ জাতীয় ডোপিং-বিরোধী আইন সম্পূর্ণভাবে কার্যকর হয় এবং ২৩ জুলাই গ্লাসগো কমনওয়েলথ গেমসের উদ্বোধন হয়।",
+    "examTip": "National Anti-Doping Act came into full force in July 2026.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-07-18-1",
+    "date": "2026-07-18",
+    "category": "National",
+    "title": "Swaminathan Janakiraman Re-appointed RBI Deputy Governor; NCRB & BPR&D Chiefs Named",
+    "title_bn": "RBI ডেপুটি গভর্নর স্বামীনাথন জানকিরামনের মেয়াদ বৃদ্ধি; NCRB ও BPR&D-এর নতুন প্রধান",
+    "summary": "Swaminathan Janakiraman received a 2-year extension as RBI Deputy Governor. Alok Mittal was appointed DG of BPR&D and Amit Garg was designated to head the NCRB.",
+    "summary_bn": "স্বামীনাথন জানকিরামন RBI-এর ডেপুটি গভর্নর হিসেবে ২ বছরের মেয়াদ বৃদ্ধি পেয়েছেন। অলোক মিত্তল BPR&D-এর প্রধান এবং অমিত গর্গ NCRB-র প্রধান নিযুক্ত হয়েছেন।",
+    "examTip": "Track RBI Deputy Governor & NCRB/BPR&D appointments.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-07-10-1",
+    "date": "2026-07-10",
+    "category": "West Bengal",
+    "title": "West Bengal Assembly Administrative Transition & Legislative Priorities (Mid-2026)",
+    "title_bn": "পশ্চিমবঙ্গ বিধানসভা নির্বাচন-পরবর্তী নতুন সরকার ও প্রশাসনিক সংস্কার (জুলাই ২০২৬)",
+    "summary": "Following the mid-2026 West Bengal Assembly election transition, the new state administration initiated transparency reforms in land administration, urban sanitation allocations, and industrial ease-of-doing-business policies.",
+    "summary_bn": "২০২৬-এর মাঝামাঝি পশ্চিমবঙ্গ বিধানসভা নির্বাচনের পর নতুন রাজ্য সরকার ভূমি প্রশাসন, পুরসভাগুলোর বর্জ্য ব্যবস্থাপনা ও শিল্পে বিনিয়োগ সহজতর করার একাধিক উদ্যোগ গ্রহণ করে।",
+    "examTip": "Keep track of post-election WB cabinet portfolios and new legislative bills.",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-07-04-1",
+    "date": "2026-07-04",
+    "category": "International",
+    "title": "India-UK CETA Progress & India's Space Economy Target ($40–45 Billion)",
+    "title_bn": "ভারত-ব্রিটেন বাণিজ্য চুক্তি (CETA) অগ্রগতি ও ভারতের মহাকাশ অর্থনীতির লক্ষ্যমাত্রা ($৪০–৪৫ বিলিয়ন)",
+    "summary": "India advanced trade talks under the India-UK CETA framework while space sector reviews highlighted India's target to scale its space economy toward $40–45 billion alongside Gaganyaan preparations.",
+    "summary_bn": "ভারত-ব্রিটেন CETA বাণিজ্য চুক্তির অগ্রগতির পাশাপাশি গগনযান মিশনের প্রস্তুতি ও ভারতের মহাকাশ অর্থনীতিকে ৪০–৪৫ বিলিয়ন ডলারে নিয়ে যাওয়ার লক্ষ্যমাত্রা আলোচিত হয়।",
+    "examTip": "Space economy target = $40–45 billion.",
+    "mcq": null
+  }
+];
