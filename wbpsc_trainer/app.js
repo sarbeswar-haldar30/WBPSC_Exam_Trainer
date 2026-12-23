@@ -1026,9 +1026,11 @@ function renderExamTracker() {
         <div class="tracker-top">
           <div>
             <h4 style="margin:0;">${fmtInline(ex.name, ex.name_bn)}</h4>
-            <small class="muted">Target date: ${sel.date || "Not set"}</small>
+            <small class="muted">${sel.date ? `Target date: ${sel.date}` : "No official date yet"}</small>
           </div>
-          <span class="countdown-badge ${cd.urgent ? "urgent" : ""}">${cd.text}</span>
+          ${cd.text === "Set exam date"
+            ? `<button class="countdown-badge" style="border:none;cursor:pointer;" onclick="openTargetExamsModal()">📅 Set Exam Date</button>`
+            : `<span class="countdown-badge ${cd.urgent ? "urgent" : ""}">${cd.text}</span>`}
         </div>
         <div>
           <div class="prep-row">
@@ -1063,13 +1065,17 @@ function openTargetExamsModal() {
   container.innerHTML = window.WBPSC_STUDY.exams.map(ex => {
     const checked = existingMap.has(ex.id) ? "checked" : "";
     const dateVal = existingMap.get(ex.id) || DEFAULT_EXAM_DATES[ex.id] || "";
+    const dateNote = DEFAULT_EXAM_DATES[ex.id] ? "Official date" : "Not announced — set yours";
     return `
       <div class="exam-choice-row">
         <label>
           <input type="checkbox" class="target-exam-cb" value="${ex.id}" ${checked} />
           <span>${fmtInline(ex.name, ex.name_bn)}</span>
         </label>
-        <input type="date" class="target-exam-date" data-id="${ex.id}" value="${dateVal}" title="Exam date (editable)" />
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px;">
+          <input type="date" class="target-exam-date" data-id="${ex.id}" value="${dateVal}" title="${dateNote}" />
+          <small class="muted" style="font-size:0.72rem;">${dateNote}</small>
+        </div>
       </div>`;
   }).join("");
   modal.classList.remove("hidden");
