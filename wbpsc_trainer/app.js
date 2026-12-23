@@ -1095,6 +1095,28 @@ document.getElementById("btn-save-target").addEventListener("click", () => {
   renderExamTracker();
 });
 
+// One-time cleanup: replace old placeholder dates if already saved in localStorage/Supabase
+const LEGACY_PLACEHOLDER_DATES = {
+  clerkship: "2027-03-15",
+  misc: "2027-05-10",
+  wbcs: "2027-06-20",
+  foodsi: "2027-04-18"
+};
+if (Array.isArray(state.targetExams) && state.targetExams.length) {
+  let migrated = false;
+  state.targetExams = state.targetExams.map(ex => {
+    if (LEGACY_PLACEHOLDER_DATES[ex.id] && ex.date === LEGACY_PLACEHOLDER_DATES[ex.id]) {
+      migrated = true;
+      return { ...ex, date: DEFAULT_EXAM_DATES[ex.id] || "" };
+    }
+    return ex;
+  });
+  if (migrated) {
+    localStorage.setItem("wbpsc_target_exams", JSON.stringify(state.targetExams));
+    if (window.wbpscCloudPush) window.wbpscCloudPush();
+  }
+}
+
 // Init
 applyLangButtons();
 updateDashboardStats();

@@ -436,6 +436,8 @@ code { background: var(--bg); padding: 2px 5px; border-radius: 4px; }
 .modal-card {
   width: 100%;
   max-width: 440px;
+  max-height: 90vh;
+  overflow-y: auto;
   margin: 0;
 }
 .modal-card input[type="email"],
