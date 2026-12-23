@@ -28,6 +28,7 @@ let state = {
   fcDeck: [],
   fcIdx: 0,
   activeExam: "clerkship",
+  materialsExam: "clerkship", // "ALL" or exam id
   activeChapter: "History",
   caFilter: "ALL",
   caMonth: "ALL",
@@ -716,8 +717,14 @@ function renderExamPatterns() {
   `;
 }
 
-function openStudyChapter(chapId) {
+function openStudyChapter(chapId, examId) {
   state.activeChapter = chapId;
+  if (examId) {
+    state.materialsExam = examId;
+    state.activeExam = examId;
+  } else if (state.activeExam) {
+    state.materialsExam = state.activeExam;
+  }
   document.querySelectorAll("#study-subtabs .pill").forEach(p => {
     p.classList.toggle("active", p.dataset.study === "materials");
   });
@@ -728,9 +735,64 @@ function openStudyChapter(chapId) {
 
 function renderStudyChapters() {
   if (!window.WBPSC_STUDY) return;
+  const exams = window.WBPSC_STUDY.exams || [];
+  const allChapters = window.WBPSC_STUDY.chapters || [];
+
+  // Render Exam Filter Pills inside Subject Materials
+  const filterBar = document.getElementById("materials-exam-filter");
+  const banner = document.getElementById("materials-syllabus-banner");
+  const heading = document.getElementById("chapter-list-heading");
+
+  const activeEx = state.materialsExam === "ALL"
+    ? null
+    : exams.find(e => e.id === state.materialsExam) || exams[0];
+
+  if (filterBar) {
+    const allPill = `<button class="pill ${state.materialsExam === "ALL" ? "active" : ""}" data-mex="ALL">All Exams (${allChapters.length})</button>`;
+    const exPills = exams.map(ex => {
+      const cnt = (ex.modules || []).filter(m => allChapters.some(c => c.id === m)).length;
+      return `<button class="pill ${activeEx && activeEx.id === ex.id ? "active" : ""}" data-mex="${ex.id}">${fmtInline(ex.name, ex.name_bn)} (${cnt})</button>`;
+    }).join("");
+    filterBar.innerHTML = allPill + exPills;
+    filterBar.querySelectorAll(".pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.materialsExam = btn.dataset.mex;
+        if (btn.dataset.mex !== "ALL") state.activeExam = btn.dataset.mex;
+        renderStudyChapters();
+      });
+    });
+  }
+
+  // Filter chapters strictly to selected exam's syllabus
+  const visibleChapters = activeEx
+    ? (activeEx.modules || [])
+        .map(modId => allChapters.find(c => c.id === modId))
+        .filter(Boolean)
+    : allChapters;
+
+  if (banner) {
+    if (activeEx) {
+      const doneCnt = visibleChapters.filter(c => state.completedChapters.includes(c.id)).length;
+      banner.innerHTML = `<div class="feedback-box" style="margin:0;"><strong>${fmtInline(activeEx.name, activeEx.name_bn)} Syllabus</strong> (${doneCnt}/${visibleChapters.length} chapters completed)<br>${fmtText(activeEx.focus, activeEx.focus_bn)}</div>`;
+    } else {
+      banner.innerHTML = `<span class="muted">Showing all ${allChapters.length} chapters across every WBPSC examination. Select a specific exam above to filter by its syllabus.</span>`;
+    }
+  }
+
+  if (heading) {
+    heading.textContent = activeEx
+      ? `${activeEx.name} Chapters (${visibleChapters.length})`
+      : `All Chapters (${visibleChapters.length})`;
+  }
+
+  if (!visibleChapters.length) return;
+  if (!visibleChapters.some(c => c.id === state.activeChapter)) {
+    state.activeChapter = visibleChapters[0].id;
+  }
+
   const list = document.getElementById("chapter-list");
   list.innerHTML = "";
-  window.WBPSC_STUDY.chapters.forEach(ch => {
+  visibleChapters.forEach(ch => {
     const done = state.completedChapters.includes(ch.id);
     const b = document.createElement("button");
     b.className = `chap-btn ${ch.id === state.activeChapter ? "active" : ""} ${done ? "done-chap" : ""}`;
@@ -739,7 +801,7 @@ function renderStudyChapters() {
     list.appendChild(b);
   });
 
-  const ch = window.WBPSC_STUDY.chapters.find(c => c.id === state.activeChapter) || window.WBPSC_STUDY.chapters[0];
+  const ch = visibleChapters.find(c => c.id === state.activeChapter) || visibleChapters[0];
   const isDone = state.completedChapters.includes(ch.id);
   const content = document.getElementById("chapter-content");
   const secsHtml = ch.sections.map(sec => `
@@ -1047,7 +1109,7 @@ function renderExamTracker() {
         </div>
         <div class="motive-line">${motive}</div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn outline small" onclick="switchView('study'); openStudyChapter('${ex.modules[0]}')">📖 Study</button>
+          <button class="btn outline small" onclick="switchView('study'); openStudyChapter('${ex.modules[0]}', '${ex.id}')">📖 Study</button>
           <button class="btn primary small" onclick="document.querySelector('.start-preset[data-preset=\\'${ex.id}\\']').click()">▶ Take Mock</button>
         </div>
       </div>`;

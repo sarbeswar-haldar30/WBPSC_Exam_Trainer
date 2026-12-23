@@ -129,6 +129,9 @@
               <option value="Arithmetic">Arithmetic (Shortcuts)</option>
               <option value="English">English Grammar &amp; Vocab</option>
               <option value="Bengali">বাংলা ব্যাকরণ (Bengali Grammar)</option>
+              <option value="Reasoning">Reasoning &amp; Mental Ability</option>
+              <option value="IDO_Industry_Safety">WB Industry, Safety &amp; Pollution (IDO)</option>
+              <option value="Computer">Elementary Computer Knowledge</option>
             </select>
           </label>
           <label>
@@ -172,9 +175,13 @@
       </div>
 
       <div id="study-materials-panel" class="hidden">
+        <div class="card" style="padding:14px 18px;margin-bottom:16px;">
+          <div class="filter-pills" id="materials-exam-filter"></div>
+          <div id="materials-syllabus-banner" style="margin-top:10px;font-size:0.88rem;"></div>
+        </div>
         <div class="study-layout">
           <aside class="card study-sidebar">
-            <h4 style="margin-top:0;">Chapters</h4>
+            <h4 id="chapter-list-heading" style="margin-top:0;">Chapters</h4>
             <div id="chapter-list" class="chapter-list"></div>
           </aside>
           <div id="chapter-content" class="card study-content"></div>
