@@ -959,10 +959,10 @@ document.getElementById("btn-ca-quiz").addEventListener("click", () => {
 
 // ================= TARGET EXAM COUNTDOWN & PREP % TRACKER =================
 const DEFAULT_EXAM_DATES = {
-  clerkship: "2027-03-15",
-  misc: "2027-05-10",
-  wbcs: "2027-06-20",
-  foodsi: "2027-04-18"
+  clerkship: "2026-12-26", // Official WBPSC Clerkship 2026 Part-I (Dec 26–27, 2026)
+  misc: "",                // Leave blank until official date is announced
+  wbcs: "",                // Leave blank until official date is announced
+  foodsi: ""               // Leave blank until official date is announced
 };
 
 function calcCountdown(dateStr) {
