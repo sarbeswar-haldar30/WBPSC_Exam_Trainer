@@ -1721,7 +1721,7 @@ function renderQuestionBankHealth() {
   const bySubBank = {};
   const seenIds = new Set();
   const seenNorm = new Set();
-  let dupIds = 0, dupTexts = 0, invalidAns = 0, missingExp = 0, missingOpt = 0;
+  let dupIds = 0, dupTexts = 0, invalidAns = 0, missingExp = 0, missingOpt = 0, missingBn = 0, originalPractice = 0;
 
   all.forEach(q => {
     if (seenIds.has(q.id)) dupIds++;
@@ -1734,8 +1734,11 @@ function renderQuestionBankHealth() {
     if (!Array.isArray(q.options) || q.options.length !== 4) missingOpt++;
     if (!Number.isInteger(q.ans) || q.ans < 0 || q.ans >= (q.options?.length || 0)) invalidAns++;
     if (!q.exp || String(q.exp).trim().length < 5) missingExp++;
+    if (!q.q_bn || !String(q.q_bn).trim()) missingBn++;
+    if (q.source === "Original Practice Question") originalPractice++;
   });
   bank.forEach(q => { bySubBank[q.subject] = (bySubBank[q.subject] || 0) + 1; });
+  const arithCount = bySubBank["Arithmetic"] || 0;
 
   const examChecks = [
     { name: "Clerkship 30Q Sprint", id: "clerkship", count: 30 },
@@ -1759,11 +1762,14 @@ function renderQuestionBankHealth() {
   el.innerHTML = `
     <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px;font-size:0.88rem;">
       <span><strong>Total:</strong> ${all.length} (${bank.length} bank + ${pyqList.length} PYQ)</span>
+      <span><strong>Original Practice:</strong> ${originalPractice}</span>
+      <span><strong>Arithmetic Target:</strong> <span style="color:${arithCount >= 100 ? "var(--success)" : "var(--warn)"};">${arithCount} / 100</span></span>
       <span><strong>Duplicate IDs:</strong> ${dupIds}</span>
-      <span><strong>Duplicate Texts:</strong> ${dupTexts}</span>
+      <span><strong>Duplicate Texts (PYQ cross-sets):</strong> ${dupTexts}</span>
       <span><strong>Missing 4 Options:</strong> ${missingOpt}</span>
       <span><strong>Invalid Answers:</strong> ${invalidAns}</span>
       <span><strong>Missing Explanations:</strong> ${missingExp}</span>
+      <span><strong>Pending Bengali (auto-backfill):</strong> ${missingBn}</span>
     </div>
     <div style="margin-bottom:12px;"><strong>Mock Bank by Subject:</strong><br/>${subRows}</div>
     <div><strong>Exam Preset Quota Coverage:</strong>${examChecks}</div>`;

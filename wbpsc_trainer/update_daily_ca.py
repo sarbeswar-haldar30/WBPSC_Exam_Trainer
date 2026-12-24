@@ -12,6 +12,8 @@ import json
 import os
 import re
 import sys
+import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -20,13 +22,19 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 CA_JS_PATH = os.path.join(BASE_DIR, "current_affairs.js")
 ARCHIVE_DIR = os.path.join(BASE_DIR, "ca_archive")
 
+
+def make_gnews_search_url(query, hl="en-IN", gl="IN", ceid="IN:en"):
+    encoded_q = urllib.parse.quote(query, safe="")
+    return f"https://news.google.com/rss/search?q={encoded_q}&hl={hl}&gl={gl}&ceid={ceid}"
+
+
 RSS_FEEDS = [
-    ("West Bengal", "https://news.google.com/rss/search?q=West+Bengal+government+OR+Kolkata+when:2d&hl=en-IN&gl=IN&ceid=IN:en", False),
-    ("National", "https://news.google.com/rss/search?q=India+RBI+OR+ISRO+OR+Cabinet+OR+Supreme+Court+when:2d&hl=en-IN&gl=IN&ceid=IN:en", False),
+    ("West Bengal", make_gnews_search_url("West Bengal government OR Kolkata when:2d", "en-IN", "IN", "IN:en"), False),
+    ("National", make_gnews_search_url("India RBI OR ISRO OR Cabinet OR Supreme Court when:2d", "en-IN", "IN", "IN:en"), False),
     ("International", "https://news.google.com/rss/headlines/section/TOPIC/WORLD?hl=en-IN&gl=IN&ceid=IN:en", False),
-    ("Awards & Sports", "https://news.google.com/rss/search?q=India+sports+OR+award+OR+champion+when:2d&hl=en-IN&gl=IN&ceid=IN:en", False),
-    ("West Bengal", "https://news.google.com/rss/search?q=পশ্চিমবঙ্গ+সরকার+OR+কলকাতা+when:2d&hl=bn&gl=IN&ceid=IN:bn", True),
-    ("National", "https://news.google.com/rss/search?q=ভারত+সরকার+OR+ISRO+OR+RBI+when:2d&hl=bn&gl=IN&ceid=IN:bn", True),
+    ("Awards & Sports", make_gnews_search_url("India sports OR award OR champion when:2d", "en-IN", "IN", "IN:en"), False),
+    ("West Bengal (BN)", make_gnews_search_url("পশ্চিমবঙ্গ সরকার OR কলকাতা when:2d", "bn", "IN", "IN:bn"), True),
+    ("National (BN)", make_gnews_search_url("ভারত সরকার OR ISRO OR RBI when:2d", "bn", "IN", "IN:bn"), True),
 ]
 
 
@@ -53,10 +61,17 @@ def clean_text(raw):
 
 def fetch_rss_items(category, url, limit=4, is_bengali=False):
     items = []
+    # Normalize category label (e.g. "West Bengal (BN)" -> "West Bengal")
+    clean_cat = re.sub(r"\s*\(BN\)\s*$", "", category).strip()
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (WBPSC-Trainer)"})
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        xml_data = resp.read()
-    root = ET.fromstring(xml_data)
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            xml_data = resp.read()
+        root = ET.fromstring(xml_data)
+    except urllib.error.HTTPError as exc:
+        raise RuntimeError(f"HTTP {exc.code} fetching {category}: {exc.reason}")
+    except ET.ParseError as exc:
+        raise RuntimeError(f"Invalid XML from {category}: {exc}")
     for item in root.findall(".//item")[:limit]:
         title = clean_text(item.findtext("title"))
         # Strip trailing " - Source Name" from Google News titles
@@ -75,12 +90,12 @@ def fetch_rss_items(category, url, limit=4, is_bengali=False):
         items.append({
             "id": f"CA-{date_str}-{abs(hash(title_clean)) % 100000}",
             "date": date_str,
-            "category": category,
+            "category": clean_cat,
             "title": title_clean,
             "title_bn": title_clean if is_bengali else "",
             "summary": summary_val,
             "summary_bn": summary_val if is_bengali else "",
-            "examTip": f"Auto-fetched daily update ({category}).",
+            "examTip": f"Auto-fetched daily update ({clean_cat}).",
             "mcq": None,
         })
     return items
