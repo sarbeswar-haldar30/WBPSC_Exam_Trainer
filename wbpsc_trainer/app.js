@@ -33,6 +33,8 @@ let state = {
   caFilter: "ALL",
   caMonth: "ALL",
   caDate: "",
+  pdfCat: "ALL",
+  pdfSearch: "",
   customCA: JSON.parse(localStorage.getItem("wbpsc_custom_ca") || "[]"),
   history: JSON.parse(localStorage.getItem("wbpsc_history") || "[]"),
   mastered: JSON.parse(localStorage.getItem("wbpsc_mastered") || "[]"),
@@ -95,6 +97,7 @@ function switchView(name) {
   if (name === "home") updateDashboardStats();
   if (name === "study") { renderExamPatterns(); renderStudyChapters(); renderStudyUpdates(); }
   if (name === "ca") renderCAFeed();
+  if (name === "pdfs") renderPDFLibrary();
   if (name === "history") renderHistory();
 }
 
@@ -1167,6 +1170,56 @@ document.getElementById("btn-save-target").addEventListener("click", () => {
   closeTargetExamsModal();
   renderExamTracker();
 });
+
+// ================= PDF LIBRARY =================
+function renderPDFLibrary() {
+  const all = window.WBPSC_PDFS || [];
+  const filterBar = document.getElementById("pdf-cat-filters");
+  const grid = document.getElementById("pdf-grid");
+  if (!filterBar || !grid) return;
+
+  const cats = [...new Set(all.map(p => p.category))];
+  const allBtn = `<button class="pill ${state.pdfCat === "ALL" ? "active" : ""}" data-pcat="ALL">All (${all.length})</button>`;
+  const cBtns = cats.map(c => {
+    const cnt = all.filter(p => p.category === c).length;
+    return `<button class="pill ${state.pdfCat === c ? "active" : ""}" data-pcat="${c}">${c} (${cnt})</button>`;
+  }).join("");
+  filterBar.innerHTML = allBtn + cBtns;
+  filterBar.querySelectorAll(".pill").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.pdfCat = btn.dataset.pcat;
+      renderPDFLibrary();
+    });
+  });
+
+  const q = (state.pdfSearch || "").toLowerCase().trim();
+  const filtered = all.filter(p => {
+    const mCat = state.pdfCat === "ALL" || p.category === state.pdfCat;
+    const mQ = !q || p.title.toLowerCase().includes(q) || p.filename.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
+    return mCat && mQ;
+  });
+
+  if (!filtered.length) {
+    grid.innerHTML = `<div class="card"><p class="muted">No PDFs match your search.</p></div>`;
+    return;
+  }
+
+  grid.innerHTML = filtered.map(p => `
+    <div class="mode-card">
+      <div class="mode-tag">${p.category}</div>
+      <h4 style="word-break:break-word;font-size:0.98rem;">${p.title}</h4>
+      <p style="font-size:0.8rem;">📄 ${p.sizeMb.toFixed(2)} MB</p>
+      <a class="btn primary small" style="text-align:center;text-decoration:none;" href="${p.url}" target="_blank" rel="noopener noreferrer">Open / Download PDF</a>
+    </div>`).join("");
+}
+
+const pdfSearchEl = document.getElementById("pdf-search");
+if (pdfSearchEl) {
+  pdfSearchEl.addEventListener("input", e => {
+    state.pdfSearch = e.target.value;
+    renderPDFLibrary();
+  });
+}
 
 // One-time cleanup: replace old placeholder dates if already saved in localStorage/Supabase
 const LEGACY_PLACEHOLDER_DATES = {

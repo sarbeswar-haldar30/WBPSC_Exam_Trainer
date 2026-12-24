@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 wbpsc_trainer/scheduler.log
+08_Reference_PDFs/*.pdf
+08_Reference_PDFs/*/*.pdf

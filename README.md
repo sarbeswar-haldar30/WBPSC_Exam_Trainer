@@ -50,6 +50,7 @@ A structured, bilingual-friendly (English + Bengali exam terminology) study repo
 | [06_Suggestive_QA_Sets/Suggestive_Set_03_Arithmetic_Shortcut_Set.md](06_Suggestive_QA_Sets/Suggestive_Set_03_Arithmetic_Shortcut_Set.md) | **30 Suggestive Arithmetic Q&A** with step-by-step shortcut solutions. |
 | [06_Suggestive_QA_Sets/Suggestive_Set_04_English_and_Descriptive_Suggestion.md](06_Suggestive_QA_Sets/Suggestive_Set_04_English_and_Descriptive_Suggestion.md) | **30 Suggestive English Objective Q&A** with grammar explanations + **5 Descriptive Mains Topics**. |
 | [07_Previous_Year_Papers/WBPSC_Solved_PYQs_2018_2024.md](07_Previous_Year_Papers/WBPSC_Solved_PYQs_2018_2024.md) | **60 Verified Previous Year Questions** (Clerkship 2024, Food SI 2019, Misc 2018/2024, WBCS 2023) with answers. |
+| [08_Reference_PDFs/INDEX.md](08_Reference_PDFs/INDEX.md) | **77 Reference PDFs** copied from Downloads (Misc PYQs, GK/History/Polity/Geo/Science, Current Affairs, Static GK, Language, Panchayat papers). |
 
 ---
 
