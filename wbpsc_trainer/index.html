@@ -23,7 +23,6 @@
       <button class="nav-btn" data-view="ca" id="nav-ca">Daily CA</button>
       <button class="nav-btn" data-view="quiz" id="nav-quiz">Mock &amp; Drills</button>
       <button class="nav-btn" data-view="flashcards" id="nav-flashcards">Flashcards</button>
-      <button class="nav-btn" data-view="pdfs" id="nav-pdfs">PDF Library</button>
       <button class="nav-btn" data-view="history" id="nav-history">Progress</button>
     </nav>
     <div class="header-controls">
@@ -511,21 +510,6 @@
       </div>
     </section>
 
-    <!-- PDF LIBRARY VIEW -->
-    <section id="view-pdfs" class="view">
-      <div class="card">
-        <div class="review-header">
-          <div>
-            <h2 style="margin:0;">Reference PDF Library (78 Study PDFs)</h2>
-            <p class="muted" style="margin:4px 0 0;">Syllabus, WBPSC Miscellaneous PYQs, GK/History/Polity/Geo/Science, Current Affairs, Static GK &amp; Panchayat papers.</p>
-          </div>
-          <input type="text" id="pdf-search" style="max-width:260px;" placeholder="🔍 Search PDFs..." />
-        </div>
-        <div class="filter-pills" id="pdf-cat-filters" style="margin-top:12px;"></div>
-      </div>
-      <div id="pdf-grid" class="grid-cards"></div>
-    </section>
-
     <!-- PROGRESS / HISTORY VIEW -->
     <section id="view-history" class="view">
       <div class="card">
@@ -608,7 +592,6 @@
   <script src="study_data.js"></script>
   <script src="study_updates.js"></script>
   <script src="current_affairs.js"></script>
-  <script src="pdf_library.js"></script>
   <script src="supabase_config.js"></script>
   <script src="app.js"></script>
   <script src="cloud_sync.js"></script>
