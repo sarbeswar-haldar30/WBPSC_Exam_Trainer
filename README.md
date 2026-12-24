@@ -52,6 +52,8 @@ A structured, bilingual-friendly (English + Bengali exam terminology) study repo
 | [07_Previous_Year_Papers/WBPSC_Solved_PYQs_2018_2024.md](07_Previous_Year_Papers/WBPSC_Solved_PYQs_2018_2024.md) | **60 Verified Previous Year Questions** (Clerkship 2024, Food SI 2019, Misc 2018/2024, WBCS 2023) with answers. |
 | [07_Previous_Year_Papers/WBPSC_Clerkship_2024_GS_160_Solved.md](07_Previous_Year_Papers/WBPSC_Clerkship_2024_GS_160_Solved.md) | **160 Official Clerkship 2023 (Held 2024) GS PYQs** (Sessions I–IV) with answers & notes. |
 | [07_Previous_Year_Papers/WBPSC_Clerkship_2024_English_120_Solved.md](07_Previous_Year_Papers/WBPSC_Clerkship_2024_English_120_Solved.md) | **120 Official Clerkship 2023 (Held 2024) English PYQs** (Sessions I–IV) with answers. |
+| [07_Previous_Year_Papers/WBPSC_Clerkship_2006_2019_GS_Solved.md](07_Previous_Year_Papers/WBPSC_Clerkship_2006_2019_GS_Solved.md) | **195 Official Clerkship 2006–2019 GS PYQs** (2019, 2009, 2007 & 2006 shifts) with answers. |
+| [07_Previous_Year_Papers/WBPSC_Clerkship_2009_2019_English_Solved.md](07_Previous_Year_Papers/WBPSC_Clerkship_2009_2019_English_Solved.md) | **105 Official Clerkship 2009–2019 English PYQs** (2019 & 2009 shifts) with answers. |
 | [08_Reference_PDFs/INDEX.md](08_Reference_PDFs/INDEX.md) | **77 Reference PDFs** copied from Downloads (Misc PYQs, GK/History/Polity/Geo/Science, Current Affairs, Static GK, Language, Panchayat papers). |
 
 ---

@@ -164,7 +164,18 @@ document.querySelectorAll(".start-pyq").forEach(btn => {
       clerkship2024_s1_en: { title: "Clerkship 2024 — Session I (English)", pos: 1, neg: 0.25, mins: 20 },
       clerkship2024_s2_en: { title: "Clerkship 2024 — Session II (English)", pos: 1, neg: 0.25, mins: 15 },
       clerkship2024_s3_en: { title: "Clerkship 2024 — Session III (English)", pos: 1, neg: 0.25, mins: 18 },
-      clerkship2024_s4_en: { title: "Clerkship 2024 — Session IV (English)", pos: 1, neg: 0.25, mins: 18 }
+      clerkship2024_s4_en: { title: "Clerkship 2024 — Session IV (English)", pos: 1, neg: 0.25, mins: 18 },
+      clerkship2019_s1_gs: { title: "Clerkship 2019 — 1st Shift (GS)", pos: 1, neg: 0.25, mins: 30 },
+      clerkship2019_s2_gs: { title: "Clerkship 2019 — 2nd Shift (GS)", pos: 1, neg: 0.25, mins: 28 },
+      clerkship2019_s1_en: { title: "Clerkship 2019 — 1st Shift (English)", pos: 1, neg: 0.25, mins: 25 },
+      clerkship2019_s2_en: { title: "Clerkship 2019 — 2nd Shift (English)", pos: 1, neg: 0.25, mins: 25 },
+      clerkship2009_s1_gs: { title: "Clerkship 2009 — 1st Sitting (GS)", pos: 1, neg: 0.25, mins: 18 },
+      clerkship2009_s2_gs: { title: "Clerkship 2009 — 2nd Sitting (GS)", pos: 1, neg: 0.25, mins: 18 },
+      clerkship2009_s1_en: { title: "Clerkship 2009 — 1st Sitting (English)", pos: 1, neg: 0.25, mins: 22 },
+      clerkship2009_s2_en: { title: "Clerkship 2009 — 2nd Sitting (English)", pos: 1, neg: 0.25, mins: 25 },
+      clerkship2007_s1_gs: { title: "Clerkship 2007 — 1st Half (GS)", pos: 1, neg: 0.25, mins: 32 },
+      clerkship2007_s2_gs: { title: "Clerkship 2007 — 2nd Half (GS)", pos: 1, neg: 0.25, mins: 35 },
+      clerkship2006_s1_gs: { title: "Clerkship 2006 — 1st Sitting (GS)", pos: 1, neg: 0.25, mins: 28 }
     }[key];
     startQuiz({ title: cfg.title, subject: "ALL", count: qs.length, pos: cfg.pos, neg: cfg.neg, mins: cfg.mins || 20, instant: true, customQuestions: qs });
   });
