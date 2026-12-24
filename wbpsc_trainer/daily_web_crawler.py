@@ -30,6 +30,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -621,5 +622,92 @@ def main():
         print("[INFO] SUPABASE_URL / SUPABASE_SECRET_KEY not set — skipped live DB push.")
 
 
+def backfill_all_missing_bengali(sb_url, sb_secret, gemini_key, batch_size=35, max_batches=60):
+    """Loops through all pending non-English questions & CA in Supabase until caught up."""
+    total_q = 0
+    total_ca = 0
+    for b in range(1, max_batches + 1):
+        missing_ca = supabase_select(
+            sb_url,
+            sb_secret,
+            f"current_affairs?select=id,title,summary&or=(title_bn.is.null,title_bn.eq.)&limit=20",
+        )
+        missing_qs = supabase_select(
+            sb_url,
+            sb_secret,
+            f"questions?select=id,subject,q,options,ans,exp&subject=neq.English&or=(q_bn.is.null,q_bn.eq.)&limit={batch_size}",
+        )
+        if not missing_ca and not missing_qs:
+            print(f"[BACKFILL] Complete! All eligible rows now have Bengali translations (CA={total_ca}, Q={total_q}).")
+            break
+        print(f"[BACKFILL] Batch {b}/{max_batches}: pending_ca={len(missing_ca)}, pending_q={len(missing_qs)}")
+        if missing_ca:
+            try:
+                prompt = (
+                    "Translate the following current affairs headlines and summaries into accurate, natural "
+                    "Unicode Bengali suitable for WBPSC exam preparation. Return a STRICT JSON array of objects "
+                    "with exact keys: id, title_bn, summary_bn.\n\n"
+                    + json.dumps(missing_ca, ensure_ascii=False)
+                )
+                translated = call_gemini_json(prompt, gemini_key, timeout=60)
+                if isinstance(translated, list):
+                    valid_ids = {r["id"] for r in missing_ca}
+                    for item in translated:
+                        tid = item.get("id")
+                        tbn = str(item.get("title_bn", "")).strip()
+                        sbn = str(item.get("summary_bn", "")).strip()
+                        if tid in valid_ids and has_bengali_unicode(tbn):
+                            supabase_patch_row(sb_url, sb_secret, "current_affairs", tid, {
+                                "title_bn": tbn,
+                                "summary_bn": sbn if has_bengali_unicode(sbn) else tbn,
+                            })
+                            total_ca += 1
+            except Exception as exc:
+                print(f"[WARN] Batch {b} CA error: {exc}", file=sys.stderr)
+        if missing_qs:
+            payload = [
+                {"id": r["id"], "q": r["q"], "options": r["options"], "exp": r.get("exp", "")}
+                for r in missing_qs
+                if isinstance(r.get("options"), list) and len(r["options"]) == 4
+            ]
+            if payload:
+                try:
+                    prompt = (
+                        "Translate the following WBPSC exam MCQs into accurate, natural Unicode Bengali. "
+                        "Keep proper nouns, dates, formulas, and units accurate. "
+                        "Return a STRICT JSON array of objects with exact keys: "
+                        "id, q_bn (string), options_bn (array of exactly 4 Bengali strings), exp_bn (string).\n\n"
+                        + json.dumps(payload, ensure_ascii=False)
+                    )
+                    translated = call_gemini_json(prompt, gemini_key, timeout=120)
+                    if isinstance(translated, list):
+                        valid_ids = {r["id"] for r in payload}
+                        for item in translated:
+                            qid = item.get("id")
+                            qbn = str(item.get("q_bn", "")).strip()
+                            obn = item.get("options_bn")
+                            ebn = str(item.get("exp_bn", "")).strip()
+                            if qid in valid_ids and has_bengali_unicode(qbn) and isinstance(obn, list) and len(obn) == 4:
+                                supabase_patch_row(sb_url, sb_secret, "questions", qid, {
+                                    "q_bn": qbn,
+                                    "options_bn": [str(o).strip() for o in obn],
+                                    "exp_bn": ebn,
+                                })
+                                total_q += 1
+                except Exception as exc:
+                    print(f"[WARN] Batch {b} Q error: {exc}", file=sys.stderr)
+        time.sleep(2)
+    print(f"[BACKFILL] Finished run: translated CA={total_ca}, questions={total_q}.")
+
+
 if __name__ == "__main__":
-    main()
+    if "--backfill-all" in sys.argv:
+        _url = os.environ.get("SUPABASE_URL", "").strip()
+        _sec = os.environ.get("SUPABASE_SECRET_KEY", "").strip()
+        _gem = os.environ.get("GEMINI_API_KEY", "").strip()
+        if not (_url and _sec and _gem):
+            print("[ERROR] Set SUPABASE_URL, SUPABASE_SECRET_KEY, and GEMINI_API_KEY first.", file=sys.stderr)
+            sys.exit(1)
+        backfill_all_missing_bengali(_url, _sec, _gem)
+    else:
+        main()
