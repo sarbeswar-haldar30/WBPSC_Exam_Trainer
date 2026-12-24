@@ -156,9 +156,17 @@ document.querySelectorAll(".start-pyq").forEach(btn => {
       clerkship2024: { title: "WBPSC Clerkship 2024 PYQ", pos: 1, neg: 0.25 },
       foodsi2019: { title: "WBPSC Food SI 2019 PYQ", pos: 1, neg: 0.33 },
       misc2024: { title: "WBPSC Miscellaneous 2018 & 2024 PYQ", pos: 2, neg: 0.5 },
-      wbcs2023: { title: "WBCS Prelims 2023 PYQ", pos: 1, neg: 0.25 }
+      wbcs2023: { title: "WBCS Prelims 2023 PYQ", pos: 1, neg: 0.25 },
+      clerkship2024_s1_gs: { title: "Clerkship 2024 — Session I (GS)", pos: 1, neg: 0.25, mins: 35 },
+      clerkship2024_s2_gs: { title: "Clerkship 2024 — Session II (GS)", pos: 1, neg: 0.25, mins: 35 },
+      clerkship2024_s3_gs: { title: "Clerkship 2024 — Session III (GS)", pos: 1, neg: 0.25, mins: 35 },
+      clerkship2024_s4_gs: { title: "Clerkship 2024 — Session IV (GS)", pos: 1, neg: 0.25, mins: 35 },
+      clerkship2024_s1_en: { title: "Clerkship 2024 — Session I (English)", pos: 1, neg: 0.25, mins: 20 },
+      clerkship2024_s2_en: { title: "Clerkship 2024 — Session II (English)", pos: 1, neg: 0.25, mins: 15 },
+      clerkship2024_s3_en: { title: "Clerkship 2024 — Session III (English)", pos: 1, neg: 0.25, mins: 18 },
+      clerkship2024_s4_en: { title: "Clerkship 2024 — Session IV (English)", pos: 1, neg: 0.25, mins: 18 }
     }[key];
-    startQuiz({ title: cfg.title, subject: "ALL", count: qs.length, pos: cfg.pos, neg: cfg.neg, mins: 20, instant: true, customQuestions: qs });
+    startQuiz({ title: cfg.title, subject: "ALL", count: qs.length, pos: cfg.pos, neg: cfg.neg, mins: cfg.mins || 20, instant: true, customQuestions: qs });
   });
 });
 
