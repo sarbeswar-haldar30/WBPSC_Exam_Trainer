@@ -30,6 +30,7 @@
       <button class="nav-btn" data-view="ca" id="nav-ca">Daily CA</button>
       <button class="nav-btn" data-view="quiz" id="nav-quiz">Mock &amp; Drills</button>
       <button class="nav-btn" data-view="flashcards" id="nav-flashcards">Flashcards</button>
+      <button class="nav-btn" data-view="smart" id="nav-smart">Smart Learning</button>
       <button class="nav-btn" data-view="history" id="nav-history">Progress</button>
     </nav>
     <div class="header-controls">
@@ -537,6 +538,15 @@
       <p class="muted" id="fc-srs-info" style="text-align:center;font-size:0.82rem;margin-top:8px;"></p>
     </section>
 
+    <!-- SMART LEARNING VIEW -->
+    <section id="view-smart" class="view">
+      <div class="card" style="margin-bottom:16px;">
+        <h2 style="margin:0;">Smart Learning &amp; Personalised Revision</h2>
+        <p class="muted" style="margin:4px 0 0;">Analyses your real quiz attempts to detect weak areas, schedule spaced repetition, and build a daily study plan — 100% locally with zero AI API cost.</p>
+      </div>
+      <div id="smart-learning-body"></div>
+    </section>
+
     <!-- PROGRESS / HISTORY VIEW -->
     <section id="view-history" class="view">
       <div class="card">
@@ -666,7 +676,8 @@
   <script src="study_updates.js?v=20261224c"></script>
   <script src="current_affairs.js?v=20261224c"></script>
   <script src="supabase_config.js?v=20261224c"></script>
-  <script src="app.js?v=20261224c"></script>
+  <script src="app.js?v=20261224g"></script>
+  <script src="smart_learning.js?v=20261224g"></script>
   <script src="verification.js?v=20261224f"></script>
   <script src="cloud_sync.js?v=20261224c"></script>
 </body>

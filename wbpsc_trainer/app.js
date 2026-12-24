@@ -96,6 +96,7 @@ function switchView(name) {
   if (name === "study") { renderExamPatterns(); renderStudyChapters(); renderStudyUpdates(); }
   if (name === "ca") renderCAFeed();
   if (name === "history") renderHistory();
+  if (name === "smart" && window.wbpscSmartLearning) window.wbpscSmartLearning.render();
 }
 
 document.querySelectorAll(".nav-btn").forEach(btn => {
@@ -493,6 +494,9 @@ function submitQuiz() {
     localStorage.setItem("wbpsc_wrong_log", JSON.stringify(Array.from(byId.values()).slice(-200)));
   } catch (e) {}
 
+  if (window.wbpscSmartLearning && typeof window.wbpscSmartLearning.recordTest === "function") {
+    window.wbpscSmartLearning.recordTest(qz);
+  }
   if (window.wbpscCloudPush) window.wbpscCloudPush();
   if (typeof updatePyqBestBadges === "function") updatePyqBestBadges();
   if (typeof renderSmartBanners === "function") renderSmartBanners();
