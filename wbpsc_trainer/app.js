@@ -2,7 +2,7 @@
 
 const PRESETS = {
   clerkship: { name: "WBPSC Clerkship Part-I", pos: 1, neg: 0.25, mins: 25, count: 30, fullMins: 90, fullCount: 100 },
-  misc: { name: "WBPSC Miscellaneous Prelims", pos: 2, neg: 0.5, mins: 35, count: 40 },
+  misc: { name: "WBPSC Miscellaneous Prelims", pos: 2, neg: 0.5, mins: 35, count: 40, fullMins: 90, fullCount: 100 },
   foodsi: { name: "WBPSC Food SI Written", pos: 1, neg: 0.33, mins: 35, count: 40 },
   wbcs: { name: "WBCS Prelims Sprint", pos: 1, neg: 0.25, mins: 40, count: 50 },
   ido: { name: "WBPSC IDO Written Sprint", pos: 1, neg: 0.25, mins: 25, count: 30 }
@@ -129,18 +129,100 @@ function updateDashboardStats() {
   renderExamTracker();
 }
 
+const PRESET_POOLS = {
+  clerkship: {
+    parts: [
+      { subjects: ["History", "Geography", "Polity", "Science", "WB_GK"], share: 0.40 },
+      { subjects: ["Arithmetic"], share: 0.30 },
+      { subjects: ["English"], share: 0.30 }
+    ],
+    fallbackSubjects: ["History", "Geography", "Polity", "Science", "WB_GK", "Arithmetic", "English"]
+  },
+  misc: {
+    parts: [
+      { subjects: ["History", "Geography", "Polity", "Science", "WB_GK"], share: 0.75 },
+      { subjects: ["Arithmetic"], share: 0.25 }
+    ],
+    fallbackSubjects: ["History", "Geography", "Polity", "Science", "WB_GK", "Arithmetic"]
+  },
+  foodsi: {
+    parts: [
+      { subjects: ["History", "Geography", "Science", "WB_GK"], share: 0.50 },
+      { subjects: ["Arithmetic"], share: 0.50 }
+    ],
+    fallbackSubjects: ["History", "Geography", "Science", "WB_GK", "Arithmetic"]
+  },
+  wbcs: {
+    parts: [
+      { subjects: ["History", "Geography", "Polity", "Science", "WB_GK", "English", "Arithmetic", "Reasoning"], share: 1 }
+    ],
+    fallbackSubjects: ["History", "Geography", "Polity", "Science", "WB_GK", "English", "Arithmetic", "Reasoning"]
+  },
+  ido: {
+    parts: [
+      { subjects: ["Reasoning", "Arithmetic", "IDO_Industry_Safety", "Computer", "Science", "English"], share: 1 }
+    ],
+    fallbackSubjects: ["Reasoning", "Arithmetic", "IDO_Industry_Safety", "Computer", "Science", "English"]
+  }
+};
+
+function buildPresetQuestions(examId, count) {
+  const bank = window.WBPSC_DATA?.questions || [];
+  const config = PRESET_POOLS[examId];
+  if (!config) return shuffle(bank).slice(0, count);
+
+  const selected = [];
+  const selectedIds = new Set();
+  const addFromSubjects = (subjects, wanted) => {
+    if (wanted <= 0) return;
+    const candidates = shuffle(bank.filter(q =>
+      subjects.includes(q.subject) && !selectedIds.has(q.id)
+    ));
+    candidates.slice(0, wanted).forEach(q => {
+      selected.push(q);
+      selectedIds.add(q.id);
+    });
+  };
+
+  let allocated = 0;
+  config.parts.forEach((part, index) => {
+    const wanted = index === config.parts.length - 1
+      ? count - allocated
+      : Math.floor(count * part.share);
+    allocated += wanted;
+    addFromSubjects(part.subjects, wanted);
+  });
+
+  if (selected.length < count) {
+    addFromSubjects(config.fallbackSubjects, count - selected.length);
+  }
+  return shuffle(selected).slice(0, count);
+}
+
 // Start Presets
 document.querySelectorAll(".start-preset").forEach(btn => {
   btn.addEventListener("click", () => {
-    const p = PRESETS[btn.dataset.preset];
-    startQuiz({ title: p.name, subject: "ALL", count: p.count, pos: p.pos, neg: p.neg, mins: p.mins, instant: false });
+    const examId = btn.dataset.preset;
+    const p = PRESETS[examId];
+    if (!p) return;
+    startQuiz({
+      title: p.name, subject: "ALL", count: p.count,
+      pos: p.pos, neg: p.neg, mins: p.mins, instant: false,
+      customQuestions: buildPresetQuestions(examId, p.count)
+    });
   });
 });
 
 document.querySelectorAll(".start-preset-full").forEach(btn => {
   btn.addEventListener("click", () => {
-    const p = PRESETS[btn.dataset.preset];
-    startQuiz({ title: `${p.name} (Full)`, subject: "ALL", count: p.fullCount, pos: p.pos, neg: p.neg, mins: p.fullMins, instant: false });
+    const examId = btn.dataset.preset;
+    const p = PRESETS[examId];
+    if (!p?.fullCount || !p?.fullMins) return;
+    startQuiz({
+      title: `${p.name} (Full)`, subject: "ALL", count: p.fullCount,
+      pos: p.pos, neg: p.neg, mins: p.fullMins, instant: false,
+      customQuestions: buildPresetQuestions(examId, p.fullCount)
+    });
   });
 });
 
@@ -182,12 +264,14 @@ document.getElementById("start-custom-btn").addEventListener("click", () => {
   const subject = document.getElementById("custom-subject").value;
   const count = parseInt(document.getElementById("custom-count").value, 10);
   const mode = document.getElementById("custom-mode").value;
+  const examPreset = PRESETS[state.activeExam] || PRESETS.clerkship;
+
   startQuiz({
     title: subject === "ALL" ? "Mixed Topic Drill" : `${subject} Drill`,
     subject,
     count,
-    pos: 1,
-    neg: mode === "exam" ? 0.25 : 0,
+    pos: examPreset.pos,
+    neg: mode === "exam" ? examPreset.neg : 0,
     mins: Math.max(10, count),
     instant: mode === "practice"
   });
@@ -1303,8 +1387,11 @@ document.querySelectorAll("#pyq-filters .pill").forEach(pill => {
 const reportQBtn = document.getElementById("btn-report-q");
 if (reportQBtn) {
   reportQBtn.addEventListener("click", () => {
-    const q = state.quiz?.questions?.[state.quiz.index];
-    if (!q) return;
+    const q = state.quiz?.questions?.[state.quiz.idx];
+    if (!q) {
+      alert("No active question is available to report.");
+      return;
+    }
     const title = encodeURIComponent(`[Question Issue] ${q.id || "Unknown"}: ${(q.q || "").slice(0, 60)}`);
     const body = encodeURIComponent(
       `Question ID: ${q.id || "N/A"}\nSubject: ${q.subject || "N/A"}\nQuestion: ${q.q || ""}\nOptions: ${(q.options || []).join(" | ")}\nMarked Answer Index (0-3): ${q.ans}\n\nWhat looks wrong?\n`
@@ -1321,7 +1408,7 @@ if (exportBtn) {
       exportedAt: new Date().toISOString(),
       history: state.history || [],
       mastered: state.mastered || [],
-      chaptersDone: state.chaptersDone || [],
+      chaptersDone: state.completedChapters || [],
       targetExams: state.targetExams || [],
       studentName: localStorage.getItem("wbpsc_student_name") || ""
     };
@@ -1352,9 +1439,14 @@ if (importInput) {
           state.mastered = data.mastered;
           localStorage.setItem("wbpsc_mastered", JSON.stringify(state.mastered));
         }
-        if (Array.isArray(data.chaptersDone)) {
-          state.chaptersDone = data.chaptersDone;
-          localStorage.setItem("wbpsc_chapters_done", JSON.stringify(state.chaptersDone));
+        const importedChapters = Array.isArray(data.chaptersDone)
+          ? data.chaptersDone
+          : Array.isArray(data.completedChapters)
+            ? data.completedChapters
+            : null;
+        if (importedChapters) {
+          state.completedChapters = importedChapters;
+          localStorage.setItem("wbpsc_completed_chapters", JSON.stringify(state.completedChapters));
         }
         if (Array.isArray(data.targetExams)) {
           state.targetExams = data.targetExams;
@@ -1391,16 +1483,18 @@ function saveActiveQuizSnapshot() {
       pos: qz.pos,
       neg: qz.neg,
       instant: qz.instant,
-      index: qz.index,
+      idx: qz.idx,
       totalSecs: qz.totalSecs,
       secsLeft: qz.secsLeft,
       answers: qz.answers,
-      marked: Array.from(qz.marked || []),
+      marked: qz.marked,
       questions: qz.questions,
       savedAt: Date.now()
     };
     localStorage.setItem("wbpsc_active_quiz", JSON.stringify(snap));
-  } catch (e) {}
+  } catch (e) {
+    console.warn("Could not save interrupted quiz:", e);
+  }
 }
 window.addEventListener("beforeunload", saveActiveQuizSnapshot);
 setInterval(saveActiveQuizSnapshot, 10000);
@@ -1476,24 +1570,46 @@ function renderSmartBanners() {
   const resBtn = document.getElementById("btn-resume-quiz");
   if (resBtn) {
     resBtn.addEventListener("click", () => {
-      const snap = JSON.parse(localStorage.getItem("wbpsc_active_quiz") || "null");
-      if (!snap) return;
+      let snap;
+      try {
+        snap = JSON.parse(localStorage.getItem("wbpsc_active_quiz") || "null");
+      } catch (e) {
+        localStorage.removeItem("wbpsc_active_quiz");
+        return;
+      }
+      if (!snap || !Array.isArray(snap.questions) || !snap.questions.length) return;
+
+      const questionCount = snap.questions.length;
+      const safeAnswers = Array.from({ length: questionCount }, (_, i) =>
+        Number.isInteger(snap.answers?.[i]) ? snap.answers[i] : null
+      );
+      const safeMarked = Array.from({ length: questionCount }, (_, i) =>
+        Boolean(snap.marked?.[i])
+      );
+      const savedIndex = Number.isInteger(snap.idx) ? snap.idx : snap.index;
+      const safeIdx = Math.max(0, Math.min(Number.isInteger(savedIndex) ? savedIndex : 0, questionCount - 1));
+      const safeSecsLeft = Math.max(1, Number(snap.secsLeft) || 60);
+
       startQuiz({
-        title: snap.title,
+        title: snap.title || "Resumed Test",
         subject: "ALL",
-        count: snap.questions.length,
-        pos: snap.pos,
-        neg: snap.neg,
-        mins: Math.max(1, Math.ceil((snap.secsLeft || 60) / 60)),
+        count: questionCount,
+        pos: Number(snap.pos) || 1,
+        neg: Number(snap.neg) || 0,
+        mins: Math.max(1, Math.ceil(safeSecsLeft / 60)),
         instant: Boolean(snap.instant),
         customQuestions: snap.questions
       });
-      state.quiz.answers = snap.answers || state.quiz.answers;
-      state.quiz.marked = new Set(snap.marked || []);
-      state.quiz.index = Math.min(snap.index || 0, snap.questions.length - 1);
-      state.quiz.secsLeft = Math.max(10, snap.secsLeft || 60);
+      if (state.quiz.timerId) clearInterval(state.quiz.timerId);
+      state.quiz.answers = safeAnswers;
+      state.quiz.marked = safeMarked;
+      state.quiz.idx = safeIdx;
+      state.quiz.totalSecs = Number(snap.totalSecs) || safeSecsLeft;
+      state.quiz.secsLeft = safeSecsLeft;
       renderQuestion();
       renderPalette();
+      startTimer();
+      localStorage.removeItem("wbpsc_active_quiz");
     });
   }
   const discBtn = document.getElementById("btn-discard-quiz");

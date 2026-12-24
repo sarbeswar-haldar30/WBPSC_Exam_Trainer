@@ -1,4 +1,4 @@
-const CACHE_NAME = "wbpsc-trainer-v1";
+const CACHE_NAME = "wbpsc-trainer-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -42,6 +42,18 @@ self.addEventListener("fetch", event => {
         }
         return res;
       })
-      .catch(() => caches.match(req).then(hit => hit || caches.match("./index.html")))
+      .catch(async () => {
+        const cached = await caches.match(req);
+        if (cached) return cached;
+        if (req.mode === "navigate") {
+          const appShell = await caches.match("./index.html");
+          if (appShell) return appShell;
+        }
+        return new Response("Offline: resource not available in cache.", {
+          status: 503,
+          statusText: "Service Unavailable",
+          headers: { "Content-Type": "text/plain; charset=utf-8" }
+        });
+      })
   );
 });
