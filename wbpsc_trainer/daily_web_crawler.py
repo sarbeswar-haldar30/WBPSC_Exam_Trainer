@@ -28,6 +28,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.error
 import urllib.parse
@@ -224,25 +225,53 @@ def generate_ai_mcqs(new_items, api_key):
     return valid
 
 
-def supabase_upsert(supabase_url, secret_key, table, rows):
+def load_all_repo_questions():
+    """Loads full bank + PYQs from data.js & pyq_data.js using Node (no regex fragility)."""
+    js_script = (
+        "global.window = {}; "
+        "require('./wbpsc_trainer/data.js'); "
+        "require('./wbpsc_trainer/pyq_data.js'); "
+        "const rows = []; "
+        "for (const q of (window.WBPSC_DATA?.questions || [])) { "
+        "  rows.push({ id: q.id, subject: q.subject, q: q.q, q_bn: q.q_bn || '', options: q.options || [], options_bn: q.options_bn || [], ans: q.ans, exp: q.exp || '', exp_bn: q.exp_bn || '', source_type: 'bank', exam_key: null }); "
+        "} "
+        "for (const [ek, list] of Object.entries(window.WBPSC_PYQS || {})) { "
+        "  for (const q of list) { "
+        "    rows.push({ id: q.id, subject: q.subject, q: q.q, q_bn: q.q_bn || '', options: q.options || [], options_bn: q.options_bn || [], ans: q.ans, exp: q.exp || '', exp_bn: q.exp_bn || '', source_type: 'pyq', exam_key: ek }); "
+        "  } "
+        "} "
+        "process.stdout.write(JSON.stringify(rows));"
+    )
+    repo_root = os.path.dirname(BASE_DIR)
+    proc = subprocess.run(["node", "-e", js_script], cwd=repo_root, capture_output=True, text=True, timeout=30)
+    if proc.returncode != 0:
+        raise RuntimeError(f"node export failed: {proc.stderr[:200]}")
+    return json.loads(proc.stdout)
+
+
+def supabase_upsert(supabase_url, secret_key, table, rows, batch_size=150):
     if not rows:
         return 0
     endpoint = f"{supabase_url.rstrip('/')}/rest/v1/{table}"
-    payload = json.dumps(rows, ensure_ascii=False).encode("utf-8")
-    req = urllib.request.Request(
-        endpoint,
-        data=payload,
-        method="POST",
-        headers={
-            "apikey": secret_key,
-            "Authorization": f"Bearer {secret_key}",
-            "Content-Type": "application/json",
-            "Prefer": "resolution=merge-duplicates,return=minimal",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        _ = resp.read()
-    return len(rows)
+    total = 0
+    for i in range(0, len(rows), batch_size):
+        chunk = rows[i:i + batch_size]
+        payload = json.dumps(chunk, ensure_ascii=False).encode("utf-8")
+        req = urllib.request.Request(
+            endpoint,
+            data=payload,
+            method="POST",
+            headers={
+                "apikey": secret_key,
+                "Authorization": f"Bearer {secret_key}",
+                "Content-Type": "application/json",
+                "Prefer": "resolution=merge-duplicates,return=minimal",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            _ = resp.read()
+        total += len(chunk)
+    return total
 
 
 def export_markdown_report(intel_items, ai_qs):
@@ -402,26 +431,29 @@ def main():
             n_su = supabase_upsert(sb_url, sb_secret, "study_updates", su_rows)
 
             n_q = 0
-            if new_ai_qs:
-                q_rows = [
-                    {
-                        "id": q["id"],
-                        "subject": q.get("subject", "WB_GK"),
-                        "q": q["q"],
-                        "q_bn": "",
-                        "options": q["options"],
-                        "options_bn": [],
-                        "ans": q["ans"],
-                        "exp": q.get("exp", ""),
-                        "exp_bn": "",
-                        "source_type": "daily_ai",
-                        "exam_key": "daily_ca",
-                    }
-                    for q in new_ai_qs
-                ]
-                n_q = supabase_upsert(sb_url, sb_secret, "questions", q_rows)
+            all_q_rows = []
+            try:
+                all_q_rows = load_all_repo_questions()
+            except Exception as exc:
+                print(f"[WARN] Could not export bank+PYQ questions via node: {exc}", file=sys.stderr)
+            for q in merged_ai_qs:
+                all_q_rows.append({
+                    "id": q["id"],
+                    "subject": q.get("subject", "WB_GK"),
+                    "q": q["q"],
+                    "q_bn": "",
+                    "options": q["options"],
+                    "options_bn": [],
+                    "ans": q["ans"],
+                    "exp": q.get("exp", ""),
+                    "exp_bn": "",
+                    "source_type": "daily_ai",
+                    "exam_key": "daily_ca",
+                })
+            if all_q_rows:
+                n_q = supabase_upsert(sb_url, sb_secret, "questions", all_q_rows, batch_size=150)
 
-            print(f"[SUPABASE] Synced live DB: current_affairs={n_ca}, study_updates={n_su}, new_ai_questions={n_q}")
+            print(f"[SUPABASE] Synced live DB: current_affairs={n_ca}, study_updates={n_su}, questions={n_q}")
         except urllib.error.HTTPError as exc:
             err_body = exc.read().decode("utf-8", errors="ignore")[:300]
             print(f"[WARN] Supabase sync HTTP {exc.code}: {err_body}", file=sys.stderr)
