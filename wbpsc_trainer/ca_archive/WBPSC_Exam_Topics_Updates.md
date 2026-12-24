@@ -12,6 +12,24 @@ West Bengal SIR | SC directs ECI to expedite appeals Supreme Court Observer
 
 ---
 
+## [2026-12-23] (Syllabus & Exam Pattern) WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies
+
+WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies Adda247
+
+---
+
+## [2026-12-23] (Study Materials & Practice Sets) WBPSC JS Interview Schedule 2026 OUT at psc.wb.gov.in: Download Hall Ticket PDF Link soon
+
+WBPSC JS Interview Schedule 2026 OUT at psc.wb.gov.in: Download Hall Ticket PDF Link soon Jagran Josh
+
+---
+
+## [2026-12-23] (WB Schemes & High-Yield GK) India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list
+
+India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list The Business Standard
+
+---
+
 ## [2026-12-23] (WBPSC Exams & Notifications) WBPSC Clerkship 2026 Part-I & Part-II High-Yield Revision Focus
 
 Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Prepositions, Phrasal Verbs, West Bengal Schemes (BHARSHA 2026, Kanyashree, Swasthya Sathi), and Madhyamik Arithmetic shortcuts.
@@ -30,6 +48,12 @@ Tier 1 (₹1,500/month for Madhyamik/HS/UG) and Tier 2 (₹2,000/month for Gradu
 
 ---
 
+## [2026-12-19] (WB Schemes & High-Yield GK) Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They?
+
+Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They? TheWire.in
+
+---
+
 ## [2026-12-19] (WBPSC Exams & Notifications) WBPSC Sub Surveyor Exam Date 2026 Out, Check Official Schedule for 1145 Vacancies
 
 WBPSC Sub Surveyor Exam Date 2026 Out, Check Official Schedule for 1145 Vacancies Career Power
@@ -45,6 +69,24 @@ WBPSC Clerkship Qualifying Marks 2026: Check Category-Wise Minimum Qualifying Pe
 ## [2026-12-19] (WBPSC Exams & Notifications) WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January
 
 WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January Adda247
+
+---
+
+## [2026-12-18] (WB Schemes & High-Yield GK) No welfare benefits for deleted voters? SC wants Bengal to rethink policy
+
+No welfare benefits for deleted voters? SC wants Bengal to rethink policy The Indian Express
+
+---
+
+## [2026-12-18] (WB Schemes & High-Yield GK) AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage
+
+AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage Press Information Bureau
+
+---
+
+## [2026-12-18] (WB Schemes & High-Yield GK) SIR: Supreme Court asks West Bengal to revisit policy to deny welfare benefits to deleted voters
+
+SIR: Supreme Court asks West Bengal to revisit policy to deny welfare benefits to deleted voters Bar and Bench
 
 ---
 
@@ -69,5 +111,71 @@ India's Supreme Court sets January 28 for next hearing on Air India crash probe 
 ## [2026-12-18] (Polity, Economy & Science) ISRO NVS-03 (NavIC), Supreme Court 38 Judges & RBI Repo Rate 5.50%
 
 Essential late-2026 Polity, Economy & Space updates added to Current Affairs & Study Guide practice drills.
+
+---
+
+## [2026-12-17] (Exam Dates & Notifications) WBPSC Miscellaneous Final Result 2026 Out, Edit Window Open For OBC Candidates Till 22 Dec
+
+WBPSC Miscellaneous Final Result 2026 Out, Edit Window Open For OBC Candidates Till 22 Dec Adda247
+
+---
+
+## [2026-12-16] (Study Materials & Practice Sets) WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates
+
+WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates Adda247
+
+---
+
+## [2026-12-15] (Exam Dates & Notifications) WBPSC Clerkship Exam Day Guidelines 2026, Admit Card
+
+WBPSC Clerkship Exam Day Guidelines 2026, Admit Card PW
+
+---
+
+## [2026-12-14] (Exam Dates & Notifications) WBPSC Clerkship Admit Card 2026 Out at psc.wb.gov.in: Download Hall Ticket PDF Link Active Here
+
+WBPSC Clerkship Admit Card 2026 Out at psc.wb.gov.in: Download Hall Ticket PDF Link Active Here Jagran Josh
+
+---
+
+## [2026-12-14] (Exam Dates & Notifications) WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Cards From December 14
+
+WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Cards From December 14 AglaSem News
+
+---
+
+## [2026-12-10] (Syllabus & Exam Pattern) WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks
+
+WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power
+
+---
+
+## [2026-11-30] (Syllabus & Exam Pattern) WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online
+
+WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online PW
+
+---
+
+## [2026-11-30] (Previous Year Papers & Answer Keys) WBPSC Livestock Development Assistant Previous Year Question Papers, Download PDF
+
+WBPSC Livestock Development Assistant Previous Year Question Papers, Download PDF Adda247
+
+---
+
+## [2026-11-30] (Previous Year Papers & Answer Keys) WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here
+
+WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here Jagran Josh
+
+---
+
+## [2026-11-28] (Syllabus & Exam Pattern) WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December
+
+WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December Career Power
+
+---
+
+## [2026-11-25] (Syllabus & Exam Pattern) Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam
+
+Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam YouTube
 
 ---

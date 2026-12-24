@@ -3,6 +3,17 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-24-24962",
+    "date": "2026-12-24",
+    "category": "Awards & Sports",
+    "title": "PM urges NDA MPs to strengthen engagement with youth, women and business communities; Calls for promoting sports and vision of a drug-free India.",
+    "title_bn": "",
+    "summary": "PM urges NDA MPs to strengthen engagement with youth, women and business communities; Calls for promoting sports and vision of a drug-free India. News On AIR",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-24-9771",
     "date": "2026-12-24",
     "category": "National",
