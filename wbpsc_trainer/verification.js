@@ -183,29 +183,87 @@
     });
   }
 
-  function handleAction(q, newStatus) {
+  function getSbClient() {
+    try {
+      if (window.wbpscSupabaseClient) return window.wbpscSupabaseClient;
+      const cfg = window.WBPSC_SUPABASE_CONFIG;
+      if (cfg && cfg.url && cfg.anonKey && window.supabase && typeof window.supabase.createClient === "function") {
+        window.wbpscSupabaseClient = window.supabase.createClient(cfg.url, cfg.anonKey);
+        return window.wbpscSupabaseClient;
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function showQcFeedback(msg, isError) {
+    let box = document.getElementById("qc-feedback");
+    if (!box) {
+      const card = document.getElementById("qc-card");
+      if (!card || !card.parentNode) return;
+      box = document.createElement("div");
+      box.id = "qc-feedback";
+      box.className = "feedback-box";
+      box.style.marginBottom = "10px";
+      box.style.fontSize = "0.84rem";
+      card.parentNode.insertBefore(box, card);
+    }
+    box.style.borderLeft = `4px solid ${isError ? "var(--danger)" : "var(--success)"}`;
+    box.textContent = msg;
+    box.classList.remove("hidden");
+  }
+
+  async function loadVerificationsFromSupabase() {
+    const sb = getSbClient();
+    if (!sb) return;
+    try {
+      const { data, error } = await sb.from("question_verifications").select("*");
+      if (error || !Array.isArray(data)) return;
+      data.forEach(r => {
+        if (!r || !r.question_id) return;
+        vLog[r.question_id] = {
+          status: r.status || "needs_review",
+          reviewer: r.reviewer || "",
+          reviewedAt: r.reviewed_at || r.updated_at || null,
+          notes: r.notes || "",
+          answerVerified: Boolean(r.answer_verified),
+          explanationVerified: Boolean(r.explanation_verified),
+          translationVerification: {
+            question: r.translation_q_status || "needs_review",
+            options: r.translation_opts_status || "needs_review",
+            explanation: r.translation_exp_status || "needs_review"
+          },
+          _synced: true
+        };
+      });
+      saveState();
+      renderSummary();
+      renderCurrent();
+    } catch (e) {}
+  }
+
+  async function handleAction(q, newStatus) {
     const reviewer = (document.getElementById("qc-reviewer")?.value || "Local Reviewer").trim();
     const notes = (document.getElementById("qc-notes")?.value || "").trim();
     const chkFact = Boolean(document.getElementById("qc-chk-fact")?.checked);
     const chkAns = Boolean(document.getElementById("qc-chk-ans")?.checked);
     const chkExp = Boolean(document.getElementById("qc-chk-exp")?.checked);
-    const chkTrQ = Boolean(document.getElementById("qc-chk-tr-q")?.checked);
-    const chkTrO = Boolean(document.getElementById("qc-chk-tr-o")?.checked);
-    const chkTrE = Boolean(document.getElementById("qc-chk-tr-e")?.checked);
+    const isEn = q.subject === "English";
+    const chkTrQ = isEn ? true : Boolean(document.getElementById("qc-chk-tr-q")?.checked);
+    const chkTrO = isEn ? true : Boolean(document.getElementById("qc-chk-tr-o")?.checked);
+    const chkTrE = isEn ? true : Boolean(document.getElementById("qc-chk-tr-e")?.checked);
 
     const requiresNote = ["incorrect_answer", "incorrect_explanation", "incorrect_translation", "rejected"].includes(newStatus);
     if (requiresNote && notes.length < 3) {
-      alert("Please enter a short review note / reason before flagging or rejecting this question.");
+      showQcFeedback("Please enter a short review note / reason before flagging or rejecting this question.", true);
       return;
     }
     if (newStatus === "verified" && !(chkFact && chkAns && chkExp && chkTrQ && chkTrO && chkTrE)) {
-      alert("Please confirm all checklist items (factual, answer, explanation, and Bengali translation components) before approving as Verified.");
+      showQcFeedback("Please confirm all applicable checklist items before approving as Verified.", true);
       return;
     }
 
     const prev = getRecord(q);
     const now = new Date().toISOString();
-    const isEn = q.subject === "English";
     const updated = {
       status: newStatus,
       reviewer,
@@ -217,19 +275,75 @@
         question: isEn ? "not_applicable" : (chkTrQ ? "verified" : "needs_review"),
         options: isEn ? "not_applicable" : (chkTrO ? "verified" : "needs_review"),
         explanation: isEn ? "not_applicable" : (chkTrE ? "verified" : "needs_review")
-      }
+      },
+      _synced: false
     };
+
+    // Attempt cloud save ONLY if Supabase client is available and user is authorized by RLS
+    let cloudSaved = false;
+    let cloudMsg = "Saved locally as a review draft (not synced to Supabase).";
+    const sb = getSbClient();
+    if (sb) {
+      try {
+        const { data: sessionData } = await sb.auth.getSession();
+        const user = sessionData?.session?.user || null;
+        if (!user) {
+          cloudMsg = "Saved locally only — sign in as an authorized reviewer to sync to Supabase.";
+        } else {
+          const { error: upErr } = await sb.from("question_verifications").upsert({
+            question_id: q.id,
+            status: updated.status,
+            reviewer: user.email || reviewer,
+            reviewed_at: now,
+            notes,
+            answer_verified: chkAns,
+            explanation_verified: chkExp,
+            translation_q_status: updated.translationVerification.question,
+            translation_opts_status: updated.translationVerification.options,
+            translation_exp_status: updated.translationVerification.explanation,
+            updated_at: now
+          }, { onConflict: "question_id" });
+
+          if (upErr) {
+            showQcFeedback(`Supabase rejected write (${upErr.code || "RLS"}): ${upErr.message}. Saved locally only.`, true);
+            cloudMsg = "";
+          } else {
+            const { error: revErr } = await sb.from("question_revisions").insert({
+              question_id: q.id,
+              field_changed: "verification.status",
+              previous_value: prev.status,
+              new_value: newStatus,
+              reviewer: user.email || reviewer,
+              reason: notes,
+              created_at: now
+            });
+            updated._synced = true;
+            updated.reviewer = user.email || reviewer;
+            cloudSaved = true;
+            cloudMsg = revErr
+              ? `Saved verification to Supabase, but revision insert failed: ${revErr.message}`
+              : `Saved to Supabase (${q.id} → ${STATUS_LABELS[newStatus] || newStatus}).`;
+          }
+        }
+      } catch (err) {
+        showQcFeedback(`Supabase unavailable: ${err?.message || err}. Saved locally as draft only.`, true);
+        cloudMsg = "";
+      }
+    }
+
     vLog[q.id] = updated;
     auditTrail.unshift({
       questionId: q.id,
       fieldChanged: "verification.status",
       previousValue: prev.status,
       newValue: newStatus,
-      reviewer,
+      reviewer: updated.reviewer,
       timestamp: now,
-      reason: notes
+      reason: notes,
+      syncedToSupabase: cloudSaved
     });
     saveState();
+    if (cloudMsg) showQcFeedback(cloudMsg, false);
     renderSummary();
     if (currentIdx < filteredList.length - 1) currentIdx++;
     renderCurrent();
@@ -278,6 +392,7 @@
       URL.revokeObjectURL(url);
     });
     applyFilters();
+    loadVerificationsFromSupabase();
   }
 
   window.wbpscRefreshQC = () => { populateSubjects(); applyFilters(); };
