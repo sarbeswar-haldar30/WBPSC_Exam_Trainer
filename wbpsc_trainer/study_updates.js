@@ -17,6 +17,27 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "West Bengal SIR | SC directs ECI to expedite appeals Supreme Court Observer"
   },
   {
+    "id": "INTEL-6A408B2DDA",
+    "date": "2026-12-23",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "title": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies",
+    "summary": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies Adda247"
+  },
+  {
+    "id": "INTEL-E27BA6E36C",
+    "date": "2026-12-23",
+    "topicGroup": "Study Materials & Practice Sets",
+    "title": "WBPSC JS Interview Schedule 2026 OUT at psc.wb.gov.in: Download Hall Ticket PDF Link soon",
+    "summary": "WBPSC JS Interview Schedule 2026 OUT at psc.wb.gov.in: Download Hall Ticket PDF Link soon Jagran Josh"
+  },
+  {
+    "id": "INTEL-01F32CC657",
+    "date": "2026-12-23",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list",
+    "summary": "India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list The Business Standard"
+  },
+  {
     "id": "SU-2026-12-23-1",
     "date": "2026-12-23",
     "topicGroup": "WBPSC Exams & Notifications",
@@ -38,6 +59,13 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "Tier 1 (₹1,500/month for Madhyamik/HS/UG) and Tier 2 (₹2,000/month for Graduates/ITI) under Dept. of Youth Services & Sports. Added to WB Schemes chapter & Current Affairs."
   },
   {
+    "id": "INTEL-615E0E257A",
+    "date": "2026-12-19",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They?",
+    "summary": "Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They? TheWire.in"
+  },
+  {
     "id": "SU-2026-12-19-7290",
     "date": "2026-12-19",
     "topicGroup": "WBPSC Exams & Notifications",
@@ -57,6 +85,27 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "WBPSC Exams & Notifications",
     "title": "WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January",
     "summary": "WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January Adda247"
+  },
+  {
+    "id": "INTEL-5BE9FAFBCD",
+    "date": "2026-12-18",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "No welfare benefits for deleted voters? SC wants Bengal to rethink policy",
+    "summary": "No welfare benefits for deleted voters? SC wants Bengal to rethink policy The Indian Express"
+  },
+  {
+    "id": "INTEL-18B7CCEA02",
+    "date": "2026-12-18",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage",
+    "summary": "AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage Press Information Bureau"
+  },
+  {
+    "id": "INTEL-2FA6F9DFCB",
+    "date": "2026-12-18",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "SIR: Supreme Court asks West Bengal to revisit policy to deny welfare benefits to deleted voters",
+    "summary": "SIR: Supreme Court asks West Bengal to revisit policy to deny welfare benefits to deleted voters Bar and Bench"
   },
   {
     "id": "SU-2026-12-18-31645",
@@ -85,5 +134,82 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "Polity, Economy & Science",
     "title": "ISRO NVS-03 (NavIC), Supreme Court 38 Judges & RBI Repo Rate 5.50%",
     "summary": "Essential late-2026 Polity, Economy & Space updates added to Current Affairs & Study Guide practice drills."
+  },
+  {
+    "id": "INTEL-2F1E2BCD3D",
+    "date": "2026-12-17",
+    "topicGroup": "Exam Dates & Notifications",
+    "title": "WBPSC Miscellaneous Final Result 2026 Out, Edit Window Open For OBC Candidates Till 22 Dec",
+    "summary": "WBPSC Miscellaneous Final Result 2026 Out, Edit Window Open For OBC Candidates Till 22 Dec Adda247"
+  },
+  {
+    "id": "INTEL-F687E57C79",
+    "date": "2026-12-16",
+    "topicGroup": "Study Materials & Practice Sets",
+    "title": "WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates",
+    "summary": "WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates Adda247"
+  },
+  {
+    "id": "INTEL-2DC9BF42CB",
+    "date": "2026-12-15",
+    "topicGroup": "Exam Dates & Notifications",
+    "title": "WBPSC Clerkship Exam Day Guidelines 2026, Admit Card",
+    "summary": "WBPSC Clerkship Exam Day Guidelines 2026, Admit Card PW"
+  },
+  {
+    "id": "INTEL-2687CC5C98",
+    "date": "2026-12-14",
+    "topicGroup": "Exam Dates & Notifications",
+    "title": "WBPSC Clerkship Admit Card 2026 Out at psc.wb.gov.in: Download Hall Ticket PDF Link Active Here",
+    "summary": "WBPSC Clerkship Admit Card 2026 Out at psc.wb.gov.in: Download Hall Ticket PDF Link Active Here Jagran Josh"
+  },
+  {
+    "id": "INTEL-0A1B492270",
+    "date": "2026-12-14",
+    "topicGroup": "Exam Dates & Notifications",
+    "title": "WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Cards From December 14",
+    "summary": "WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Cards From December 14 AglaSem News"
+  },
+  {
+    "id": "INTEL-A41FE071EE",
+    "date": "2026-12-10",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "title": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks",
+    "summary": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power"
+  },
+  {
+    "id": "INTEL-770E073BAF",
+    "date": "2026-11-30",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "title": "WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online",
+    "summary": "WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online PW"
+  },
+  {
+    "id": "INTEL-3818E949B5",
+    "date": "2026-11-30",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "title": "WBPSC Livestock Development Assistant Previous Year Question Papers, Download PDF",
+    "summary": "WBPSC Livestock Development Assistant Previous Year Question Papers, Download PDF Adda247"
+  },
+  {
+    "id": "INTEL-D0A17F1DA4",
+    "date": "2026-11-30",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "title": "WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here",
+    "summary": "WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here Jagran Josh"
+  },
+  {
+    "id": "INTEL-54E723F0DD",
+    "date": "2026-11-28",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "title": "WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December",
+    "summary": "WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December Career Power"
+  },
+  {
+    "id": "INTEL-793E591BBE",
+    "date": "2026-11-25",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "title": "Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam",
+    "summary": "Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam YouTube"
   }
 ];

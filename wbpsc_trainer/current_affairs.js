@@ -3,6 +3,28 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-24-9771",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "No Religious Guru Or Chief Minister Accompanied CJI Surya Kant During Tirupati Visit, Supreme Court Clarifies",
+    "title_bn": "",
+    "summary": "No Religious Guru Or Chief Minister Accompanied CJI Surya Kant During Tirupati Visit, Supreme Court Clarifies The Bar Bulletin",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-15205",
+    "date": "2026-12-24",
+    "category": "International",
+    "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+    "title_bn": "",
+    "summary": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan Al Jazeera 14 Killed In Suicide Bomb Blast During Funeral In Pakistan NDTV At least 13 killed in bombing in northwest Pakistan, police say Reuters At least 15 people killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa The Hindu Suspected suicide bombing kills at least 12 in Pakistan's restive northwest, police say Telegraph India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-24-47240",
     "date": "2026-12-24",
     "category": "West Bengal",
