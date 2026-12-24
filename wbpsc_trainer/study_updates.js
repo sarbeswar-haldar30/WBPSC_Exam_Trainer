@@ -1,5 +1,5 @@
 // Auto-Updated WBPSC Exam Topics & Study Material Alerts
-// Updated daily by update_study_topics.py
+// Updated daily by update_study_topics.py & daily_web_crawler.py
 
 window.WBPSC_STUDY_UPDATES = [
   {

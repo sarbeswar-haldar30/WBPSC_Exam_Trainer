@@ -21,15 +21,21 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run Current Affairs & Study Topics Updaters
+      - name: Run Current Affairs, Study Topics & Web Intelligence Crawler
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 wbpsc_trainer/update_daily_ca.py
           python3 wbpsc_trainer/update_study_topics.py
+          python3 wbpsc_trainer/daily_web_crawler.py
+          python3 wbpsc_trainer/generate_supabase_seed.py
 
       - name: Commit and push updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add wbpsc_trainer/current_affairs.js wbpsc_trainer/study_updates.js wbpsc_trainer/ca_archive/
-          git diff --staged --quiet || git commit -m "chore: daily WBPSC current affairs & study topics update"
+          git add wbpsc_trainer/current_affairs.js wbpsc_trainer/study_updates.js wbpsc_trainer/exam_intel.js wbpsc_trainer/daily_ai_questions.js wbpsc_trainer/supabase_schema_and_seed.sql wbpsc_trainer/ca_archive/
+          git diff --staged --quiet || git commit -m "chore: daily WBPSC current affairs, exam intel & DB sync"
           git push

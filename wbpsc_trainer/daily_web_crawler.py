@@ -1,0 +1,421 @@
+#!/usr/bin/env python3
+"""
+WBPSC Daily Web Intelligence Crawler & Supabase Auto-Sync
+Uses ONLY Python 3 standard library (zero pip installs required).
+
+Every day, this script:
+1. Searches public web/RSS feeds across 5 exam categories:
+   - Upcoming exam dates, calendars, admit cards & official notifications
+   - Syllabus & exam pattern updates
+   - Previous Year Question (PYQ) papers, shift analyses & answer keys
+   - Study materials, notes & mock test releases
+   - Topic-wise high-yield updates (WB schemes, History, Geo, Polity, Science, Economy)
+2. Deduplicates deterministically using SHA-256 IDs (no duplicate rows across runs).
+3. Updates:
+   - wbpsc_trainer/exam_intel.js
+   - wbpsc_trainer/study_updates.js (merges fresh alerts so the web app shows them live)
+   - wbpsc_trainer/ca_archive/WBPSC_Daily_Intel_Report.md
+4. Optional AI Enrichment (if GEMINI_API_KEY env var is set):
+   - Generates verified practice MCQs & concise study notes from the day's fresh findings
+   - Appends them to wbpsc_trainer/daily_ai_questions.js (auto-synced to Supabase too)
+5. Direct Supabase Cloud Sync (if SUPABASE_URL & SUPABASE_SECRET_KEY env vars are set):
+   - Upserts current_affairs, study_updates, and daily_ai_questions directly into Supabase!
+"""
+
+import datetime
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+ARCHIVE_DIR = os.path.join(BASE_DIR, "ca_archive")
+EXAM_INTEL_JS = os.path.join(BASE_DIR, "exam_intel.js")
+STUDY_UPDATES_JS = os.path.join(BASE_DIR, "study_updates.js")
+CA_JS = os.path.join(BASE_DIR, "current_affairs.js")
+AI_QS_JS = os.path.join(BASE_DIR, "daily_ai_questions.js")
+REPORT_MD = os.path.join(ARCHIVE_DIR, "WBPSC_Daily_Intel_Report.md")
+
+SEARCH_FEEDS = [
+    (
+        "exam_date",
+        "Exam Dates & Notifications",
+        "https://news.google.com/rss/search?q=WBPSC+(Clerkship+OR+Miscellaneous+OR+WBCS+OR+%22Food+SI%22+OR+IDO)+(notification+OR+%22exam+date%22+OR+%22admit+card%22+OR+schedule)+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
+    ),
+    (
+        "syllabus_pattern",
+        "Syllabus & Exam Pattern",
+        "https://news.google.com/rss/search?q=WBPSC+(syllabus+OR+%22exam+pattern%22+OR+%22marking+scheme%22+OR+cutoff)+when:30d&hl=en-IN&gl=IN&ceid=IN:en",
+    ),
+    (
+        "pyq_paper",
+        "Previous Year Papers & Answer Keys",
+        "https://news.google.com/rss/search?q=WBPSC+(%22previous+year%22+OR+%22answer+key%22+OR+%22question+paper%22+OR+%22paper+analysis%22)+when:30d&hl=en-IN&gl=IN&ceid=IN:en",
+    ),
+    (
+        "study_material",
+        "Study Materials & Practice Sets",
+        "https://news.google.com/rss/search?q=WBPSC+(%22study+material%22+OR+%22mock+test%22+OR+preparation+OR+notes)+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
+    ),
+    (
+        "topic_deep_dive",
+        "WB Schemes & High-Yield GK",
+        "https://news.google.com/rss/search?q=(%22West+Bengal%22+scheme+OR+GI+tag+OR+budget+OR+bill)+OR+(India+ISRO+OR+RBI+OR+%22Supreme+Court%22+OR+Amendment)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+    ),
+]
+
+
+def stable_id(prefix, key_text):
+    digest = hashlib.sha256(key_text.encode("utf-8")).hexdigest()[:10].upper()
+    return f"{prefix}-{digest}"
+
+
+def clean_text(raw):
+    text = html.unescape(raw or "")
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def detect_exam_tag(text):
+    t = text.lower()
+    tags = []
+    if "clerkship" in t:
+        tags.append("clerkship")
+    if "miscellaneous" in t or "misc " in t:
+        tags.append("misc")
+    if "wbcs" in t:
+        tags.append("wbcs")
+    if "food si" in t or "food-si" in t:
+        tags.append("foodsi")
+    if "ido" in t or "industrial development officer" in t:
+        tags.append("ido")
+    return tags or ["general"]
+
+
+def load_js_json(path, var_name, default):
+    if not os.path.exists(path):
+        return default
+    with open(path, "r", encoding="utf-8") as f:
+        text = f.read()
+    m = re.search(rf"window\.{re.escape(var_name)}\s*=\s*(\[.*\]|\{{.*\}})\s*;?\s*$", text, re.DOTALL)
+    if not m:
+        return default
+    try:
+        return json.loads(m.group(1))
+    except json.JSONDecodeError:
+        return default
+
+
+def save_js_json(path, header_comment, var_name, payload):
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(f"{header_comment}window.{var_name} = {json.dumps(payload, ensure_ascii=False, indent=2)};\n")
+
+
+def fetch_feed(category, topic_label, url, limit=5):
+    items = []
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; WBPSC-Daily-Intel/1.0)"},
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        xml_data = resp.read()
+    root = ET.fromstring(xml_data)
+    for item in root.findall(".//item")[:limit]:
+        raw_title = clean_text(item.findtext("title"))
+        title = re.sub(r"\s+-\s+[^-]+$", "", raw_title).strip()
+        if not title:
+            continue
+        desc = clean_text(item.findtext("description"))
+        link = clean_text(item.findtext("link"))
+        pub_raw = item.findtext("pubDate")
+        date_str = datetime.date.today().isoformat()
+        if pub_raw:
+            try:
+                date_str = parsedate_to_datetime(pub_raw).date().isoformat()
+            except Exception:
+                pass
+        exams = detect_exam_tag(f"{title} {desc}")
+        norm_key = re.sub(r"\W+", "", title.lower())
+        item_id = stable_id("INTEL", f"{category}:{norm_key}")
+        items.append({
+            "id": item_id,
+            "date": date_str,
+            "category": category,
+            "topicGroup": topic_label,
+            "exams": exams,
+            "title": title,
+            "summary": desc if desc and desc != title else title,
+            "url": link,
+        })
+    return items
+
+
+def generate_ai_mcqs(new_items, api_key):
+    """Optional: Uses Gemini REST API to turn fresh exam news into practice MCQs."""
+    if not api_key or not new_items:
+        return []
+    digest = "\n".join(
+        f"- [{it['topicGroup']}] {it['title']}: {it['summary'][:200]}"
+        for it in new_items[:10]
+    )
+    prompt = (
+        "You are a WBPSC exam question setter. From the recent news items below, create 5 high-yield "
+        "objective MCQs suitable for WBPSC Clerkship, Miscellaneous, Food SI, IDO, or WBCS Prelims. "
+        "Only create factually solid questions. Return STRICT JSON array of objects with exact keys: "
+        "subject (one of: History, Geography, Polity, Science, WB_GK, English, Arithmetic, Current_Affairs), "
+        "q (question text), options (array of exactly 4 short strings), ans (integer 0-3), exp (1-sentence explanation).\n\n"
+        f"Recent items:\n{digest}"
+    )
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}"
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
+    }).encode("utf-8")
+    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        res = json.loads(resp.read().decode("utf-8"))
+    raw_text = res["candidates"][0]["content"]["parts"][0]["text"]
+    parsed = json.loads(raw_text)
+    if not isinstance(parsed, list):
+        return []
+    today = datetime.date.today().isoformat()
+    valid = []
+    for i, q in enumerate(parsed):
+        if (
+            isinstance(q, dict)
+            and q.get("q")
+            and isinstance(q.get("options"), list)
+            and len(q["options"]) == 4
+            and isinstance(q.get("ans"), int)
+            and 0 <= q["ans"] <= 3
+        ):
+            qid = stable_id(f"AI-{today}", q["q"])
+            valid.append({
+                "id": qid,
+                "subject": str(q.get("subject", "WB_GK")),
+                "q": f"[Daily Update {today}] {str(q['q']).strip()}",
+                "options": [str(o).strip() for o in q["options"]],
+                "ans": q["ans"],
+                "exp": str(q.get("exp", "")).strip(),
+                "source_type": "daily_ai",
+                "exam_key": "daily_ca",
+            })
+    return valid
+
+
+def supabase_upsert(supabase_url, secret_key, table, rows):
+    if not rows:
+        return 0
+    endpoint = f"{supabase_url.rstrip('/')}/rest/v1/{table}"
+    payload = json.dumps(rows, ensure_ascii=False).encode("utf-8")
+    req = urllib.request.Request(
+        endpoint,
+        data=payload,
+        method="POST",
+        headers={
+            "apikey": secret_key,
+            "Authorization": f"Bearer {secret_key}",
+            "Content-Type": "application/json",
+            "Prefer": "resolution=merge-duplicates,return=minimal",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        _ = resp.read()
+    return len(rows)
+
+
+def export_markdown_report(intel_items, ai_qs):
+    os.makedirs(ARCHIVE_DIR, exist_ok=True)
+    today = datetime.date.today().isoformat()
+    lines = [
+        "# WBPSC Daily Web Intelligence Report",
+        "",
+        f"*Last auto-updated: {today}*",
+        "",
+        "Covers upcoming exam dates, syllabus/pattern alerts, PYQs, study materials, and high-yield WB/India GK.",
+        "",
+        "---",
+        "",
+    ]
+    grouped = {}
+    for it in intel_items:
+        grouped.setdefault(it.get("topicGroup", "General"), []).append(it)
+
+    for group, items in grouped.items():
+        lines.append(f"## {group} ({len(items)})")
+        for it in items[:20]:
+            ex = ", ".join(it.get("exams") or ["general"])
+            link = f" — [Source]({it['url']})" if it.get("url") else ""
+            lines.append(f"- **[{it['date']}]** *({ex})* **{it['title']}**{link}")
+            if it.get("summary") and it["summary"] != it["title"]:
+                lines.append(f"  - {it['summary'][:220]}")
+        lines.append("")
+
+    if ai_qs:
+        lines.append(f"## Auto-Generated Practice MCQs ({len(ai_qs)})")
+        for q in ai_qs[:15]:
+            ans_l = "ABCD"[q["ans"]]
+            lines.append(f"- **{q['q']}** → **({ans_l}) {q['options'][q['ans']]}** *({q.get('exp', '')})*")
+        lines.append("")
+
+    with open(REPORT_MD, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+
+
+def main():
+    existing_intel = load_js_json(EXAM_INTEL_JS, "WBPSC_EXAM_INTEL", [])
+    seen_ids = {e.get("id") for e in existing_intel if e.get("id")}
+    seen_titles = {re.sub(r"\W+", "", (e.get("title") or "").lower()) for e in existing_intel}
+
+    newly_fetched = []
+    for cat, label, url in SEARCH_FEEDS:
+        try:
+            items = fetch_feed(cat, label, url, limit=5)
+            for it in items:
+                tkey = re.sub(r"\W+", "", it["title"].lower())
+                if it["id"] not in seen_ids and tkey not in seen_titles:
+                    seen_ids.add(it["id"])
+                    seen_titles.add(tkey)
+                    newly_fetched.append(it)
+        except Exception as exc:
+            print(f"[WARN] Feed '{label}' failed: {exc}", file=sys.stderr)
+
+    merged_intel = sorted(newly_fetched + existing_intel, key=lambda x: x.get("date", ""), reverse=True)[:200]
+    save_js_json(
+        EXAM_INTEL_JS,
+        "// Auto-Updated WBPSC Exam Intelligence (Dates, Syllabus, PYQs, Study Materials)\n"
+        "// Updated daily by daily_web_crawler.py\n\n",
+        "WBPSC_EXAM_INTEL",
+        merged_intel,
+    )
+
+    # Also merge fresh items into study_updates.js so the live web UI shows them immediately
+    existing_su = load_js_json(STUDY_UPDATES_JS, "WBPSC_STUDY_UPDATES", [])
+    su_seen = {re.sub(r"\W+", "", (e.get("title") or "").lower()) for e in existing_su}
+    su_added = []
+    for it in newly_fetched:
+        tkey = re.sub(r"\W+", "", it["title"].lower())
+        if tkey not in su_seen:
+            su_seen.add(tkey)
+            su_added.append({
+                "id": it["id"],
+                "date": it["date"],
+                "topicGroup": it["topicGroup"],
+                "title": it["title"],
+                "summary": it["summary"],
+            })
+    merged_su = sorted(su_added + existing_su, key=lambda x: x.get("date", ""), reverse=True)[:100]
+    save_js_json(
+        STUDY_UPDATES_JS,
+        "// Auto-Updated WBPSC Exam Topics & Study Material Alerts\n"
+        "// Updated daily by update_study_topics.py & daily_web_crawler.py\n\n",
+        "WBPSC_STUDY_UPDATES",
+        merged_su,
+    )
+
+    # Optional Gemini AI enrichment for brand-new verified MCQs
+    existing_ai_qs = load_js_json(AI_QS_JS, "WBPSC_DAILY_AI_QS", [])
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    new_ai_qs = []
+    if gemini_key and newly_fetched:
+        try:
+            new_ai_qs = generate_ai_mcqs(newly_fetched, gemini_key)
+            existing_q_ids = {q.get("id") for q in existing_ai_qs}
+            new_ai_qs = [q for q in new_ai_qs if q["id"] not in existing_q_ids]
+            print(f"[AI] Generated {len(new_ai_qs)} new practice MCQs via Gemini API.")
+        except Exception as exc:
+            print(f"[WARN] Gemini AI enrichment failed: {exc}", file=sys.stderr)
+    elif not gemini_key:
+        print("[INFO] GEMINI_API_KEY not set — skipping AI MCQ generation (RSS/web intelligence still updated).")
+
+    merged_ai_qs = (new_ai_qs + existing_ai_qs)[:300]
+    save_js_json(
+        AI_QS_JS,
+        "// Auto-Generated Daily Practice MCQs (enriched when GEMINI_API_KEY is configured)\n"
+        "// Updated daily by daily_web_crawler.py\n\n",
+        "WBPSC_DAILY_AI_QS",
+        merged_ai_qs,
+    )
+
+    export_markdown_report(merged_intel, merged_ai_qs)
+    print(
+        f"Updated exam_intel.js (+{len(newly_fetched)}, total {len(merged_intel)}), "
+        f"study_updates.js (+{len(su_added)}, total {len(merged_su)}), "
+        f"daily_ai_questions.js (+{len(new_ai_qs)}, total {len(merged_ai_qs)})."
+    )
+
+    # Optional direct Supabase live DB sync
+    sb_url = os.environ.get("SUPABASE_URL", "").strip()
+    sb_secret = os.environ.get("SUPABASE_SECRET_KEY", "").strip()
+    if sb_url and sb_secret:
+        try:
+            ca_entries = load_js_json(CA_JS, "WBPSC_CA", [])
+            ca_rows = [
+                {
+                    "id": e["id"],
+                    "date": e.get("date", datetime.date.today().isoformat()),
+                    "category": e.get("category", "National"),
+                    "title": e.get("title", ""),
+                    "title_bn": e.get("title_bn", ""),
+                    "summary": e.get("summary", ""),
+                    "summary_bn": e.get("summary_bn", ""),
+                    "exam_tip": e.get("examTip", ""),
+                    "mcq": e.get("mcq"),
+                }
+                for e in ca_entries[:60]
+                if e.get("id") and e.get("title")
+            ]
+            n_ca = supabase_upsert(sb_url, sb_secret, "current_affairs", ca_rows)
+
+            su_rows = [
+                {
+                    "id": e["id"],
+                    "date": e.get("date", datetime.date.today().isoformat()),
+                    "topic_group": e.get("topicGroup", "WBPSC Updates"),
+                    "title": e.get("title", ""),
+                    "summary": e.get("summary", ""),
+                }
+                for e in merged_su[:60]
+                if e.get("id") and e.get("title")
+            ]
+            n_su = supabase_upsert(sb_url, sb_secret, "study_updates", su_rows)
+
+            n_q = 0
+            if new_ai_qs:
+                q_rows = [
+                    {
+                        "id": q["id"],
+                        "subject": q.get("subject", "WB_GK"),
+                        "q": q["q"],
+                        "q_bn": "",
+                        "options": q["options"],
+                        "options_bn": [],
+                        "ans": q["ans"],
+                        "exp": q.get("exp", ""),
+                        "exp_bn": "",
+                        "source_type": "daily_ai",
+                        "exam_key": "daily_ca",
+                    }
+                    for q in new_ai_qs
+                ]
+                n_q = supabase_upsert(sb_url, sb_secret, "questions", q_rows)
+
+            print(f"[SUPABASE] Synced live DB: current_affairs={n_ca}, study_updates={n_su}, new_ai_questions={n_q}")
+        except urllib.error.HTTPError as exc:
+            err_body = exc.read().decode("utf-8", errors="ignore")[:300]
+            print(f"[WARN] Supabase sync HTTP {exc.code}: {err_body}", file=sys.stderr)
+        except Exception as exc:
+            print(f"[WARN] Supabase sync failed: {exc}", file=sys.stderr)
+    else:
+        print("[INFO] SUPABASE_URL / SUPABASE_SECRET_KEY not set — skipped live DB push.")
+
+
+if __name__ == "__main__":
+    main()
