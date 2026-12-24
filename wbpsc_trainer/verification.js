@@ -356,9 +356,44 @@
     sel.innerHTML = `<option value="ALL">All Subjects</option>` + subs.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
   }
 
+  async function updatePanelVisibility() {
+    const panel = document.getElementById("qbank-verify-panel");
+    if (!panel) return;
+    const sb = getSbClient();
+    if (!sb) {
+      panel.classList.add("hidden");
+      return;
+    }
+    try {
+      const { data: sessionData } = await sb.auth.getSession();
+      const user = sessionData?.session?.user || null;
+      if (!user) {
+        panel.classList.add("hidden");
+        return;
+      }
+      const { data, error } = await sb
+        .from("authorized_reviewers")
+        .select("user_id")
+        .eq("user_id", user.id)
+        .maybeSingle();
+      if (!error && data && data.user_id) {
+        panel.classList.remove("hidden");
+      } else {
+        panel.classList.add("hidden");
+      }
+    } catch (e) {
+      panel.classList.add("hidden");
+    }
+  }
+
   function init() {
     const panel = document.getElementById("qbank-verify-panel");
     if (!panel) return;
+    updatePanelVisibility();
+    const sb = getSbClient();
+    if (sb && sb.auth && typeof sb.auth.onAuthStateChange === "function") {
+      sb.auth.onAuthStateChange(() => { updatePanelVisibility(); });
+    }
     populateSubjects();
     ["qc-search", "qc-filter-subject", "qc-filter-status", "qc-filter-missing-bn"].forEach(id => {
       const el = document.getElementById(id);
@@ -395,7 +430,7 @@
     loadVerificationsFromSupabase();
   }
 
-  window.wbpscRefreshQC = () => { populateSubjects(); applyFilters(); };
+  window.wbpscRefreshQC = () => { populateSubjects(); applyFilters(); updatePanelVisibility(); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
