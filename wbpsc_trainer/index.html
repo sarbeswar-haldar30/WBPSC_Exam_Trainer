@@ -406,6 +406,7 @@
           </div>
 
           <div class="question-text" id="q-text"></div>
+          <div id="quiz-quota-warning" class="feedback-box hidden" style="border-left:4px solid var(--warn);margin:8px 0 12px;font-size:0.86rem;"></div>
           <div class="options-list" id="q-options"></div>
 
           <div id="instant-feedback" class="feedback-box hidden"></div>
@@ -559,6 +560,11 @@
           <p class="muted">No tests recorded yet. Complete a quiz to see your analytics here.</p>
         </div>
       </div>
+
+      <div class="card" id="qbank-health-panel" style="margin-top:16px;">
+        <h3 style="margin-top:0;">Question-Bank Health &amp; Quota Coverage</h3>
+        <div id="qbank-health-body" class="muted">Loading health report...</div>
+      </div>
     </section>
   </main>
 
@@ -620,13 +626,13 @@
     </div>
   </div>
 
-  <script src="data.js"></script>
-  <script src="pyq_data.js"></script>
-  <script src="study_data.js"></script>
-  <script src="study_updates.js"></script>
-  <script src="current_affairs.js"></script>
-  <script src="supabase_config.js"></script>
-  <script src="app.js"></script>
-  <script src="cloud_sync.js"></script>
+  <script src="data.js?v=20261224"></script>
+  <script src="pyq_data.js?v=20261224"></script>
+  <script src="study_data.js?v=20261224"></script>
+  <script src="study_updates.js?v=20261224"></script>
+  <script src="current_affairs.js?v=20261224"></script>
+  <script src="supabase_config.js?v=20261224"></script>
+  <script src="app.js?v=20261224"></script>
+  <script src="cloud_sync.js?v=20261224"></script>
 </body>
 </html>

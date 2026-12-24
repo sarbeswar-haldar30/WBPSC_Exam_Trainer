@@ -281,10 +281,25 @@
   async function loadContentFromSupabase() {
     if (!supabaseClient) return;
     try {
+      async function fetchAllQuestions() {
+        const all = [];
+        const pageSize = 500;
+        for (let from = 0; from < 10000; from += pageSize) {
+          const { data, error } = await supabaseClient
+            .from("questions")
+            .select("*")
+            .range(from, from + pageSize - 1);
+          if (error || !data || !data.length) break;
+          all.push(...data);
+          if (data.length < pageSize) break;
+        }
+        return { data: all };
+      }
+
       const [exRes, chRes, qRes, fcRes, caRes, suRes] = await Promise.all([
         supabaseClient.from("exam_patterns").select("*").order("sort_order", { ascending: true }),
         supabaseClient.from("study_chapters").select("*").order("sort_order", { ascending: true }),
-        supabaseClient.from("questions").select("*"),
+        fetchAllQuestions(),
         supabaseClient.from("flashcards").select("*"),
         supabaseClient.from("current_affairs").select("*").order("date", { ascending: false }),
         supabaseClient.from("study_updates").select("*").order("date", { ascending: false })
@@ -311,23 +326,41 @@
       }
 
       if (qRes.data && qRes.data.length) {
-        const bank = [];
-        const pyqs = {};
+        window.WBPSC_DATA = window.WBPSC_DATA || {};
+        const localBank = Array.isArray(window.WBPSC_DATA.questions) ? window.WBPSC_DATA.questions : [];
+        const bankById = new Map(localBank.map(q => [q.id, q]));
+        const pyqs = { ...(window.WBPSC_PYQS || {}) };
+        const pyqByKey = {};
+        Object.entries(pyqs).forEach(([k, list]) => {
+          pyqByKey[k] = new Map((list || []).map(q => [q.id, q]));
+        });
+
         qRes.data.forEach(r => {
+          const existing = (r.source_type === "pyq" && r.exam_key)
+            ? pyqByKey[r.exam_key]?.get(r.id)
+            : bankById.get(r.id);
           const obj = {
-            id: r.id, subject: r.subject, q: r.q, q_bn: r.q_bn || undefined,
-            options: r.options || [], options_bn: r.options_bn || undefined,
-            ans: r.ans, exp: r.exp || "", exp_bn: r.exp_bn || undefined
+            ...(existing || {}),
+            id: r.id, subject: r.subject, q: r.q,
+            q_bn: r.q_bn || existing?.q_bn || undefined,
+            options: r.options || existing?.options || [],
+            options_bn: (Array.isArray(r.options_bn) && r.options_bn.length === 4) ? r.options_bn : existing?.options_bn || undefined,
+            ans: r.ans,
+            exp: r.exp || existing?.exp || "",
+            exp_bn: r.exp_bn || existing?.exp_bn || undefined
           };
           if (r.source_type === "pyq" && r.exam_key) {
-            pyqs[r.exam_key] = pyqs[r.exam_key] || [];
-            pyqs[r.exam_key].push(obj);
+            pyqByKey[r.exam_key] = pyqByKey[r.exam_key] || new Map();
+            pyqByKey[r.exam_key].set(r.id, obj);
           } else {
-            bank.push(obj);
+            bankById.set(r.id, obj);
           }
         });
-        window.WBPSC_DATA = window.WBPSC_DATA || {};
-        window.WBPSC_DATA.questions = bank;
+
+        window.WBPSC_DATA.questions = Array.from(bankById.values());
+        Object.entries(pyqByKey).forEach(([k, map]) => {
+          pyqs[k] = Array.from(map.values());
+        });
         window.WBPSC_PYQS = pyqs;
       }
 
@@ -353,6 +386,7 @@
       if (typeof renderStudyChapters === "function") renderStudyChapters();
       if (typeof renderStudyUpdates === "function") renderStudyUpdates();
       if (typeof renderCAFeed === "function") renderCAFeed();
+      if (typeof renderQuestionBankHealth === "function") renderQuestionBankHealth();
       if (typeof loadFlashcards === "function") loadFlashcards();
       if (typeof renderExamTracker === "function") renderExamTracker();
     } catch (err) {

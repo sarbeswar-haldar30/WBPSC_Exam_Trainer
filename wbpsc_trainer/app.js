@@ -169,19 +169,36 @@ const PRESET_POOLS = {
 function buildPresetQuestions(examId, count) {
   const bank = window.WBPSC_DATA?.questions || [];
   const config = PRESET_POOLS[examId];
-  if (!config) return shuffle(bank).slice(0, count);
+  if (!config) return { questions: shuffle(bank).slice(0, count), warnings: [] };
 
   const selected = [];
   const selectedIds = new Set();
-  const addFromSubjects = (subjects, wanted) => {
+  const warnings = [];
+
+  // Balanced round-robin selection across multiple subjects in a part
+  const addBalancedFromSubjects = (subjects, wanted, partLabel) => {
     if (wanted <= 0) return;
-    const candidates = shuffle(bank.filter(q =>
-      subjects.includes(q.subject) && !selectedIds.has(q.id)
-    ));
-    candidates.slice(0, wanted).forEach(q => {
-      selected.push(q);
-      selectedIds.add(q.id);
-    });
+    const buckets = subjects.map(sub =>
+      shuffle(bank.filter(q => q.subject === sub && !selectedIds.has(q.id)))
+    );
+    let added = 0;
+    let progress = true;
+    while (added < wanted && progress) {
+      progress = false;
+      for (const bucket of buckets) {
+        if (added >= wanted) break;
+        if (bucket.length > 0) {
+          const q = bucket.shift();
+          selected.push(q);
+          selectedIds.add(q.id);
+          added++;
+          progress = true;
+        }
+      }
+    }
+    if (added < wanted) {
+      warnings.push(`${partLabel}: requested ${wanted}, available ${added} (${wanted - added} short — not substituted with unrelated subjects).`);
+    }
   };
 
   let allocated = 0;
@@ -190,13 +207,11 @@ function buildPresetQuestions(examId, count) {
       ? count - allocated
       : Math.floor(count * part.share);
     allocated += wanted;
-    addFromSubjects(part.subjects, wanted);
+    const label = part.subjects.length === 1 ? part.subjects[0] : "GS (" + part.subjects.join("/") + ")";
+    addBalancedFromSubjects(part.subjects, wanted, label);
   });
 
-  if (selected.length < count) {
-    addFromSubjects(config.fallbackSubjects, count - selected.length);
-  }
-  return shuffle(selected).slice(0, count);
+  return { questions: shuffle(selected), warnings };
 }
 
 // Start Presets
@@ -205,10 +220,12 @@ document.querySelectorAll(".start-preset").forEach(btn => {
     const examId = btn.dataset.preset;
     const p = PRESETS[examId];
     if (!p) return;
+    const built = buildPresetQuestions(examId, p.count);
     startQuiz({
-      title: p.name, subject: "ALL", count: p.count,
+      title: p.name, subject: "ALL", count: built.questions.length,
       pos: p.pos, neg: p.neg, mins: p.mins, instant: false,
-      customQuestions: buildPresetQuestions(examId, p.count)
+      customQuestions: built.questions,
+      warnings: built.warnings
     });
   });
 });
@@ -218,10 +235,12 @@ document.querySelectorAll(".start-preset-full").forEach(btn => {
     const examId = btn.dataset.preset;
     const p = PRESETS[examId];
     if (!p?.fullCount || !p?.fullMins) return;
+    const built = buildPresetQuestions(examId, p.fullCount);
     startQuiz({
-      title: `${p.name} (Full)`, subject: "ALL", count: p.fullCount,
+      title: `${p.name} (Full)`, subject: "ALL", count: built.questions.length,
       pos: p.pos, neg: p.neg, mins: p.fullMins, instant: false,
-      customQuestions: buildPresetQuestions(examId, p.fullCount)
+      customQuestions: built.questions,
+      warnings: built.warnings
     });
   });
 });
@@ -277,11 +296,22 @@ document.getElementById("start-custom-btn").addEventListener("click", () => {
   });
 });
 
-function startQuiz({ title, subject, count, pos, neg, mins, instant, customQuestions }) {
+function startQuiz({ title, subject, count, pos, neg, mins, instant, customQuestions, warnings }) {
   if (state.quiz && state.quiz.timerId) clearInterval(state.quiz.timerId);
 
   let pool = customQuestions || window.WBPSC_DATA.questions.filter(q => subject === "ALL" || q.subject === subject);
   pool = shuffle(pool).slice(0, Math.min(count, pool.length));
+
+  const warnBox = document.getElementById("quiz-quota-warning");
+  if (warnBox) {
+    if (Array.isArray(warnings) && warnings.length) {
+      warnBox.innerHTML = `<strong>⚠ Question-Bank Coverage Warning:</strong><br/>${warnings.map(w => `• ${w}`).join("<br/>")}`;
+      warnBox.classList.remove("hidden");
+    } else {
+      warnBox.classList.add("hidden");
+      warnBox.innerHTML = "";
+    }
+  }
 
   state.quiz = {
     title,
@@ -1679,6 +1709,66 @@ const srsEasy = document.getElementById("fc-srs-easy");
 if (srsAgain) srsAgain.addEventListener("click", () => scheduleFlashcard(1));
 if (srsGood) srsGood.addEventListener("click", () => scheduleFlashcard(3));
 if (srsEasy) srsEasy.addEventListener("click", () => scheduleFlashcard(7));
+
+// ================= QUESTION-BANK HEALTH DASHBOARD =================
+function renderQuestionBankHealth() {
+  const el = document.getElementById("qbank-health-body");
+  if (!el) return;
+  const bank = window.WBPSC_DATA?.questions || [];
+  const pyqList = Object.values(window.WBPSC_PYQS || {}).flat();
+  const all = [...bank, ...pyqList];
+
+  const bySubBank = {};
+  const seenIds = new Set();
+  const seenNorm = new Set();
+  let dupIds = 0, dupTexts = 0, invalidAns = 0, missingExp = 0, missingOpt = 0;
+
+  all.forEach(q => {
+    if (seenIds.has(q.id)) dupIds++;
+    else seenIds.add(q.id);
+    const n = String(q.q || "").replace(/^\[[^\]]+\]\s*/, "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
+    if (n.length >= 15) {
+      if (seenNorm.has(n)) dupTexts++;
+      else seenNorm.add(n);
+    }
+    if (!Array.isArray(q.options) || q.options.length !== 4) missingOpt++;
+    if (!Number.isInteger(q.ans) || q.ans < 0 || q.ans >= (q.options?.length || 0)) invalidAns++;
+    if (!q.exp || String(q.exp).trim().length < 5) missingExp++;
+  });
+  bank.forEach(q => { bySubBank[q.subject] = (bySubBank[q.subject] || 0) + 1; });
+
+  const examChecks = [
+    { name: "Clerkship 30Q Sprint", id: "clerkship", count: 30 },
+    { name: "Clerkship 100Q Full Mock", id: "clerkship", count: 100 },
+    { name: "Miscellaneous 40Q Sprint", id: "misc", count: 40 },
+    { name: "Miscellaneous 100Q Full Mock", id: "misc", count: 100 },
+    { name: "Food SI 40Q Sprint", id: "foodsi", count: 40 }
+  ].map(ex => {
+    const res = buildPresetQuestions(ex.id, ex.count);
+    const ok = res.warnings.length === 0;
+    return `<div style="padding:6px 0;border-bottom:1px solid var(--border);font-size:0.86rem;">
+      <strong>${ex.name}:</strong> ${ok ? `<span style="color:var(--success);">✓ Ready (${res.questions.length}/${ex.count})</span>` : `<span style="color:var(--warn);">⚠ ${res.warnings.join(" | ")}</span>`}
+    </div>`;
+  }).join("");
+
+  const subRows = Object.entries(bySubBank)
+    .sort((a, b) => b[1] - a[1])
+    .map(([sub, cnt]) => `<span class="badge" style="margin:2px;">${sub}: ${cnt}</span>`)
+    .join(" ");
+
+  el.innerHTML = `
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px;font-size:0.88rem;">
+      <span><strong>Total:</strong> ${all.length} (${bank.length} bank + ${pyqList.length} PYQ)</span>
+      <span><strong>Duplicate IDs:</strong> ${dupIds}</span>
+      <span><strong>Duplicate Texts:</strong> ${dupTexts}</span>
+      <span><strong>Missing 4 Options:</strong> ${missingOpt}</span>
+      <span><strong>Invalid Answers:</strong> ${invalidAns}</span>
+      <span><strong>Missing Explanations:</strong> ${missingExp}</span>
+    </div>
+    <div style="margin-bottom:12px;"><strong>Mock Bank by Subject:</strong><br/>${subRows}</div>
+    <div><strong>Exam Preset Quota Coverage:</strong>${examChecks}</div>`;
+}
+renderQuestionBankHealth();
 
 // ================= PWA SERVICE WORKER =================
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
