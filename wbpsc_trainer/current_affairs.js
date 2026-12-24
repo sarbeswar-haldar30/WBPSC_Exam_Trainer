@@ -3,6 +3,28 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-24-76415",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "Abhishek Banerjee security row: Calcutta High Court asks West Bengal government to consider Y-category cover",
+    "title_bn": "",
+    "summary": "Abhishek Banerjee security row: Calcutta High Court asks West Bengal government to consider Y-category cover The Week",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-88334",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "Zee 24 Ghanta. . Girmitiya Games | কলকাতায় বিশ্বের প্রথম গিরমিটিয়া গেমস! শীতের শহরে অভিনব খেলার আসর | Zee 24 Ghanta #GirmitiyaGames #Kolkata #SportsEvent #KolkataNews #WestBengal #Zee24Ghanta",
+    "title_bn": "Zee 24 Ghanta. . Girmitiya Games | কলকাতায় বিশ্বের প্রথম গিরমিটিয়া গেমস! শীতের শহরে অভিনব খেলার আসর | Zee 24 Ghanta #GirmitiyaGames #Kolkata #SportsEvent #KolkataNews #WestBengal #Zee24Ghanta",
+    "summary": "Zee 24 Ghanta. . Girmitiya Games | কলকাতায় বিশ্বের প্রথম গিরমিটিয়া গেমস! শীতের শহরে অভিনব খেলার আসর | Zee 24 Ghanta #GirmitiyaGames #Kolkata #SportsEvent #KolkataNews #WestBengal #Zee24Ghanta Facebook",
+    "summary_bn": "Zee 24 Ghanta. . Girmitiya Games | কলকাতায় বিশ্বের প্রথম গিরমিটিয়া গেমস! শীতের শহরে অভিনব খেলার আসর | Zee 24 Ghanta #GirmitiyaGames #Kolkata #SportsEvent #KolkataNews #WestBengal #Zee24Ghanta Facebook",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-24-17856",
     "date": "2026-12-24",
     "category": "West Bengal",
