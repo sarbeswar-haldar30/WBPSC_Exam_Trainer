@@ -565,6 +565,40 @@
         <h3 style="margin-top:0;">Question-Bank Health &amp; Quota Coverage</h3>
         <div id="qbank-health-body" class="muted">Loading health report...</div>
       </div>
+
+      <div class="card" id="qbank-verify-panel" style="margin-top:16px;">
+        <div class="review-header" style="margin-bottom:10px;">
+          <div>
+            <h3 style="margin:0;">Question Verification &amp; Quality Control</h3>
+            <p class="muted" style="margin:4px 0 0;font-size:0.83rem;">Side-by-side EN / বাংলা review with independent translation checks and revision audit trail.</p>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn outline small" id="qc-prev">← Prev</button>
+            <button class="btn outline small" id="qc-next">Next →</button>
+            <button class="btn primary small" id="qc-random-pending">🎲 Random Pending</button>
+            <button class="btn outline small" id="qc-export-audit">⬇ Export Audit JSON</button>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center;">
+          <input type="text" id="qc-search" placeholder="Search ID, topic, text..." style="max-width:220px;" />
+          <select id="qc-filter-subject" style="max-width:170px;"><option value="ALL">All Subjects</option></select>
+          <select id="qc-filter-status" style="max-width:185px;">
+            <option value="ALL">All Statuses</option>
+            <option value="needs_review">Needs Review</option>
+            <option value="verified">Verified</option>
+            <option value="incorrect_answer">Incorrect Answer</option>
+            <option value="incorrect_explanation">Incorrect Explanation</option>
+            <option value="incorrect_translation">Incorrect Translation</option>
+            <option value="needs_revision">Needs Revision</option>
+            <option value="rejected">Rejected</option>
+          </select>
+          <label style="font-size:0.84rem;display:inline-flex;align-items:center;gap:4px;">
+            <input type="checkbox" id="qc-filter-missing-bn" /> Missing BN only
+          </label>
+        </div>
+        <div id="qc-summary" style="margin-bottom:12px;"></div>
+        <div id="qc-card"></div>
+      </div>
     </section>
   </main>
 
@@ -633,6 +667,7 @@
   <script src="current_affairs.js?v=20261224c"></script>
   <script src="supabase_config.js?v=20261224c"></script>
   <script src="app.js?v=20261224c"></script>
+  <script src="verification.js?v=20261224d"></script>
   <script src="cloud_sync.js?v=20261224c"></script>
 </body>
 </html>

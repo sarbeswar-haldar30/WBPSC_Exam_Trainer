@@ -387,6 +387,7 @@
       if (typeof renderStudyUpdates === "function") renderStudyUpdates();
       if (typeof renderCAFeed === "function") renderCAFeed();
       if (typeof renderQuestionBankHealth === "function") renderQuestionBankHealth();
+      if (typeof window.wbpscRefreshQC === "function") window.wbpscRefreshQC();
       if (typeof loadFlashcards === "function") loadFlashcards();
       if (typeof renderExamTracker === "function") renderExamTracker();
     } catch (err) {
