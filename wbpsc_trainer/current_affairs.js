@@ -3,6 +3,94 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-24-17856",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "All 10 accused in Asansol mine tragedy held, says West Bengal government",
+    "title_bn": "",
+    "summary": "All 10 accused in Asansol mine tragedy held, says West Bengal government Moneycontrol.com",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-27451",
+    "date": "2026-12-24",
+    "category": "International",
+    "title": "The Hindu's LIVE updates on Winter Session of Parliament on December 24, 2026.",
+    "title_bn": "",
+    "summary": "The Hindu's LIVE updates on Winter Session of Parliament on December 24, 2026. The Hindu Nirmala Sitharaman moves three GST amendment bills in Lok Sabha, promises fewer disputes Telegraph India Finance Minister Sitharaman to introduce Banking Reforms Bill, move three GST Bills for passage in Lok Sabha ETLegalWorld Lok Sabha Clears Three GST Bills, Ends Arrest Powers for Tax Officials TheWire.in GST reforms debate: Congress questions retrospective notices, BJP welcomes end to arrest powers The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-42325",
+    "date": "2026-12-24",
+    "category": "Awards & Sports",
+    "title": "Indian sports wrap, December 24: Shrivalli-Sahaja set up all-Indian quarterfinal in Pune",
+    "title_bn": "",
+    "summary": "Indian sports wrap, December 24: Shrivalli-Sahaja set up all-Indian quarterfinal in Pune Sportstar",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-10434",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "Calcutta High Court: ‘রাজ্যের দিক থেকে মোটেও এটা প্রশংসনীয় নয়’, বারবার দেখতে দেখতে এবার...",
+    "title_bn": "Calcutta High Court: ‘রাজ্যের দিক থেকে মোটেও এটা প্রশংসনীয় নয়’, বারবার দেখতে দেখতে এবার...",
+    "summary": "Calcutta High Court: ‘রাজ্যের দিক থেকে মোটেও এটা প্রশংসনীয় নয়’, বারবার দেখতে দেখতে এবার... TV9 Bangla",
+    "summary_bn": "Calcutta High Court: ‘রাজ্যের দিক থেকে মোটেও এটা প্রশংসনীয় নয়’, বারবার দেখতে দেখতে এবার... TV9 Bangla",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-24933",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "Atal Krishak Samman Nidhi: পিএম কিষাণের পাশাপাশি মিলবে বাড়তি ৩০০০ টাকা, নতুন কৃষক প্রকল্পের সূচনা কালই বাংলায়!",
+    "title_bn": "Atal Krishak Samman Nidhi: পিএম কিষাণের পাশাপাশি মিলবে বাড়তি ৩০০০ টাকা, নতুন কৃষক প্রকল্পের সূচনা কালই বাংলায়!",
+    "summary": "Atal Krishak Samman Nidhi: পিএম কিষাণের পাশাপাশি মিলবে বাড়তি ৩০০০ টাকা, নতুন কৃষক প্রকল্পের সূচনা কালই বাংলায়! News18 Bengali",
+    "summary_bn": "Atal Krishak Samman Nidhi: পিএম কিষাণের পাশাপাশি মিলবে বাড়তি ৩০০০ টাকা, নতুন কৃষক প্রকল্পের সূচনা কালই বাংলায়! News18 Bengali",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-71664",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "আগাম জামিনের মামলা বিচারাধীন, তবু গ্রেফতার টুলু মণ্ডল! রাজ্যকে কড়া ভর্ৎসনা কলকাতা হাইকোর্টের",
+    "title_bn": "আগাম জামিনের মামলা বিচারাধীন, তবু গ্রেফতার টুলু মণ্ডল! রাজ্যকে কড়া ভর্ৎসনা কলকাতা হাইকোর্টের",
+    "summary": "আগাম জামিনের মামলা বিচারাধীন, তবু গ্রেফতার টুলু মণ্ডল! রাজ্যকে কড়া ভর্ৎসনা কলকাতা হাইকোর্টের TheWall",
+    "summary_bn": "আগাম জামিনের মামলা বিচারাধীন, তবু গ্রেফতার টুলু মণ্ডল! রাজ্যকে কড়া ভর্ৎসনা কলকাতা হাইকোর্টের TheWall",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-18710",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "‘আরেকবার সাধিলেই…’, ভারত সফরে মরিয়া তারেক, সময় দিচ্ছে না দিল্লি!",
+    "title_bn": "‘আরেকবার সাধিলেই…’, ভারত সফরে মরিয়া তারেক, সময় দিচ্ছে না দিল্লি!",
+    "summary": "‘আরেকবার সাধিলেই…’, ভারত সফরে মরিয়া তারেক, সময় দিচ্ছে না দিল্লি! Sangbad Pratidin",
+    "summary_bn": "‘আরেকবার সাধিলেই…’, ভারত সফরে মরিয়া তারেক, সময় দিচ্ছে না দিল্লি! Sangbad Pratidin",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-1841",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "যে কোনও মুহূর্তে দেশে ঢুকে পড়বেন হাসিনা? হাজার হাজার বালির বস্তা দিয়ে সীমান্তে বাঙ্কার বানাচ্ছে তারেক সরকার!",
+    "title_bn": "যে কোনও মুহূর্তে দেশে ঢুকে পড়বেন হাসিনা? হাজার হাজার বালির বস্তা দিয়ে সীমান্তে বাঙ্কার বানাচ্ছে তারেক সরকার!",
+    "summary": "যে কোনও মুহূর্তে দেশে ঢুকে পড়বেন হাসিনা? হাজার হাজার বালির বস্তা দিয়ে সীমান্তে বাঙ্কার বানাচ্ছে তারেক সরকার! Aajkaal",
+    "summary_bn": "যে কোনও মুহূর্তে দেশে ঢুকে পড়বেন হাসিনা? হাজার হাজার বালির বস্তা দিয়ে সীমান্তে বাঙ্কার বানাচ্ছে তারেক সরকার! Aajkaal",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-24-84187",
     "date": "2026-12-24",
     "category": "West Bengal",
@@ -187,6 +275,17 @@ window.WBPSC_CA = [
     "summary": "RJD MP Sanjay Yadav flags outside interference in sports during anti-doping Bill debate The New Indian Express",
     "summary_bn": "",
     "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-23-14067",
+    "date": "2026-12-23",
+    "category": "National",
+    "title": "এনসিএসএম-এর ‘হর ঘর মিউজিয়াম’ কর্মসূচি পেল আন্তর্জাতিক স্বীকৃতি, জিতল আইকম কমস অ্যাওয়ার্ডস ২০২৬",
+    "title_bn": "এনসিএসএম-এর ‘হর ঘর মিউজিয়াম’ কর্মসূচি পেল আন্তর্জাতিক স্বীকৃতি, জিতল আইকম কমস অ্যাওয়ার্ডস ২০২৬",
+    "summary": "এনসিএসএম-এর ‘হর ঘর মিউজিয়াম’ কর্মসূচি পেল আন্তর্জাতিক স্বীকৃতি, জিতল আইকম কমস অ্যাওয়ার্ডস ২০২৬ Press Information Bureau",
+    "summary_bn": "এনসিএসএম-এর ‘হর ঘর মিউজিয়াম’ কর্মসূচি পেল আন্তর্জাতিক স্বীকৃতি, জিতল আইকম কমস অ্যাওয়ার্ডস ২০২৬ Press Information Bureau",
+    "examTip": "Auto-fetched daily update (National).",
     "mcq": null
   },
   {
