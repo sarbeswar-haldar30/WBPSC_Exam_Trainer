@@ -21,10 +21,12 @@ CA_JS_PATH = os.path.join(BASE_DIR, "current_affairs.js")
 ARCHIVE_DIR = os.path.join(BASE_DIR, "ca_archive")
 
 RSS_FEEDS = [
-    ("West Bengal", "https://news.google.com/rss/search?q=West+Bengal+government+OR+Kolkata+when:2d&hl=en-IN&gl=IN&ceid=IN:en"),
-    ("National", "https://news.google.com/rss/search?q=India+RBI+OR+ISRO+OR+Cabinet+OR+Supreme+Court+when:2d&hl=en-IN&gl=IN&ceid=IN:en"),
-    ("International", "https://news.google.com/rss/headlines/section/TOPIC/WORLD?hl=en-IN&gl=IN&ceid=IN:en"),
-    ("Awards & Sports", "https://news.google.com/rss/search?q=India+sports+OR+award+OR+champion+when:2d&hl=en-IN&gl=IN&ceid=IN:en"),
+    ("West Bengal", "https://news.google.com/rss/search?q=West+Bengal+government+OR+Kolkata+when:2d&hl=en-IN&gl=IN&ceid=IN:en", False),
+    ("National", "https://news.google.com/rss/search?q=India+RBI+OR+ISRO+OR+Cabinet+OR+Supreme+Court+when:2d&hl=en-IN&gl=IN&ceid=IN:en", False),
+    ("International", "https://news.google.com/rss/headlines/section/TOPIC/WORLD?hl=en-IN&gl=IN&ceid=IN:en", False),
+    ("Awards & Sports", "https://news.google.com/rss/search?q=India+sports+OR+award+OR+champion+when:2d&hl=en-IN&gl=IN&ceid=IN:en", False),
+    ("West Bengal", "https://news.google.com/rss/search?q=পশ্চিমবঙ্গ+সরকার+OR+কলকাতা+when:2d&hl=bn&gl=IN&ceid=IN:bn", True),
+    ("National", "https://news.google.com/rss/search?q=ভারত+সরকার+OR+ISRO+OR+RBI+when:2d&hl=bn&gl=IN&ceid=IN:bn", True),
 ]
 
 
@@ -49,7 +51,7 @@ def clean_text(raw):
     return text
 
 
-def fetch_rss_items(category, url, limit=4):
+def fetch_rss_items(category, url, limit=4, is_bengali=False):
     items = []
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (WBPSC-Trainer)"})
     with urllib.request.urlopen(req, timeout=15) as resp:
@@ -69,14 +71,15 @@ def fetch_rss_items(category, url, limit=4):
                 pass
         if not title_clean:
             continue
+        summary_val = desc if desc and desc != title_clean else title_clean
         items.append({
             "id": f"CA-{date_str}-{abs(hash(title_clean)) % 100000}",
             "date": date_str,
             "category": category,
             "title": title_clean,
-            "title_bn": "",
-            "summary": desc if desc and desc != title_clean else title_clean,
-            "summary_bn": "",
+            "title_bn": title_clean if is_bengali else "",
+            "summary": summary_val,
+            "summary_bn": summary_val if is_bengali else "",
             "examTip": f"Auto-fetched daily update ({category}).",
             "mcq": None,
         })
@@ -123,9 +126,9 @@ def main():
     seen_titles = {re.sub(r"\W+", "", (e.get("title") or "").lower()) for e in existing}
     added = []
 
-    for category, url in RSS_FEEDS:
+    for category, url, is_bn in RSS_FEEDS:
         try:
-            fetched = fetch_rss_items(category, url, limit=3)
+            fetched = fetch_rss_items(category, url, limit=3, is_bengali=is_bn)
             for item in fetched:
                 key = re.sub(r"\W+", "", item["title"].lower())
                 if key and key not in seen_titles:

@@ -167,11 +167,14 @@ def generate_ai_mcqs(new_items, api_key):
         for it in new_items[:10]
     )
     prompt = (
-        "You are a WBPSC exam question setter. From the recent news items below, create 5 high-yield "
+        "You are a bilingual WBPSC exam question setter. From the recent news items below, create 5 high-yield "
         "objective MCQs suitable for WBPSC Clerkship, Miscellaneous, Food SI, IDO, or WBCS Prelims. "
-        "Only create factually solid questions. Return STRICT JSON array of objects with exact keys: "
+        "Every question MUST include BOTH accurate English AND natural Bengali translations. "
+        "Return STRICT JSON array of objects with exact keys: "
         "subject (one of: History, Geography, Polity, Science, WB_GK, English, Arithmetic, Current_Affairs), "
-        "q (question text), options (array of exactly 4 short strings), ans (integer 0-3), exp (1-sentence explanation).\n\n"
+        "q (English question text), q_bn (Bengali question text), "
+        "options (array of exactly 4 short English strings), options_bn (array of exactly 4 short Bengali strings), "
+        "ans (integer 0-3), exp (1-sentence English explanation), exp_bn (1-sentence Bengali explanation).\n\n"
         f"Recent items:\n{digest}"
     )
     body = json.dumps({
@@ -212,13 +215,17 @@ def generate_ai_mcqs(new_items, api_key):
             and 0 <= q["ans"] <= 3
         ):
             qid = stable_id(f"AI-{today}", q["q"])
+            opts_bn = q.get("options_bn") if isinstance(q.get("options_bn"), list) and len(q["options_bn"]) == 4 else []
             valid.append({
                 "id": qid,
                 "subject": str(q.get("subject", "WB_GK")),
                 "q": f"[Daily Update {today}] {str(q['q']).strip()}",
+                "q_bn": str(q.get("q_bn", "")).strip(),
                 "options": [str(o).strip() for o in q["options"]],
+                "options_bn": [str(o).strip() for o in opts_bn],
                 "ans": q["ans"],
                 "exp": str(q.get("exp", "")).strip(),
+                "exp_bn": str(q.get("exp_bn", "")).strip(),
                 "source_type": "daily_ai",
                 "exam_key": "daily_ca",
             })
@@ -441,12 +448,12 @@ def main():
                     "id": q["id"],
                     "subject": q.get("subject", "WB_GK"),
                     "q": q["q"],
-                    "q_bn": "",
+                    "q_bn": q.get("q_bn", ""),
                     "options": q["options"],
-                    "options_bn": [],
+                    "options_bn": q.get("options_bn", []),
                     "ans": q["ans"],
                     "exp": q.get("exp", ""),
-                    "exp_bn": "",
+                    "exp_bn": q.get("exp_bn", ""),
                     "source_type": "daily_ai",
                     "exam_key": "daily_ca",
                 })
