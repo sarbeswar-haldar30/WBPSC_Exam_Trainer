@@ -3,6 +3,138 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-24-47240",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "West Bengal government to roll out Annapurna scheme with monthly aid of 3,000 rupees for women from June 1",
+    "title_bn": "",
+    "summary": "West Bengal government to roll out Annapurna scheme with monthly aid of 3,000 rupees for women from June 1 News On AIR",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-85524",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "Why is the BJP government in West Bengal proposing to change the names of Murshidabad and Islampur?",
+    "title_bn": "",
+    "summary": "Why is the BJP government in West Bengal proposing to change the names of Murshidabad and Islampur? The Business Standard",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-9556",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "CJI Surya Kant Tirupati Visit: Supreme Court Denies Reports Of Religious Guru, Chief Minister...",
+    "title_bn": "",
+    "summary": "CJI Surya Kant Tirupati Visit: Supreme Court Denies Reports Of Religious Guru, Chief Minister... LawBeat",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-4831",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "Demolition of encroachments in Kolathur: Supreme Court stays Madras High Court order",
+    "title_bn": "",
+    "summary": "Demolition of encroachments in Kolathur: Supreme Court stays Madras High Court order The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-77770",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "No religious guru or Chief Minister accompanied CJI Surya Kant to Tirupati temple: Supreme Court",
+    "title_bn": "",
+    "summary": "No religious guru or Chief Minister accompanied CJI Surya Kant to Tirupati temple: Supreme Court Bar and Bench",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-66219",
+    "date": "2026-12-24",
+    "category": "International",
+    "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+    "title_bn": "",
+    "summary": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 The Hindu Sheikh Hasina plans return: Bangladesh halts Indian cargo trains; PM Rahman asks army to be ready The Times of India Sheikh Hasina Knows Dhaka's Homecoming Playbook. She Did It In 1981, 2007 NDTV With Hasina Due to Return in Days, Dhaka Says Awami League Leaders Tickets a ‘Bluff’ TheWire.in Bangladesh on tenterhooks amid countdown to Sheikh Hasina’s return from India Telegraph India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-69842",
+    "date": "2026-12-24",
+    "category": "International",
+    "title": "Not right to call allies ‘gaddars’, Akhilesh Yadav tells Priyanka Gandhi",
+    "title_bn": "",
+    "summary": "Not right to call allies ‘gaddars’, Akhilesh Yadav tells Priyanka Gandhi The Indian Express Rahul Gandhi's \"Don't Care\" Reply To Akhilesh Yadav's 'Traitors' Objection NDTV Will call those who bow down ‘traitors’; don’t care if anyone takes offence: Rahul The Hindu ‘I’ll use it again’: Rahul stands by ‘traitor’ barb for Opposition backers of delimitation Bill; brushes off Akhilesh Yadav’s objection Deccan Herald 'I don't care': Rahul Gandhi stands by 'traitor' remark amid reported objection by Akhilesh Yadav The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-90477",
+    "date": "2026-12-24",
+    "category": "Awards & Sports",
+    "title": "Kernex Microsystems (India) Limited wins Rs 7.08 crore award",
+    "title_bn": "",
+    "summary": "Kernex Microsystems (India) Limited wins Rs 7.08 crore award Multibagg AI",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-19247",
+    "date": "2026-12-24",
+    "category": "Awards & Sports",
+    "title": "PM urges NDA MPs to strengthen engagement with youth, women and business communities; Calls for promoting sports and vision of a drug | Akashvani News",
+    "title_bn": "",
+    "summary": "PM urges NDA MPs to strengthen engagement with youth, women and business communities; Calls for promoting sports and vision of a drug | Akashvani News News On AIR",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-1525",
+    "date": "2026-12-24",
+    "category": "Awards & Sports",
+    "title": "RJD MP Sanjay Yadav flags outside interference in sports during anti-doping Bill debate",
+    "title_bn": "",
+    "summary": "RJD MP Sanjay Yadav flags outside interference in sports during anti-doping Bill debate The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-23-85850",
+    "date": "2026-12-23",
+    "category": "West Bengal",
+    "title": "Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety",
+    "title_bn": "",
+    "summary": "Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-23-56296",
+    "date": "2026-12-23",
+    "category": "International",
+    "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+    "title_bn": "",
+    "summary": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General UN News Catherine Pollard sworn in as interim UN chief amid leadership deadlock Al Jazeera UN at a Crossroads: Revitalising Multilateralism Drishti IAS India backs first woman caretaker UN chief, calls out Security Council over leadership deadlock Telegraph India Catherine Pollard sworn in as UN interim chief The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-23-1",
     "date": "2026-12-23",
     "category": "West Bengal",
