@@ -158,6 +158,154 @@ def fetch_feed(category, topic_label, url, limit=5):
     return items
 
 
+def call_gemini_json(prompt, api_key, timeout=45):
+    """Calls current Gemini Flash model with automatic fallbacks and returns parsed JSON."""
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
+    }).encode("utf-8")
+    res = None
+    last_err = None
+    for model_id in ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent?key={urllib.parse.quote(api_key)}"
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                res = json.loads(resp.read().decode("utf-8"))
+                print(f"[AI] Using Gemini model: {model_id}")
+                break
+        except urllib.error.HTTPError as exc:
+            err_body = exc.read().decode("utf-8", errors="ignore")[:220]
+            last_err = f"{model_id} HTTP {exc.code}: {err_body}"
+            if exc.code in (404, 429, 503):
+                continue
+            raise RuntimeError(last_err)
+    if res is None:
+        raise RuntimeError(last_err or "No Gemini model responded successfully")
+    raw_text = res["candidates"][0]["content"]["parts"][0]["text"]
+    return json.loads(raw_text)
+
+
+def supabase_select(supabase_url, secret_key, query_path):
+    endpoint = f"{supabase_url.rstrip('/')}/rest/v1/{query_path}"
+    req = urllib.request.Request(
+        endpoint,
+        method="GET",
+        headers={
+            "apikey": secret_key,
+            "Authorization": f"Bearer {secret_key}",
+            "Accept": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def supabase_patch_row(supabase_url, secret_key, table, row_id, fields):
+    endpoint = f"{supabase_url.rstrip('/')}/rest/v1/{table}?id=eq.{urllib.parse.quote(str(row_id))}"
+    payload = json.dumps(fields, ensure_ascii=False).encode("utf-8")
+    req = urllib.request.Request(
+        endpoint,
+        data=payload,
+        method="PATCH",
+        headers={
+            "apikey": secret_key,
+            "Authorization": f"Bearer {secret_key}",
+            "Content-Type": "application/json",
+            "Prefer": "return=minimal",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        _ = resp.read()
+
+
+def has_bengali_unicode(s):
+    return bool(re.search(r"[\u0980-\u09FF]", str(s or "")))
+
+
+def backfill_bilingual_supabase(sb_url, sb_secret, gemini_key, q_limit=25, ca_limit=15):
+    """Translates & verifies missing Bengali fields in Supabase using Gemini (safe daily batch)."""
+    # 1. Backfill missing Bengali on current_affairs
+    try:
+        missing_ca = supabase_select(
+            sb_url,
+            sb_secret,
+            f"current_affairs?select=id,title,summary&or=(title_bn.is.null,title_bn.eq.)&limit={ca_limit}",
+        )
+        if missing_ca:
+            prompt = (
+                "Translate the following current affairs headlines and summaries into accurate, natural "
+                "Unicode Bengali suitable for WBPSC exam preparation. Return a STRICT JSON array of objects "
+                "with exact keys: id, title_bn, summary_bn.\n\n"
+                + json.dumps(missing_ca, ensure_ascii=False)
+            )
+            translated = call_gemini_json(prompt, gemini_key, timeout=60)
+            n = 0
+            if isinstance(translated, list):
+                by_id = {r["id"]: r for r in missing_ca}
+                for item in translated:
+                    tid = item.get("id")
+                    tbn = str(item.get("title_bn", "")).strip()
+                    sbn = str(item.get("summary_bn", "")).strip()
+                    if tid in by_id and has_bengali_unicode(tbn):
+                        supabase_patch_row(sb_url, sb_secret, "current_affairs", tid, {
+                            "title_bn": tbn,
+                            "summary_bn": sbn if has_bengali_unicode(sbn) else tbn,
+                        })
+                        n += 1
+            if n:
+                print(f"[BILINGUAL] Backfilled Bengali for {n} current_affairs items in Supabase.")
+    except Exception as exc:
+        print(f"[WARN] Bengali CA backfill skipped: {exc}", file=sys.stderr)
+
+    # 2. Backfill missing Bengali on questions
+    try:
+        missing_qs = supabase_select(
+            sb_url,
+            sb_secret,
+            f"questions?select=id,subject,q,options,ans,exp&or=(q_bn.is.null,q_bn.eq.)&limit={q_limit}",
+        )
+        if missing_qs:
+            payload = [
+                {"id": r["id"], "q": r["q"], "options": r["options"], "exp": r.get("exp", "")}
+                for r in missing_qs
+                if isinstance(r.get("options"), list) and len(r["options"]) == 4
+            ]
+            if payload:
+                prompt = (
+                    "Translate the following WBPSC exam MCQs into accurate, natural Unicode Bengali. "
+                    "Keep proper nouns, dates, formulas, and English-grammar quote words accurate. "
+                    "Return a STRICT JSON array of objects with exact keys: "
+                    "id, q_bn (string), options_bn (array of exactly 4 Bengali strings), exp_bn (string).\n\n"
+                    + json.dumps(payload, ensure_ascii=False)
+                )
+                translated = call_gemini_json(prompt, gemini_key, timeout=90)
+                n = 0
+                if isinstance(translated, list):
+                    valid_ids = {r["id"] for r in payload}
+                    for item in translated:
+                        qid = item.get("id")
+                        qbn = str(item.get("q_bn", "")).strip()
+                        obn = item.get("options_bn")
+                        ebn = str(item.get("exp_bn", "")).strip()
+                        if (
+                            qid in valid_ids
+                            and has_bengali_unicode(qbn)
+                            and isinstance(obn, list)
+                            and len(obn) == 4
+                        ):
+                            supabase_patch_row(sb_url, sb_secret, "questions", qid, {
+                                "q_bn": qbn,
+                                "options_bn": [str(o).strip() for o in obn],
+                                "exp_bn": ebn,
+                            })
+                            n += 1
+                if n:
+                    print(f"[BILINGUAL] Backfilled verified Bengali for {n} questions in Supabase.")
+    except Exception as exc:
+        print(f"[WARN] Bengali questions backfill skipped: {exc}", file=sys.stderr)
+
+
 def generate_ai_mcqs(new_items, api_key):
     """Optional: Uses Gemini REST API to turn fresh exam news into practice MCQs."""
     if not api_key or not new_items:
@@ -461,6 +609,9 @@ def main():
                 n_q = supabase_upsert(sb_url, sb_secret, "questions", all_q_rows, batch_size=150)
 
             print(f"[SUPABASE] Synced live DB: current_affairs={n_ca}, study_updates={n_su}, questions={n_q}")
+
+            if gemini_key:
+                backfill_bilingual_supabase(sb_url, sb_secret, gemini_key, q_limit=25, ca_limit=15)
         except urllib.error.HTTPError as exc:
             err_body = exc.read().decode("utf-8", errors="ignore")[:300]
             print(f"[WARN] Supabase sync HTTP {exc.code}: {err_body}", file=sys.stderr)
