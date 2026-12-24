@@ -3,6 +3,50 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-24-84187",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "Gold Rate Today In Kolkata, December 24: Check 24K, 22K And 18K Gold Prices In Other West Bengal Cities",
+    "title_bn": "",
+    "summary": "Gold Rate Today In Kolkata, December 24: Check 24K, 22K And 18K Gold Prices In Other West Bengal Cities NDTV Profit",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-14712",
+    "date": "2026-12-24",
+    "category": "International",
+    "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+    "title_bn": "",
+    "summary": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan Al Jazeera At least 15 people killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa The Hindu 'Suicide attack' at funeral in Pakistan's Khyber; at least 27 dead, over 30 injured The Times of India At least 14 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber Dawn 14 Killed, 34 Injured In Suicide Bomb Blast During Funeral In Pakistan NDTV",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-55699",
+    "date": "2026-12-24",
+    "category": "Awards & Sports",
+    "title": "Year-ender 2026 | From P V Sindhu to D Gukesh: A year of historic triumphs and shocks in sports",
+    "title_bn": "",
+    "summary": "Year-ender 2026 | From P V Sindhu to D Gukesh: A year of historic triumphs and shocks in sports Deccan Herald",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-28471",
+    "date": "2026-12-24",
+    "category": "Awards & Sports",
+    "title": "Pallavi Ramesh promoted to AVP – Sports at Concept PR India",
+    "title_bn": "",
+    "summary": "Pallavi Ramesh promoted to AVP – Sports at Concept PR India MediaNews4U",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-24-24962",
     "date": "2026-12-24",
     "category": "Awards & Sports",

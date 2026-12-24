@@ -45,6 +45,13 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Prepositions, Phrasal Verbs, West Bengal Schemes (BHARSHA 2026, Kanyashree, Swasthya Sathi), and Madhyamik Arithmetic shortcuts."
   },
   {
+    "id": "SU-2026-12-22-17498",
+    "date": "2026-12-22",
+    "topicGroup": "WB Schemes & Governance",
+    "title": "West Bengal Notifies Investment Promotion Policy, 2026: Outcome-Linked Incentives, Time-Bound Approvals And A Dedicated Incentive Fund",
+    "summary": "West Bengal Notifies Investment Promotion Policy, 2026: Outcome-Linked Incentives, Time-Bound Approvals And A Dedicated Incentive Fund Legal 500"
+  },
+  {
     "id": "SU-2026-12-22-9424",
     "date": "2026-12-22",
     "topicGroup": "Polity, Economy & Science",
@@ -57,6 +64,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "WB Schemes & Governance",
     "title": "West Bengal BHARSHA Scheme (Yuva Shakti Bharosa) — Study Notes Added",
     "summary": "Tier 1 (₹1,500/month for Madhyamik/HS/UG) and Tier 2 (₹2,000/month for Graduates/ITI) under Dept. of Youth Services & Sports. Added to WB Schemes chapter & Current Affairs."
+  },
+  {
+    "id": "SU-2026-12-19-43801",
+    "date": "2026-12-19",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "‘NHAI must function like a State, not chase profits’: Supreme Court upholds steep toll cut",
+    "summary": "‘NHAI must function like a State, not chase profits’: Supreme Court upholds steep toll cut The New Indian Express"
   },
   {
     "id": "INTEL-615E0E257A",

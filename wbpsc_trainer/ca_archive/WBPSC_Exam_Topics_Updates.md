@@ -36,6 +36,12 @@ Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Preposition
 
 ---
 
+## [2026-12-22] (WB Schemes & Governance) West Bengal Notifies Investment Promotion Policy, 2026: Outcome-Linked Incentives, Time-Bound Approvals And A Dedicated Incentive Fund
+
+West Bengal Notifies Investment Promotion Policy, 2026: Outcome-Linked Incentives, Time-Bound Approvals And A Dedicated Incentive Fund Legal 500
+
+---
+
 ## [2026-12-22] (Polity, Economy & Science) K.M. Nataraj
 
 K.M. Nataraj Supreme Court Observer
@@ -45,6 +51,12 @@ K.M. Nataraj Supreme Court Observer
 ## [2026-12-21] (WB Schemes & Governance) West Bengal BHARSHA Scheme (Yuva Shakti Bharosa) — Study Notes Added
 
 Tier 1 (₹1,500/month for Madhyamik/HS/UG) and Tier 2 (₹2,000/month for Graduates/ITI) under Dept. of Youth Services & Sports. Added to WB Schemes chapter & Current Affairs.
+
+---
+
+## [2026-12-19] (Polity, Economy & Science) ‘NHAI must function like a State, not chase profits’: Supreme Court upholds steep toll cut
+
+‘NHAI must function like a State, not chase profits’: Supreme Court upholds steep toll cut The New Indian Express
 
 ---
 
