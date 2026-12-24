@@ -173,14 +173,28 @@ def generate_ai_mcqs(new_items, api_key):
         "q (question text), options (array of exactly 4 short strings), ans (integer 0-3), exp (1-sentence explanation).\n\n"
         f"Recent items:\n{digest}"
     )
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}"
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
     }).encode("utf-8")
-    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        res = json.loads(resp.read().decode("utf-8"))
+    res = None
+    last_err = None
+    for model_id in ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent?key={urllib.parse.quote(api_key)}"
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                res = json.loads(resp.read().decode("utf-8"))
+                print(f"[AI] Using Gemini model: {model_id}")
+                break
+        except urllib.error.HTTPError as exc:
+            err_body = exc.read().decode("utf-8", errors="ignore")[:220]
+            last_err = f"{model_id} HTTP {exc.code}: {err_body}"
+            if exc.code in (404, 429, 503):
+                continue
+            raise RuntimeError(last_err)
+    if res is None:
+        raise RuntimeError(last_err or "No Gemini model responded successfully")
     raw_text = res["candidates"][0]["content"]["parts"][0]["text"]
     parsed = json.loads(raw_text)
     if not isinstance(parsed, list):
