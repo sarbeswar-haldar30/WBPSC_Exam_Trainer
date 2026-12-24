@@ -12,6 +12,7 @@
   <title>WBPSC Exam Trainer — Interactive Study Guide &amp; Mock Tests</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="logo.svg" />
+  <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -58,6 +59,7 @@
       </div>
 
       <div id="exam-tracker-panel" class="exam-tracker-panel"></div>
+      <div id="smart-banners" style="display:flex;flex-direction:column;gap:10px;margin:14px 0;"></div>
 
       <h3 class="section-title">Quick Start: Exam-Mode Mock Tests</h3>
       <div class="grid-cards">
@@ -524,9 +526,13 @@
       <div class="fc-actions">
         <button class="btn outline" id="fc-prev">← Prev</button>
         <button class="btn warn" id="fc-flip">Flip Card</button>
+        <button class="btn danger small" id="fc-srs-again" title="Review again tomorrow">Again (1d)</button>
+        <button class="btn primary small" id="fc-srs-good" title="Review in 3 days">Good (3d)</button>
+        <button class="btn success small" id="fc-srs-easy" title="Review in 7 days">Easy (7d)</button>
         <button class="btn success" id="fc-master">✓ Mark Mastered</button>
         <button class="btn primary" id="fc-next">Next →</button>
       </div>
+      <p class="muted" id="fc-srs-info" style="text-align:center;font-size:0.82rem;margin-top:8px;"></p>
     </section>
 
     <!-- PROGRESS / HISTORY VIEW -->

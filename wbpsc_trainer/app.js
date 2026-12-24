@@ -358,11 +358,30 @@ function submitQuiz() {
     accuracy,
     correct,
     wrong,
-    skipped
+    skipped,
+    bySub
   });
   state.history = state.history.slice(0, 30);
   localStorage.setItem("wbpsc_history", JSON.stringify(state.history));
+  localStorage.removeItem("wbpsc_active_quiz");
+
+  // Update persistent Wrong-Answer Notebook
+  try {
+    const wl = JSON.parse(localStorage.getItem("wbpsc_wrong_log") || "[]");
+    const byId = new Map(wl.map(item => [item.id, item]));
+    wrongQs.forEach(wq => {
+      if (wq && wq.id) byId.set(wq.id, wq);
+    });
+    // Remove questions answered correctly in this test
+    qz.questions.forEach((q, idx) => {
+      if (qz.answers[idx] === q.ans && q.id) byId.delete(q.id);
+    });
+    localStorage.setItem("wbpsc_wrong_log", JSON.stringify(Array.from(byId.values()).slice(-200)));
+  } catch (e) {}
+
   if (window.wbpscCloudPush) window.wbpscCloudPush();
+  if (typeof updatePyqBestBadges === "function") updatePyqBestBadges();
+  if (typeof renderSmartBanners === "function") renderSmartBanners();
 
   document.getElementById("quiz-active").classList.add("hidden");
   document.getElementById("quiz-result").classList.remove("hidden");
@@ -1348,6 +1367,7 @@ if (importInput) {
         renderExamTracker();
         updatePyqBestBadges();
         if (typeof renderHistory === "function") renderHistory();
+        if (typeof renderSmartBanners === "function") renderSmartBanners();
         if (window.wbpscCloudPush) window.wbpscCloudPush();
         alert("Backup restored successfully!");
       } catch (err) {
@@ -1357,4 +1377,194 @@ if (importInput) {
     };
     reader.readAsText(file);
   });
+}
+
+// ================= RESUME INTERRUPTED TEST, WRONG-ANSWER NOTEBOOK & WEAK-AREA DRILLS =================
+function saveActiveQuizSnapshot() {
+  const qz = state.quiz;
+  if (!qz || !Array.isArray(qz.questions) || !qz.questions.length) return;
+  const activeEl = document.getElementById("quiz-active");
+  if (!activeEl || activeEl.classList.contains("hidden")) return;
+  try {
+    const snap = {
+      title: qz.title,
+      pos: qz.pos,
+      neg: qz.neg,
+      instant: qz.instant,
+      index: qz.index,
+      totalSecs: qz.totalSecs,
+      secsLeft: qz.secsLeft,
+      answers: qz.answers,
+      marked: Array.from(qz.marked || []),
+      questions: qz.questions,
+      savedAt: Date.now()
+    };
+    localStorage.setItem("wbpsc_active_quiz", JSON.stringify(snap));
+  } catch (e) {}
+}
+window.addEventListener("beforeunload", saveActiveQuizSnapshot);
+setInterval(saveActiveQuizSnapshot, 10000);
+
+function renderSmartBanners() {
+  const box = document.getElementById("smart-banners");
+  if (!box) return;
+  const cards = [];
+
+  // 1. Resume Interrupted Test
+  try {
+    const snap = JSON.parse(localStorage.getItem("wbpsc_active_quiz") || "null");
+    if (snap && Array.isArray(snap.questions) && snap.questions.length && (Date.now() - (snap.savedAt || 0) < 7 * 86400000)) {
+      const answeredCount = (snap.answers || []).filter(a => a !== null).length;
+      cards.push(`
+        <div class="card" style="border-left:4px solid var(--warn);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+          <div>
+            <strong>⏸ Interrupted Test Found:</strong> ${snap.title}
+            <div class="muted" style="font-size:0.84rem;">${answeredCount} / ${snap.questions.length} answered • ${Math.max(0, Math.floor((snap.secsLeft || 0) / 60))}m left</div>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button class="btn warn small" id="btn-resume-quiz">Resume Test</button>
+            <button class="btn outline small" id="btn-discard-quiz">Discard</button>
+          </div>
+        </div>`);
+    }
+  } catch (e) {}
+
+  // 2. Wrong-Answer Notebook
+  try {
+    const wrongLog = JSON.parse(localStorage.getItem("wbpsc_wrong_log") || "[]");
+    if (wrongLog.length > 0) {
+      cards.push(`
+        <div class="card" style="border-left:4px solid var(--danger);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+          <div>
+            <strong>📕 Wrong-Answer Notebook:</strong> ${wrongLog.length} saved mistake${wrongLog.length === 1 ? "" : "s"} across tests
+            <div class="muted" style="font-size:0.84rem;">Questions automatically leave the notebook once you answer them correctly.</div>
+          </div>
+          <button class="btn primary small" id="btn-start-wrong-nb">Practice Mistakes (${Math.min(25, wrongLog.length)}Q)</button>
+        </div>`);
+    }
+  } catch (e) {}
+
+  // 3. Topic-wise Weak-Area Suggestion
+  try {
+    const agg = {};
+    (state.history || []).forEach(h => {
+      if (!h.bySub) return;
+      Object.entries(h.bySub).forEach(([sub, s]) => {
+        if (!agg[sub]) agg[sub] = { total: 0, ok: 0 };
+        agg[sub].total += (s.total || 0);
+        agg[sub].ok += (s.ok || 0);
+      });
+    });
+    const weak = Object.entries(agg)
+      .filter(([, s]) => s.total >= 3)
+      .map(([sub, s]) => ({ sub, pct: Math.round((s.ok / s.total) * 100), total: s.total }))
+      .sort((a, b) => a.pct - b.pct)[0];
+    if (weak && weak.pct < 70) {
+      cards.push(`
+        <div class="card" style="border-left:4px solid var(--primary);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+          <div>
+            <strong>🎯 Weak-Area Suggestion:</strong> You are at <strong>${weak.pct}%</strong> in <strong>${weak.sub}</strong> (${weak.total} Qs attempted)
+            <div class="muted" style="font-size:0.84rem;">Boost your weakest subject with a focused 10-question practice drill.</div>
+          </div>
+          <button class="btn primary small" id="btn-weak-drill" data-sub="${weak.sub}">Start 10Q ${weak.sub} Drill</button>
+        </div>`);
+    }
+  } catch (e) {}
+
+  box.innerHTML = cards.join("");
+
+  const resBtn = document.getElementById("btn-resume-quiz");
+  if (resBtn) {
+    resBtn.addEventListener("click", () => {
+      const snap = JSON.parse(localStorage.getItem("wbpsc_active_quiz") || "null");
+      if (!snap) return;
+      startQuiz({
+        title: snap.title,
+        subject: "ALL",
+        count: snap.questions.length,
+        pos: snap.pos,
+        neg: snap.neg,
+        mins: Math.max(1, Math.ceil((snap.secsLeft || 60) / 60)),
+        instant: Boolean(snap.instant),
+        customQuestions: snap.questions
+      });
+      state.quiz.answers = snap.answers || state.quiz.answers;
+      state.quiz.marked = new Set(snap.marked || []);
+      state.quiz.index = Math.min(snap.index || 0, snap.questions.length - 1);
+      state.quiz.secsLeft = Math.max(10, snap.secsLeft || 60);
+      renderQuestion();
+      renderPalette();
+    });
+  }
+  const discBtn = document.getElementById("btn-discard-quiz");
+  if (discBtn) {
+    discBtn.addEventListener("click", () => {
+      localStorage.removeItem("wbpsc_active_quiz");
+      renderSmartBanners();
+    });
+  }
+  const nbBtn = document.getElementById("btn-start-wrong-nb");
+  if (nbBtn) {
+    nbBtn.addEventListener("click", () => {
+      const wrongLog = JSON.parse(localStorage.getItem("wbpsc_wrong_log") || "[]");
+      if (!wrongLog.length) return;
+      const subset = wrongLog.slice(0, 25);
+      startQuiz({
+        title: "Wrong-Answer Notebook",
+        subject: "ALL",
+        count: subset.length,
+        pos: 1,
+        neg: 0,
+        mins: Math.max(10, subset.length),
+        instant: true,
+        customQuestions: subset
+      });
+    });
+  }
+  const weakBtn = document.getElementById("btn-weak-drill");
+  if (weakBtn) {
+    weakBtn.addEventListener("click", () => {
+      const sub = weakBtn.dataset.sub;
+      startQuiz({
+        title: `${sub} Weak-Area Drill`,
+        subject: sub,
+        count: 10,
+        pos: 1,
+        neg: 0.25,
+        mins: 12,
+        instant: true
+      });
+    });
+  }
+}
+renderSmartBanners();
+
+// ================= FLASHCARD SPACED REPETITION (SRS-LITE) =================
+function scheduleFlashcard(days) {
+  const c = state.fcDeck && state.fcDeck[state.fcIdx];
+  if (!c) return;
+  const srs = JSON.parse(localStorage.getItem("wbpsc_fc_srs") || "{}");
+  const nextDue = Date.now() + days * 86400000;
+  srs[c.id] = { days, nextDue };
+  localStorage.setItem("wbpsc_fc_srs", JSON.stringify(srs));
+  const info = document.getElementById("fc-srs-info");
+  if (info) {
+    const dueCount = state.fcDeck.filter(card => !srs[card.id] || srs[card.id].nextDue <= Date.now()).length;
+    info.textContent = `Scheduled next review in ${days} day${days === 1 ? "" : "s"} • ${dueCount} card${dueCount === 1 ? "" : "s"} due in this deck.`;
+  }
+  if (state.fcIdx < state.fcDeck.length - 1) {
+    state.fcIdx++;
+    renderFlashcard();
+  }
+}
+const srsAgain = document.getElementById("fc-srs-again");
+const srsGood = document.getElementById("fc-srs-good");
+const srsEasy = document.getElementById("fc-srs-easy");
+if (srsAgain) srsAgain.addEventListener("click", () => scheduleFlashcard(1));
+if (srsGood) srsGood.addEventListener("click", () => scheduleFlashcard(3));
+if (srsEasy) srsEasy.addEventListener("click", () => scheduleFlashcard(7));
+
+// ================= PWA SERVICE WORKER =================
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {});
 }

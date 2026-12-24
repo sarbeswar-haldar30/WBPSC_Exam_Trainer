@@ -1,0 +1,13 @@
+{
+  "name": "WBPSC Exam Trainer",
+  "short_name": "WBPSC Trainer",
+  "description": "Bilingual (English + Bengali) study guide, 2006–2024 PYQs, daily current affairs, and mock tests for WBPSC exams.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
