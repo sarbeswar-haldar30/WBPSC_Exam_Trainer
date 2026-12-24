@@ -24,6 +24,44 @@ body.dark {
 }
 
 * { box-sizing: border-box; }
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.site-footer {
+  max-width: 1120px;
+  margin: 36px auto 24px;
+  padding: 18px 16px 8px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.site-footer p { margin: 4px 0; }
+.shortcut-inline {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 6px;
+  background: rgba(37, 99, 235, 0.08);
+  color: var(--text);
+  font-size: 0.78rem;
+}
+.pyq-best-badge {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(22, 163, 74, 0.14);
+  color: var(--success);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+@media (max-width: 640px) {
+  .btn, .nav-btn, .lang-btn, .theme-toggle, .pill {
+    min-height: 40px;
+  }
+}
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;

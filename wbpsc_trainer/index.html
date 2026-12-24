@@ -3,6 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bilingual (English + Bengali) study guide, previous year question papers (2006–2024), daily current affairs, and negative-marking mock tests for WBPSC Clerkship, Miscellaneous, Food SI, IDO, and WBCS Prelims." />
+  <meta name="theme-color" content="#2563eb" />
+  <meta property="og:title" content="WBPSC Exam Trainer — Bilingual Study Guide & Mock Tests" />
+  <meta property="og:description" content="Practice 1,670+ MCQs, 2006–2024 PYQs, daily current affairs, and active-recall flashcards for WBPSC exams." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sarbeswar-haldar30.github.io/WBPSC_Exam_Trainer/wbpsc_trainer/index.html" />
   <title>WBPSC Exam Trainer — Interactive Study Guide &amp; Mock Tests</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="logo.svg" />
@@ -26,13 +32,13 @@
       <button class="nav-btn" data-view="history" id="nav-history">Progress</button>
     </nav>
     <div class="header-controls">
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button class="lang-btn active" data-lang="bi">EN+বাং</button>
-        <button class="lang-btn" data-lang="bn">বাংলা</button>
-        <button class="lang-btn" data-lang="en">EN</button>
+      <div class="lang-switch" role="group" aria-label="Select display language">
+        <button class="lang-btn active" data-lang="bi" title="Show both English and Bengali" aria-label="Both English and Bengali">EN + বাং</button>
+        <button class="lang-btn" data-lang="bn" title="Show Bengali only" aria-label="Bengali only">বাংলা</button>
+        <button class="lang-btn" data-lang="en" title="Show English only" aria-label="English only">English</button>
       </div>
-      <button class="btn outline small cloud-btn" id="btn-cloud-auth" title="Cloud Sync">☁ Cloud</button>
-      <button class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode">🌓</button>
+      <button class="btn outline small cloud-btn" id="btn-cloud-auth" title="Sign in to sync your progress across devices" aria-label="Cloud Account and Sync">☁ Sync</button>
+      <button class="theme-toggle" id="theme-toggle" title="Toggle light or dark theme" aria-label="Toggle light or dark theme">🌓</button>
     </div>
   </header>
 
@@ -42,7 +48,7 @@
       <div class="hero-card">
         <div>
           <h2>Train Smart for WBPSC Exams</h2>
-          <p>Realistic negative-marking mock tests, subject-wise drills with step-by-step explanations, and active-recall flashcards—100% offline.</p>
+          <p>Negative-marking mock tests, subject-wise drills with explanations, and flashcards. Your progress saves on this device, with optional cloud sync across devices.</p>
         </div>
         <div class="hero-stats" id="dashboard-stats">
           <div class="stat-pill"><span id="stat-tests">0</span><small>Tests Taken</small></div>
@@ -88,147 +94,159 @@
         </div>
       </div>
 
-      <h3 class="section-title">Previous Year Question Papers (Solved PYQs 2018–2024)</h3>
-      <div class="grid-cards">
-        <div class="mode-card">
-          <div class="mode-tag">Official PYQ</div>
+      <h3 class="section-title">Previous Year Question Papers (Compiled PYQs 2006–2024)</h3>
+      <p class="muted" style="margin:-6px 0 10px;font-size:0.84rem;">Filter by exam, year, or section. Marking schemes reflect published notifications (verified Dec 2026); always confirm against the latest official advertisement. <span class="shortcut-inline">Shortcuts during tests: <strong>1–4</strong> answer • <strong>N/P</strong> next/prev • <strong>M</strong> mark</span></p>
+      <div class="filter-pills" id="pyq-filters" role="group" aria-label="Filter previous year papers" style="margin-bottom:12px;">
+        <button class="pill active" data-pyq-filter="all">All (23)</button>
+        <button class="pill" data-pyq-filter="c2024">Clerkship 2024</button>
+        <button class="pill" data-pyq-filter="c2019">Clerkship 2019</button>
+        <button class="pill" data-pyq-filter="c2009">Clerkship 2009</button>
+        <button class="pill" data-pyq-filter="c2006">Clerkship 2006–07</button>
+        <button class="pill" data-pyq-filter="other">Food SI / Misc / WBCS</button>
+        <button class="pill" data-pyq-filter="gs">GS Only</button>
+        <button class="pill" data-pyq-filter="en">English Only</button>
+      </div>
+      <div class="grid-cards" id="pyq-grid">
+        <div class=\"mode-card\" data-pyq-group=\"c2024 gs en\">
+          <div class="mode-tag">PYQ Archive</div>
           <h4>Clerkship 2024 (S1)</h4>
-          <p>15 Verified PYQs (GK, Math, English) • <strong>+1 / -0.25</strong></p>
+          <p>15 Compiled PYQs (GK, Math, English) • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2024">Practice 2024 PYQ</button>
         </div>
-        <div class="mode-card">
-          <div class="mode-tag">Official PYQ</div>
+        <div class=\"mode-card\" data-pyq-group=\"other gs\">
+          <div class="mode-tag">PYQ Archive</div>
           <h4>Food SI 2019</h4>
-          <p>15 Verified PYQs (GK &amp; Arithmetic) • <strong>+1 / -0.33</strong></p>
+          <p>15 Compiled PYQs (GK &amp; Arithmetic) • <strong>+1 / -0.33</strong></p>
           <button class="btn primary start-pyq" data-pyq="foodsi2019">Practice 2019 PYQ</button>
         </div>
-        <div class="mode-card">
-          <div class="mode-tag">Official PYQ</div>
+        <div class=\"mode-card\" data-pyq-group=\"other gs\">
+          <div class="mode-tag">PYQ Archive</div>
           <h4>Misc 2018 &amp; 2024</h4>
-          <p>15 Verified PYQs (GS &amp; Arithmetic) • <strong>+2 / -0.50</strong></p>
+          <p>15 Compiled PYQs (GS &amp; Arithmetic) • <strong>+2 / -0.50</strong></p>
           <button class="btn primary start-pyq" data-pyq="misc2024">Practice Misc PYQ</button>
         </div>
-        <div class="mode-card">
-          <div class="mode-tag">Official PYQ</div>
+        <div class=\"mode-card\" data-pyq-group=\"other gs\">
+          <div class="mode-tag">PYQ Archive</div>
           <h4>WBCS Prelims 2023</h4>
-          <p>15 Verified PYQs (Hist, Geo, Pol, Sci) • <strong>+1 / -0.25</strong></p>
+          <p>15 Compiled PYQs (Hist, Geo, Pol, Sci) • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="wbcs2023">Practice 2023 PYQ</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2024 gs\">
           <div class="mode-tag">Clerkship 2024 • GS</div>
           <h4>Session I (GS)</h4>
-          <p>40 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>40 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2024_s1_gs">Practice GS S1</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2024 gs\">
           <div class="mode-tag">Clerkship 2024 • GS</div>
           <h4>Session II (GS)</h4>
-          <p>39 Official GS PYQs* • <strong>+1 / -0.25</strong></p>
+          <p>39 Compiled GS PYQs* • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2024_s2_gs">Practice GS S2</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2024 gs\">
           <div class="mode-tag">Clerkship 2024 • GS</div>
           <h4>Session III (GS)</h4>
-          <p>40 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>40 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2024_s3_gs">Practice GS S3</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2024 gs\">
           <div class="mode-tag">Clerkship 2024 • GS</div>
           <h4>Session IV (GS)</h4>
-          <p>40 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>40 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2024_s4_gs">Practice GS S4</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2024 en\">
           <div class="mode-tag">Clerkship 2024 • English</div>
           <h4>Session I (English)</h4>
-          <p>20 Official MCQ PYQs • <strong>+1 / -0.25</strong></p>
+          <p>20 Compiled MCQ PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2024_s1_en">Practice EN S1</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2024 en\">
           <div class="mode-tag">Clerkship 2024 • English</div>
           <h4>Session II (English)</h4>
-          <p>15 Official MCQ PYQs • <strong>+1 / -0.25</strong></p>
+          <p>15 Compiled MCQ PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2024_s2_en">Practice EN S2</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2024 en\">
           <div class="mode-tag">Clerkship 2024 • English</div>
           <h4>Session III (English)</h4>
-          <p>17 Official MCQ PYQs • <strong>+1 / -0.25</strong></p>
+          <p>17 Compiled MCQ PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2024_s3_en">Practice EN S3</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2024 en\">
           <div class="mode-tag">Clerkship 2024 • English</div>
           <h4>Session IV (English)</h4>
-          <p>17 Official MCQ PYQs • <strong>+1 / -0.25</strong></p>
+          <p>17 Compiled MCQ PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2024_s4_en">Practice EN S4</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2019 gs\">
           <div class="mode-tag">Clerkship 2019 • GS</div>
           <h4>2019 1st Shift (GS)</h4>
-          <p>31 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>31 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2019_s1_gs">Practice 2019 S1</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2019 gs\">
           <div class="mode-tag">Clerkship 2019 • GS</div>
           <h4>2019 2nd Shift (GS)</h4>
-          <p>28 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>28 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2019_s2_gs">Practice 2019 S2</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2019 en\">
           <div class="mode-tag">Clerkship 2019 • English</div>
           <h4>2019 1st Shift (English)</h4>
-          <p>27 Official EN PYQs • <strong>+1 / -0.25</strong></p>
+          <p>27 Compiled EN PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2019_s1_en">Practice EN 19 S1</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2019 en\">
           <div class="mode-tag">Clerkship 2019 • English</div>
           <h4>2019 2nd Shift (English)</h4>
-          <p>27 Official EN PYQs • <strong>+1 / -0.25</strong></p>
+          <p>27 Compiled EN PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2019_s2_en">Practice EN 19 S2</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2009 gs\">
           <div class="mode-tag">Clerkship 2009 • GS</div>
           <h4>2009 1st Sitting (GS)</h4>
-          <p>16 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>16 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2009_s1_gs">Practice 2009 S1</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2009 gs\">
           <div class="mode-tag">Clerkship 2009 • GS</div>
           <h4>2009 2nd Sitting (GS)</h4>
-          <p>16 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>16 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2009_s2_gs">Practice 2009 S2</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2009 en\">
           <div class="mode-tag">Clerkship 2009 • English</div>
           <h4>2009 1st Sitting (English)</h4>
-          <p>24 Official EN PYQs • <strong>+1 / -0.25</strong></p>
+          <p>24 Compiled EN PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2009_s1_en">Practice EN 09 S1</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2009 en\">
           <div class="mode-tag">Clerkship 2009 • English</div>
           <h4>2009 2nd Sitting (English)</h4>
-          <p>27 Official EN PYQs • <strong>+1 / -0.25</strong></p>
+          <p>27 Compiled EN PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2009_s2_en">Practice EN 09 S2</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2006 gs\">
           <div class="mode-tag">Clerkship 2007 • GS</div>
           <h4>2007 1st Half (GS)</h4>
-          <p>36 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>36 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2007_s1_gs">Practice 2007 H1</button>
         </div>
-        <div class="mode-card">
+        <div class=\"mode-card\" data-pyq-group=\"c2006 gs\">
           <div class="mode-tag">Clerkship 2007 • GS</div>
           <h4>2007 2nd Half (GS)</h4>
-          <p>40 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>40 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2007_s2_gs">Practice 2007 H2</button>
         </div>
-        <div class="mode-card">
+        <div class="mode-card" data-pyq-group="c2006 gs">
           <div class="mode-tag">Clerkship 2006 • GS</div>
           <h4>2006 1st Sitting (GS)</h4>
-          <p>28 Official GS PYQs • <strong>+1 / -0.25</strong></p>
+          <p>28 Compiled GS PYQs • <strong>+1 / -0.25</strong></p>
           <button class="btn primary start-pyq" data-pyq="clerkship2006_s1_gs">Practice 2006 S1</button>
         </div>
       </div>
+      <p class="muted" style="font-size:0.8rem;margin:8px 0 18px;">* Clerkship 2024 Session II originally had 40 GS questions; 1 flawed source item (first publication year of <em>Times of India</em>, 1838) is omitted from the quiz because none of the printed options was correct. PYQs are compiled from publicly shared question papers for practice only.</p>
 
       <h3 class="section-title">Custom Topic Drill</h3>
       <div class="custom-builder card">
@@ -384,15 +402,16 @@
             <div class="timer-box" id="timer-box">⏱ <span id="timer-display">20:00</span></div>
           </div>
 
-          <div class="question-text" id="q-text">Question text goes here</div>
+          <div class="question-text" id="q-text"></div>
           <div class="options-list" id="q-options"></div>
 
           <div id="instant-feedback" class="feedback-box hidden"></div>
 
           <div class="quiz-actions">
             <button class="btn outline" id="btn-prev">← Previous</button>
-            <button class="btn warn" id="btn-mark">⚑ Mark for Review</button>
+            <button class="btn warn" id="btn-mark" aria-label="Mark question for review">⚑ Mark for Review</button>
             <button class="btn outline" id="btn-clear">Clear</button>
+            <button class="btn outline small" id="btn-report-q" title="Report an error or wrong answer key" aria-label="Report this question">⚠ Report</button>
             <button class="btn primary" id="btn-next">Next →</button>
             <button class="btn danger" id="btn-submit">Submit Test</button>
           </div>
@@ -483,7 +502,7 @@
               <option value="Bengali">বাংলা ব্যাকরণ (সন্ধি, সমাস, বাগধারা)</option>
             </select>
           </label>
-          <span class="fc-progress" id="fc-counter">Card 1 / 1</span>
+          <span class="fc-progress" id="fc-counter"></span>
         </div>
         <button class="btn outline" id="fc-shuffle">🔀 Shuffle</button>
       </div>
@@ -518,6 +537,11 @@
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button class="btn success small" id="btn-share-history-wa">💬 Share Progress</button>
             <button class="btn outline small" id="btn-copy-history">📋 Copy Summary</button>
+            <button class="btn outline small" id="btn-export-backup" title="Download progress backup as JSON">⬇ Export Backup</button>
+            <label class="btn outline small" style="cursor:pointer;margin:0;" title="Restore progress backup from JSON">
+              ⬆ Import Backup
+              <input type="file" id="input-import-backup" accept="application/json,.json" hidden />
+            </label>
             <button class="btn danger small" id="btn-clear-history">Reset Progress</button>
           </div>
         </div>
@@ -531,12 +555,17 @@
     </section>
   </main>
 
+  <footer class="site-footer">
+    <p><strong>Disclaimer:</strong> This is an <strong>unofficial</strong> community study trainer and is <strong>not affiliated with, endorsed by, or connected to the West Bengal Public Service Commission (WBPSC)</strong>.</p>
+    <p class="muted">Exam patterns &amp; marking schemes reflect published advertisements (last reviewed Dec 2026). Always verify dates, syllabi, and official keys on the official WBPSC website before appearing.</p>
+  </footer>
+
   <!-- TARGET EXAMS & COUNTDOWN PICKER MODAL -->
   <div id="target-exams-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="target-modal-title">
     <div class="modal-card card" style="max-width:520px;">
       <div class="review-header" style="margin-bottom:10px;">
         <h3 id="target-modal-title" style="margin:0;">🎯 Choose Your Target WBPSC Exam(s)</h3>
-        <button class="btn outline small" id="btn-close-target">✕</button>
+        <button class="btn outline small" id="btn-close-target" aria-label="Close target exams modal">✕</button>
       </div>
       <p class="muted" style="margin-top:0;font-size:0.88rem;">Select the exam(s) you are preparing for and set the exam date (editable anytime once WBPSC announces official dates).</p>
       <div id="target-exams-choices" class="target-choices"></div>
@@ -552,14 +581,11 @@
     <div class="modal-card card">
       <div class="review-header" style="margin-bottom:12px;">
         <h3 id="cloud-modal-title" style="margin:0;">☁ Cloud Account &amp; Sync</h3>
-        <button class="btn outline small" id="btn-close-cloud">✕</button>
+        <button class="btn outline small" id="btn-close-cloud" aria-label="Close cloud sync modal">✕</button>
       </div>
 
       <div id="cloud-unconfigured" class="hidden">
-        <p style="margin-top:0;">Cloud login is <strong>optional</strong>—your progress already saves automatically on this device.</p>
-        <div class="feedback-box" style="margin-bottom:0;">
-          To enable free Email/Password login &amp; phone↔laptop sync, follow <code>wbpsc_trainer/CLOUD_SYNC_SETUP.md</code> and paste your Supabase Project URL &amp; <code>anon</code> key into <code>wbpsc_trainer/supabase_config.js</code>.
-        </div>
+        <p style="margin-top:0;">Cloud sync is currently unavailable. Your progress continues to save automatically in this browser — use <strong>Progress → Export Backup</strong> anytime to keep a JSON copy.</p>
       </div>
 
       <form id="cloud-auth-form" class="hidden">

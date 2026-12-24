@@ -1216,3 +1216,145 @@ loadFlashcards();
 renderExamPatterns();
 renderStudyChapters();
 renderCAFeed();
+
+// ================= PYQ FILTER PILLS & BEST SCORES =================
+function updatePyqBestBadges() {
+  const bestByTitle = {};
+  (state.history || []).forEach(h => {
+    const t = h.title || "";
+    const pct = h.accuracy != null ? h.accuracy : null;
+    if (pct !== null && (bestByTitle[t] === undefined || pct > bestByTitle[t])) {
+      bestByTitle[t] = pct;
+    }
+  });
+  const titleMap = {
+    clerkship2024: "WBPSC Clerkship 2024 PYQ",
+    foodsi2019: "WBPSC Food SI 2019 PYQ",
+    misc2024: "WBPSC Miscellaneous 2018 & 2024 PYQ",
+    wbcs2023: "WBCS Prelims 2023 PYQ",
+    clerkship2024_s1_gs: "Clerkship 2024 — Session I (GS)",
+    clerkship2024_s2_gs: "Clerkship 2024 — Session II (GS)",
+    clerkship2024_s3_gs: "Clerkship 2024 — Session III (GS)",
+    clerkship2024_s4_gs: "Clerkship 2024 — Session IV (GS)",
+    clerkship2024_s1_en: "Clerkship 2024 — Session I (English)",
+    clerkship2024_s2_en: "Clerkship 2024 — Session II (English)",
+    clerkship2024_s3_en: "Clerkship 2024 — Session III (English)",
+    clerkship2024_s4_en: "Clerkship 2024 — Session IV (English)",
+    clerkship2019_s1_gs: "Clerkship 2019 — 1st Shift (GS)",
+    clerkship2019_s2_gs: "Clerkship 2019 — 2nd Shift (GS)",
+    clerkship2019_s1_en: "Clerkship 2019 — 1st Shift (English)",
+    clerkship2019_s2_en: "Clerkship 2019 — 2nd Shift (English)",
+    clerkship2009_s1_gs: "Clerkship 2009 — 1st Sitting (GS)",
+    clerkship2009_s2_gs: "Clerkship 2009 — 2nd Sitting (GS)",
+    clerkship2009_s1_en: "Clerkship 2009 — 1st Sitting (English)",
+    clerkship2009_s2_en: "Clerkship 2009 — 2nd Sitting (English)",
+    clerkship2007_s1_gs: "Clerkship 2007 — 1st Half (GS)",
+    clerkship2007_s2_gs: "Clerkship 2007 — 2nd Half (GS)",
+    clerkship2006_s1_gs: "Clerkship 2006 — 1st Sitting (GS)"
+  };
+  document.querySelectorAll("#pyq-grid .mode-card").forEach(card => {
+    const btn = card.querySelector(".start-pyq");
+    if (!btn) return;
+    const oldBadge = card.querySelector(".pyq-best-badge");
+    if (oldBadge) oldBadge.remove();
+    const title = titleMap[btn.dataset.pyq];
+    if (title && bestByTitle[title] !== undefined) {
+      const badge = document.createElement("span");
+      badge.className = "pyq-best-badge";
+      badge.textContent = `Best: ${bestByTitle[title]}%`;
+      btn.parentNode.insertBefore(badge, btn);
+    }
+  });
+}
+updatePyqBestBadges();
+
+document.querySelectorAll("#pyq-filters .pill").forEach(pill => {
+  pill.addEventListener("click", () => {
+    document.querySelectorAll("#pyq-filters .pill").forEach(p => p.classList.remove("active"));
+    pill.classList.add("active");
+    const f = pill.dataset.pyqFilter;
+    document.querySelectorAll("#pyq-grid .mode-card").forEach(card => {
+      const grp = (card.dataset.pyqGroup || "").split(/\s+/);
+      card.style.display = (f === "all" || grp.includes(f)) ? "" : "none";
+    });
+  });
+});
+
+// ================= REPORT QUESTION BUTTON =================
+const reportQBtn = document.getElementById("btn-report-q");
+if (reportQBtn) {
+  reportQBtn.addEventListener("click", () => {
+    const q = state.quiz?.questions?.[state.quiz.index];
+    if (!q) return;
+    const title = encodeURIComponent(`[Question Issue] ${q.id || "Unknown"}: ${(q.q || "").slice(0, 60)}`);
+    const body = encodeURIComponent(
+      `Question ID: ${q.id || "N/A"}\nSubject: ${q.subject || "N/A"}\nQuestion: ${q.q || ""}\nOptions: ${(q.options || []).join(" | ")}\nMarked Answer Index (0-3): ${q.ans}\n\nWhat looks wrong?\n`
+    );
+    window.open(`https://github.com/sarbeswar-haldar30/WBPSC_Exam_Trainer/issues/new?title=${title}&body=${body}`, "_blank", "noopener,noreferrer");
+  });
+}
+
+// ================= EXPORT / IMPORT PROGRESS (JSON BACKUP) =================
+const exportBtn = document.getElementById("btn-export-backup");
+if (exportBtn) {
+  exportBtn.addEventListener("click", () => {
+    const backup = {
+      exportedAt: new Date().toISOString(),
+      history: state.history || [],
+      mastered: state.mastered || [],
+      chaptersDone: state.chaptersDone || [],
+      targetExams: state.targetExams || [],
+      studentName: localStorage.getItem("wbpsc_student_name") || ""
+    };
+    const blob = new Blob([JSON.stringify(backup, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `wbpsc-progress-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+}
+
+const importInput = document.getElementById("input-import-backup");
+if (importInput) {
+  importInput.addEventListener("change", e => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const data = JSON.parse(String(reader.result || "{}"));
+        if (Array.isArray(data.history)) {
+          state.history = data.history;
+          localStorage.setItem("wbpsc_history", JSON.stringify(state.history));
+        }
+        if (Array.isArray(data.mastered)) {
+          state.mastered = data.mastered;
+          localStorage.setItem("wbpsc_mastered", JSON.stringify(state.mastered));
+        }
+        if (Array.isArray(data.chaptersDone)) {
+          state.chaptersDone = data.chaptersDone;
+          localStorage.setItem("wbpsc_chapters_done", JSON.stringify(state.chaptersDone));
+        }
+        if (Array.isArray(data.targetExams)) {
+          state.targetExams = data.targetExams;
+          localStorage.setItem("wbpsc_target_exams", JSON.stringify(state.targetExams));
+        }
+        if (typeof data.studentName === "string") {
+          localStorage.setItem("wbpsc_student_name", data.studentName);
+        }
+        updateDashboardStats();
+        renderExamTracker();
+        updatePyqBestBadges();
+        if (typeof renderHistory === "function") renderHistory();
+        if (window.wbpscCloudPush) window.wbpscCloudPush();
+        alert("Backup restored successfully!");
+      } catch (err) {
+        alert("Could not import backup file: invalid JSON format.");
+      }
+      importInput.value = "";
+    };
+    reader.readAsText(file);
+  });
+}
