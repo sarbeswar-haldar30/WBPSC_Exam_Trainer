@@ -1721,7 +1721,9 @@ function renderQuestionBankHealth() {
   const bySubBank = {};
   const seenIds = new Set();
   const seenNorm = new Set();
-  let dupIds = 0, dupTexts = 0, invalidAns = 0, missingExp = 0, missingOpt = 0, missingBn = 0, originalPractice = 0;
+  let dupIds = 0, dupTexts = 0, invalidAns = 0, missingExp = 0, missingOpt = 0;
+  let hasBnQ = 0, missingBnOpts = 0, missingBnExp = 0, pendingBn = 0, notApplicableBn = 0, needsReviewBn = 0, originalPractice = 0;
+  const subBn = {};
 
   all.forEach(q => {
     if (seenIds.has(q.id)) dupIds++;
@@ -1734,11 +1736,35 @@ function renderQuestionBankHealth() {
     if (!Array.isArray(q.options) || q.options.length !== 4) missingOpt++;
     if (!Number.isInteger(q.ans) || q.ans < 0 || q.ans >= (q.options?.length || 0)) invalidAns++;
     if (!q.exp || String(q.exp).trim().length < 5) missingExp++;
-    if (!q.q_bn || !String(q.q_bn).trim()) missingBn++;
     if (q.source === "Original Practice Question") originalPractice++;
+
+    const sub = q.subject || "Unknown";
+    if (!subBn[sub]) subBn[sub] = { total: 0, done: 0, na: false };
+    subBn[sub].total++;
+    const hasQBn = Boolean(q.q_bn && /[\u0980-\u09FF]/.test(q.q_bn));
+    const hasOBn = Array.isArray(q.options_bn) && q.options_bn.length === 4;
+    const hasEBn = Boolean(q.exp_bn && /[\u0980-\u09FF]/.test(q.exp_bn));
+    if (sub === "English") {
+      notApplicableBn++;
+      subBn[sub].na = true;
+    } else {
+      if (hasQBn) { hasBnQ++; subBn[sub].done++; }
+      else pendingBn++;
+      if (!hasOBn) missingBnOpts++;
+      if (!hasEBn) missingBnExp++;
+    }
+    if (q.translationStatus === "needs_review" || q.status === "needs_review") needsReviewBn++;
   });
   bank.forEach(q => { bySubBank[q.subject] = (bySubBank[q.subject] || 0) + 1; });
-  const arithCount = bySubBank["Arithmetic"] || 0;
+
+  const eligibleForBn = all.length - notApplicableBn;
+  const bnPct = eligibleForBn ? Math.round((hasBnQ / eligibleForBn) * 100) : 0;
+
+  const coreTargets = ["Arithmetic", "History", "Polity", "Science"].map(s => {
+    const cnt = bySubBank[s] || 0;
+    const color = cnt >= 100 ? "var(--success)" : "var(--warn)";
+    return `<span class="badge" style="margin:2px;border:1px solid ${color};color:${color};">${s}: ${cnt}/100</span>`;
+  }).join(" ");
 
   const examChecks = [
     { name: "Clerkship 30Q Sprint", id: "clerkship", count: 30 },
@@ -1756,21 +1782,32 @@ function renderQuestionBankHealth() {
 
   const subRows = Object.entries(bySubBank)
     .sort((a, b) => b[1] - a[1])
-    .map(([sub, cnt]) => `<span class="badge" style="margin:2px;">${sub}: ${cnt}</span>`)
+    .map(([sub, cnt]) => {
+      const sb = subBn[sub] || { total: cnt, done: 0, na: false };
+      const bnInfo = sb.na ? "N/A (EN)" : `${Math.round((sb.done / sb.total) * 100)}% BN`;
+      return `<span class="badge" style="margin:2px;">${sub}: ${cnt} (${bnInfo})</span>`;
+    })
     .join(" ");
 
   el.innerHTML = `
     <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px;font-size:0.88rem;">
       <span><strong>Total:</strong> ${all.length} (${bank.length} bank + ${pyqList.length} PYQ)</span>
       <span><strong>Original Practice:</strong> ${originalPractice}</span>
-      <span><strong>Arithmetic Target:</strong> <span style="color:${arithCount >= 100 ? "var(--success)" : "var(--warn)"};">${arithCount} / 100</span></span>
+      <span><strong>Needs Manual Review:</strong> ${needsReviewBn}</span>
       <span><strong>Duplicate IDs:</strong> ${dupIds}</span>
       <span><strong>Duplicate Texts (PYQ cross-sets):</strong> ${dupTexts}</span>
       <span><strong>Missing 4 Options:</strong> ${missingOpt}</span>
       <span><strong>Invalid Answers:</strong> ${invalidAns}</span>
       <span><strong>Missing Explanations:</strong> ${missingExp}</span>
-      <span><strong>Pending Bengali (auto-backfill):</strong> ${missingBn}</span>
     </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px;font-size:0.86rem;">
+      <span><strong>Bengali Coverage (excl. EN):</strong> ${bnPct}% (${hasBnQ}/${eligibleForBn})</span>
+      <span><strong>Pending BN:</strong> ${pendingBn}</span>
+      <span><strong>N/A (English):</strong> ${notApplicableBn}</span>
+      <span><strong>Missing BN Options:</strong> ${missingBnOpts}</span>
+      <span><strong>Missing BN Explanations:</strong> ${missingBnExp}</span>
+    </div>
+    <div style="margin-bottom:12px;"><strong>Core 100Q Subject Targets:</strong><br/>${coreTargets}</div>
     <div style="margin-bottom:12px;"><strong>Mock Bank by Subject:</strong><br/>${subRows}</div>
     <div><strong>Exam Preset Quota Coverage:</strong>${examChecks}</div>`;
 }
