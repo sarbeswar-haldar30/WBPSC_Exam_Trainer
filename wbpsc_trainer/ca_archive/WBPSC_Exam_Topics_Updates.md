@@ -54,6 +54,12 @@ K.M. Nataraj Supreme Court Observer
 
 ---
 
+## [2026-12-21] (WB Schemes & High-Yield GK) ELECTION COMMISSION OF INDIA INFORMS ON SIR
+
+ELECTION COMMISSION OF INDIA INFORMS ON SIR DIPR Nagaland
+
+---
+
 ## [2026-12-21] (WB Schemes & Governance) West Bengal BHARSHA Scheme (Yuva Shakti Bharosa) — Study Notes Added
 
 Tier 1 (₹1,500/month for Madhyamik/HS/UG) and Tier 2 (₹2,000/month for Graduates/ITI) under Dept. of Youth Services & Sports. Added to WB Schemes chapter & Current Affairs.
@@ -87,6 +93,12 @@ WBPSC Clerkship Qualifying Marks 2026: Check Category-Wise Minimum Qualifying Pe
 ## [2026-12-19] (WBPSC Exams & Notifications) WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January
 
 WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January Adda247
+
+---
+
+## [2026-12-18] (WB Schemes & High-Yield GK) Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt
+
+Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt The Times of India
 
 ---
 
@@ -165,6 +177,12 @@ WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Card
 ## [2026-12-10] (Syllabus & Exam Pattern) WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks
 
 WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power
+
+---
+
+## [2026-11-30] (Syllabus & Exam Pattern) WBPSC Exam Announcement for 247 IDO Vacancies: Check Details
+
+WBPSC Exam Announcement for 247 IDO Vacancies: Check Details Sakshi Education
 
 ---
 
