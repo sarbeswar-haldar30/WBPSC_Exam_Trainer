@@ -622,7 +622,7 @@ def main():
         print("[INFO] SUPABASE_URL / SUPABASE_SECRET_KEY not set — skipped live DB push.")
 
 
-def backfill_all_missing_bengali(sb_url, sb_secret, gemini_key, batch_size=35, max_batches=60):
+def backfill_all_missing_bengali(sb_url, sb_secret, gemini_key, batch_size=50, max_batches=80):
     """Loops through all pending non-English questions & CA in Supabase until caught up."""
     total_q = 0
     total_ca = 0
@@ -696,7 +696,7 @@ def backfill_all_missing_bengali(sb_url, sb_secret, gemini_key, batch_size=35, m
                                 total_q += 1
                 except Exception as exc:
                     print(f"[WARN] Batch {b} Q error: {exc}", file=sys.stderr)
-        time.sleep(2)
+        time.sleep(1)
     print(f"[BACKFILL] Finished run: translated CA={total_ca}, questions={total_q}.")
 
 
