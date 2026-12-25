@@ -1836,3 +1836,30 @@ renderQuestionBankHealth();
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
   navigator.serviceWorker.register("./sw.js").catch(() => {});
 }
+
+// ================= MOBILE COLLAPSIBLE NAVIGATION =================
+(function () {
+  const menuBtn = document.getElementById("mobile-menu-btn");
+  const drawer = document.getElementById("topbar-drawer");
+  if (!menuBtn || !drawer) return;
+
+  function setOpen(open) {
+    drawer.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.textContent = open ? "✕ Close" : "☰ Menu";
+  }
+
+  menuBtn.addEventListener("click", () => {
+    setOpen(!drawer.classList.contains("open"));
+  });
+
+  drawer.querySelectorAll(".nav-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (window.innerWidth <= 768) setOpen(false);
+    });
+  });
+
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && drawer.classList.contains("open")) setOpen(false);
+  });
+})();
