@@ -3,6 +3,13 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "INTEL-86BBB75343",
+    "date": "2026-12-25",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Her Progress, India’s Progress",
+    "summary": "Her Progress, India’s Progress Press Information Bureau"
+  },
+  {
     "id": "SU-2026-12-24-31518",
     "date": "2026-12-24",
     "topicGroup": "WB Schemes & Governance",
@@ -50,6 +57,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "WBPSC Exams & Notifications",
     "title": "WBPSC Clerkship 2026 Part-I & Part-II High-Yield Revision Focus",
     "summary": "Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Prepositions, Phrasal Verbs, West Bengal Schemes (BHARSHA 2026, Kanyashree, Swasthya Sathi), and Madhyamik Arithmetic shortcuts."
+  },
+  {
+    "id": "SU-2026-12-22-33794",
+    "date": "2026-12-22",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "Supreme Court gets two new judges, reaches full sanctioned strength of 38",
+    "summary": "Supreme Court gets two new judges, reaches full sanctioned strength of 38 The Hindu"
   },
   {
     "id": "SU-2026-12-22-17498",
@@ -113,6 +127,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "WBPSC Exams & Notifications",
     "title": "WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January",
     "summary": "WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January Adda247"
+  },
+  {
+    "id": "SU-2026-12-18-13151",
+    "date": "2026-12-18",
+    "topicGroup": "WB Schemes & Governance",
+    "title": "Don’t deny welfare benefits to voters deleted in SIR, Supreme Court tells West Bengal government",
+    "summary": "Don’t deny welfare benefits to voters deleted in SIR, Supreme Court tells West Bengal government The Hindu"
   },
   {
     "id": "INTEL-5E35074716",

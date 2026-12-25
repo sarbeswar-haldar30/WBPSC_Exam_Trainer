@@ -42,6 +42,12 @@ Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Preposition
 
 ---
 
+## [2026-12-22] (Polity, Economy & Science) Supreme Court gets two new judges, reaches full sanctioned strength of 38
+
+Supreme Court gets two new judges, reaches full sanctioned strength of 38 The Hindu
+
+---
+
 ## [2026-12-22] (WB Schemes & Governance) West Bengal Notifies Investment Promotion Policy, 2026: Outcome-Linked Incentives, Time-Bound Approvals And A Dedicated Incentive Fund
 
 West Bengal Notifies Investment Promotion Policy, 2026: Outcome-Linked Incentives, Time-Bound Approvals And A Dedicated Incentive Fund Legal 500
@@ -93,6 +99,12 @@ WBPSC Clerkship Qualifying Marks 2026: Check Category-Wise Minimum Qualifying Pe
 ## [2026-12-19] (WBPSC Exams & Notifications) WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January
 
 WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January Adda247
+
+---
+
+## [2026-12-18] (WB Schemes & Governance) Don’t deny welfare benefits to voters deleted in SIR, Supreme Court tells West Bengal government
+
+Don’t deny welfare benefits to voters deleted in SIR, Supreme Court tells West Bengal government The Hindu
 
 ---
 

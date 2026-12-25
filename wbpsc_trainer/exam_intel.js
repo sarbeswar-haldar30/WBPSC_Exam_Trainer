@@ -3,6 +3,18 @@
 
 window.WBPSC_EXAM_INTEL = [
   {
+    "id": "INTEL-86BBB75343",
+    "date": "2026-12-25",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Her Progress, India’s Progress",
+    "summary": "Her Progress, India’s Progress Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjdmVOZ1h6WXFNSGtwVGZsdXpiaXIxeTF3Q3ZSdDZ0VHM2ZkoxVlF2eVc0cnhmcVBlWHpSNXFtRG1JWkNXd1QyTDJLbUdxR19XUFp6aUotVFNOWkFZTmR5MmxMSk9NbkZX?oc=5"
+  },
+  {
     "id": "INTEL-6A408B2DDA",
     "date": "2026-12-23",
     "category": "syllabus_pattern",

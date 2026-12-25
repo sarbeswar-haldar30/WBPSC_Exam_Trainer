@@ -3,6 +3,160 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-25-84233",
+    "date": "2026-12-25",
+    "category": "West Bengal",
+    "title": "Bengal govt invites agencies to help investors navigate red tape, set up industries",
+    "title_bn": "",
+    "summary": "Bengal govt invites agencies to help investors navigate red tape, set up industries Telegraph India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-42177",
+    "date": "2026-12-25",
+    "category": "West Bengal",
+    "title": "Another encounter in West Bengal, Kaliganj accident accused shot dead",
+    "title_bn": "",
+    "summary": "Another encounter in West Bengal, Kaliganj accident accused shot dead The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-72288",
+    "date": "2026-12-25",
+    "category": "West Bengal",
+    "title": "Truck driver in fatal school van crash shot dead: Bengal’s 7th encounter in 5 months",
+    "title_bn": "",
+    "summary": "Truck driver in fatal school van crash shot dead: Bengal’s 7th encounter in 5 months The Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-84500",
+    "date": "2026-12-25",
+    "category": "National",
+    "title": "From SIR to euthanasia: Supreme Court rulings that shaped India in 2026",
+    "title_bn": "",
+    "summary": "From SIR to euthanasia: Supreme Court rulings that shaped India in 2026 Business Standard",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-61895",
+    "date": "2026-12-25",
+    "category": "National",
+    "title": "CJI Surya Kant administers oath to two new Supreme Court judges",
+    "title_bn": "",
+    "summary": "CJI Surya Kant administers oath to two new Supreme Court judges DD India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-70166",
+    "date": "2026-12-25",
+    "category": "National",
+    "title": "Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge",
+    "title_bn": "",
+    "summary": "Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-31878",
+    "date": "2026-12-25",
+    "category": "International",
+    "title": "'Very difficult 48 to 72 hours': Ex-diplomat flags border tensions as Sheikh Hasina plans Dhaka return",
+    "title_bn": "",
+    "summary": "'Very difficult 48 to 72 hours': Ex-diplomat flags border tensions as Sheikh Hasina plans Dhaka return The Times of India Bangladesh Halts Cargo Trains From India Ahead Of Sheikh Hasina Homecoming NDTV 'Very difficult 48 to 72 hrs': Ex-diplomat on Hasina's B'desh return Rediff.com Gather at border on Saturday, Hasina tells supporters; Bangladesh cries 'publicity stunt' Telegraph India 'Who can stop her?' Awami League leader dismisses arrest concerns after Sheikh Hasina's return to Bangladesh The Times of India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-44493",
+    "date": "2026-12-25",
+    "category": "International",
+    "title": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News",
+    "title_bn": "",
+    "summary": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News Hindustan Times 'They're not gonna be around too long' if they don't behave': Trump warns Iran on Christmas Eve The New Indian Express Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile Gulf News US-Iran War Live Updates: Trump says Nvidia chips in Iran’s drones ‘aren’t very good’ The Indian Express Soldier Tamir Nimrodi was abducted alive on Oct. 7, killed 2 days later in Israeli strike — IDF probe The Times of Israel",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-57407",
+    "date": "2026-12-25",
+    "category": "Awards & Sports",
+    "title": "Rakshitta Ravi: From 0.5/11 to National Women's Champion",
+    "title_bn": "",
+    "summary": "Rakshitta Ravi: From 0.5/11 to National Women's Champion ChessBase India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-79753",
+    "date": "2026-12-25",
+    "category": "Awards & Sports",
+    "title": "Indian wrestling in 2026: Manisha Bhanwala makes history as Surjeet Kalkal shines",
+    "title_bn": "",
+    "summary": "Indian wrestling in 2026: Manisha Bhanwala makes history as Surjeet Kalkal shines The Economic Times",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-42750",
+    "date": "2026-12-25",
+    "category": "West Bengal",
+    "title": "CM Suvendu Adhikari | 'আজই অ্যাকাউন্টে ঢুকবে ১০ হাজার টাকা' : মুখ্যমন্ত্রী | Zee 24 Ghanta #CMSuvenduAdhikari #PradhanMantriKisanSammanNidhi #farmers #Zee24Ghanta",
+    "title_bn": "CM Suvendu Adhikari | 'আজই অ্যাকাউন্টে ঢুকবে ১০ হাজার টাকা' : মুখ্যমন্ত্রী | Zee 24 Ghanta #CMSuvenduAdhikari #PradhanMantriKisanSammanNidhi #farmers #Zee24Ghanta",
+    "summary": "CM Suvendu Adhikari | 'আজই অ্যাকাউন্টে ঢুকবে ১০ হাজার টাকা' : মুখ্যমন্ত্রী | Zee 24 Ghanta #CMSuvenduAdhikari #PradhanMantriKisanSammanNidhi #farmers #Zee24Ghanta Facebook",
+    "summary_bn": "CM Suvendu Adhikari | 'আজই অ্যাকাউন্টে ঢুকবে ১০ হাজার টাকা' : মুখ্যমন্ত্রী | Zee 24 Ghanta #CMSuvenduAdhikari #PradhanMantriKisanSammanNidhi #farmers #Zee24Ghanta Facebook",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-75084",
+    "date": "2026-12-25",
+    "category": "West Bengal",
+    "title": "রাজ্যের নাম ইংরেজিতে ‘পশ্চিমবঙ্গ’ হলে, আপনাকে ঠিক কোন কাজগুলি করতে হতে পারে?",
+    "title_bn": "রাজ্যের নাম ইংরেজিতে ‘পশ্চিমবঙ্গ’ হলে, আপনাকে ঠিক কোন কাজগুলি করতে হতে পারে?",
+    "summary": "রাজ্যের নাম ইংরেজিতে ‘পশ্চিমবঙ্গ’ হলে, আপনাকে ঠিক কোন কাজগুলি করতে হতে পারে? Ei Samay",
+    "summary_bn": "রাজ্যের নাম ইংরেজিতে ‘পশ্চিমবঙ্গ’ হলে, আপনাকে ঠিক কোন কাজগুলি করতে হতে পারে? Ei Samay",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-91134",
+    "date": "2026-12-25",
+    "category": "National",
+    "title": "‘হাসিনার বাংলাদেশে ফেরার অধিকার রয়েছে’, ভারত সরকারকে ঢাকার উপর চাপ তৈরির আহ্বান তসলিমার",
+    "title_bn": "‘হাসিনার বাংলাদেশে ফেরার অধিকার রয়েছে’, ভারত সরকারকে ঢাকার উপর চাপ তৈরির আহ্বান তসলিমার",
+    "summary": "‘হাসিনার বাংলাদেশে ফেরার অধিকার রয়েছে’, ভারত সরকারকে ঢাকার উপর চাপ তৈরির আহ্বান তসলিমার Asianet News Bangla",
+    "summary_bn": "‘হাসিনার বাংলাদেশে ফেরার অধিকার রয়েছে’, ভারত সরকারকে ঢাকার উপর চাপ তৈরির আহ্বান তসলিমার Asianet News Bangla",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-62511",
+    "date": "2026-12-25",
+    "category": "National",
+    "title": "ভারতে এসে সরকার বিরোধী আন্দোলনে যোগ দিলেই নির্বাসন, ‘নাগরিকদের’ সতর্কবার্তা কানাডার",
+    "title_bn": "ভারতে এসে সরকার বিরোধী আন্দোলনে যোগ দিলেই নির্বাসন, ‘নাগরিকদের’ সতর্কবার্তা কানাডার",
+    "summary": "ভারতে এসে সরকার বিরোধী আন্দোলনে যোগ দিলেই নির্বাসন, ‘নাগরিকদের’ সতর্কবার্তা কানাডার Sangbad Pratidin",
+    "summary_bn": "ভারতে এসে সরকার বিরোধী আন্দোলনে যোগ দিলেই নির্বাসন, ‘নাগরিকদের’ সতর্কবার্তা কানাডার Sangbad Pratidin",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-25-51868",
     "date": "2026-12-25",
     "category": "Awards & Sports",
@@ -33,6 +187,17 @@ window.WBPSC_CA = [
     "summary": "কলকাতা ও শহরতলিতে বাড়তে পারে বাসভাড়া! ৭০% বৃদ্ধির দাবি মালিকদের, কী ভাবছে রাজ্য সরকার? News18 Bengali",
     "summary_bn": "কলকাতা ও শহরতলিতে বাড়তে পারে বাসভাড়া! ৭০% বৃদ্ধির দাবি মালিকদের, কী ভাবছে রাজ্য সরকার? News18 Bengali",
     "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-34486",
+    "date": "2026-12-24",
+    "category": "International",
+    "title": "‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark",
+    "title_bn": "",
+    "summary": "‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark The Indian Express Samajwadi, Congress Face-Off Over 'Mohabbat Ki Dukaan' After \"Traitor\" Jibes NDTV \"Treating country as your personal fiefdom\": BJP's Sanjay Saraogi slams Rahul Gandhi over 'traitor' remark; calls it \"unacceptable\" ANI News Lalu’s daughter Rohini echoes Rahul’s ‘traitor’ remark The Hindu Modi, Shah's bid to drive a 'gaddar' wedge between Congress and INDIA bloc allies Telegraph India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
     "mcq": null
   },
   {
