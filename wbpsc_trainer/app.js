@@ -40,19 +40,34 @@ let state = {
   completedChapters: JSON.parse(localStorage.getItem("wbpsc_completed_chapters") || "[]")
 };
 
+// Safe mathematical notation formatter (renders raw ^ exponents & => arrows cleanly without touching HTML tags)
+function formatMath(s) {
+  if (!s) return "";
+  return String(s).split(/(<[^>]+>)/g).map(seg => {
+    if (seg.startsWith("<")) return seg;
+    return seg
+      .replace(/([A-Za-z0-9০-৯\)\]])\^(-?\d+|[A-Za-z])/g, '$1<sup class="math-sup">$2</sup>')
+      .replace(/=>/g, "⇒");
+  }).join("");
+}
+
 // Bilingual formatting helpers
 function fmtText(en, bn) {
-  if (state.lang === "bn") return bn || en;
-  if (state.lang === "en") return en || bn;
-  if (!bn || bn === en) return en;
-  return `${en}<br><span class="bn-sub">${bn}</span>`;
+  const e = formatMath(en);
+  const b = formatMath(bn);
+  if (state.lang === "bn") return b || e;
+  if (state.lang === "en") return e || b;
+  if (!b || b === e) return e;
+  return `${e}<br><span class="bn-sub">${b}</span>`;
 }
 
 function fmtInline(en, bn) {
-  if (state.lang === "bn") return bn || en;
-  if (state.lang === "en") return en || bn;
-  if (!bn || bn === en) return en;
-  return `${en} / ${bn}`;
+  const e = formatMath(en);
+  const b = formatMath(bn);
+  if (state.lang === "bn") return b || e;
+  if (state.lang === "en") return e || b;
+  if (!b || b === e) return e;
+  return `${e} / ${b}`;
 }
 
 function fmtSubject(sub) {

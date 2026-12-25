@@ -47,7 +47,9 @@
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+      .replace(/"/g, "&quot;")
+      .replace(/([A-Za-z0-9০-৯\)\]])\^(-?\d+|[A-Za-z])/g, '$1<sup class="math-sup">$2</sup>')
+      .replace(/=>/g, "⇒");
   }
 
   function getQuestionMap() {
