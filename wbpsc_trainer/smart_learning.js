@@ -126,6 +126,7 @@
     // Keep last 4,000 individual attempt events for fast browser performance
     writeJson(LS_ATTEMPTS, attempts.slice(-4000));
     writeJson(LS_SRS, srs);
+    syncWithSupabase();
   }
 
   function computeAnalytics(attempts, srs) {
@@ -444,6 +445,173 @@
     });
   }
 
+  function getSbClient() {
+    try {
+      if (window.wbpscSupabaseClient) return window.wbpscSupabaseClient;
+      const cfg = window.WBPSC_SUPABASE_CONFIG;
+      if (cfg && cfg.url && cfg.anonKey && window.supabase && typeof window.supabase.createClient === "function") {
+        window.wbpscSupabaseClient = window.supabase.createClient(cfg.url, cfg.anonKey);
+        return window.wbpscSupabaseClient;
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  let syncStatusText = "Local only";
+  let syncStatusColor = "var(--muted)";
+
+  function setSyncBadge(text, color) {
+    syncStatusText = text;
+    syncStatusColor = color || "var(--muted)";
+    const el = document.getElementById("sl-sync-status");
+    if (el) {
+      el.textContent = text;
+      el.style.color = syncStatusColor;
+      el.style.borderColor = syncStatusColor;
+    }
+  }
+
+  // Pure conflict-safe merge: never wipes valid local records with empty cloud records, zero duplicates.
+  function mergeSmartState(local, cloud) {
+    const l = local || {};
+    const c = cloud || {};
+
+    // 1. Attempts: deduplicate by stable key ts|id|sel, sort ascending, cap 4000
+    const attMap = new Map();
+    [...(Array.isArray(c.attempts) ? c.attempts : []), ...(Array.isArray(l.attempts) ? l.attempts : [])].forEach(a => {
+      if (!a || !a.id) return;
+      const key = `${a.ts || 0}|${a.id}|${a.sel ?? ""}`;
+      if (!attMap.has(key)) attMap.set(key, a);
+    });
+    const mergedAttempts = Array.from(attMap.values())
+      .sort((a, b) => (a.ts || 0) - (b.ts || 0))
+      .slice(-4000);
+
+    // 2. SRS schedule: newest lastAttempt wins per question ID
+    const mergedSrs = { ...(c.srs || {}) };
+    Object.entries(l.srs || {}).forEach(([id, lRec]) => {
+      const cRec = mergedSrs[id];
+      if (!cRec) {
+        mergedSrs[id] = lRec;
+      } else {
+        const lTs = lRec.lastAttempt || 0;
+        const cTs = cRec.lastAttempt || 0;
+        if (lTs > cTs || (lTs === cTs && (lRec.mistakes || 0) + (lRec.streak || 0) >= (cRec.mistakes || 0) + (cRec.streak || 0))) {
+          mergedSrs[id] = lRec;
+        }
+      }
+    });
+
+    // 3. Daily plan: newer date wins; if same date, union done=true
+    let mergedPlan = l.dailyPlan || c.dailyPlan || null;
+    if (l.dailyPlan && c.dailyPlan) {
+      if (l.dailyPlan.date > c.dailyPlan.date) {
+        mergedPlan = l.dailyPlan;
+      } else if (c.dailyPlan.date > l.dailyPlan.date) {
+        mergedPlan = c.dailyPlan;
+      } else {
+        const cDone = new Map((c.dailyPlan.tasks || []).map(t => [t.id, Boolean(t.done)]));
+        mergedPlan = {
+          ...l.dailyPlan,
+          tasks: (l.dailyPlan.tasks || []).map(t => ({ ...t, done: Boolean(t.done || cDone.get(t.id)) }))
+        };
+      }
+    }
+
+    // 4. Preferences: preserve valid local dailyMins if set
+    const mergedPrefs = {
+      dailyMins: (l.prefs && l.prefs.dailyMins) || (c.prefs && c.prefs.dailyMins) || 60
+    };
+
+    return { attempts: mergedAttempts, srs: mergedSrs, dailyPlan: mergedPlan, prefs: mergedPrefs };
+  }
+
+  let syncInFlight = false;
+  async function syncWithSupabase() {
+    if (syncInFlight) return;
+    if (typeof navigator !== "undefined" && navigator.onLine === false) {
+      setSyncBadge("Offline", "var(--warn)");
+      return;
+    }
+    const sb = getSbClient();
+    if (!sb) {
+      setSyncBadge("Login required", "var(--muted)");
+      return;
+    }
+    syncInFlight = true;
+    try {
+      const { data: sessionData } = await sb.auth.getSession();
+      const user = sessionData?.session?.user || null;
+      if (!user) {
+        setSyncBadge("Login required", "var(--muted)");
+        return;
+      }
+
+      setSyncBadge("Syncing...", "var(--primary)");
+      const { data: remote, error: readErr } = await sb
+        .from("smart_learning_state")
+        .select("*")
+        .eq("user_id", user.id)
+        .maybeSingle();
+
+      if (readErr) {
+        setSyncBadge(`Sync failed (${readErr.code || "read"})`, "var(--danger)");
+        return;
+      }
+
+      const localState = {
+        attempts: readJson(LS_ATTEMPTS, []),
+        srs: readJson(LS_SRS, {}),
+        prefs: readJson(LS_PREFS, { dailyMins: 60 }),
+        dailyPlan: readJson(LS_DAILY, null)
+      };
+      const cloudState = remote ? {
+        attempts: remote.attempts || [],
+        srs: remote.srs_schedule || {},
+        prefs: remote.preferences || { dailyMins: 60 },
+        dailyPlan: remote.daily_plan || null
+      } : {};
+
+      const merged = mergeSmartState(localState, cloudState);
+
+      const { error: upErr } = await sb.from("smart_learning_state").upsert({
+        user_id: user.id,
+        attempts: merged.attempts,
+        srs_schedule: merged.srs,
+        preferences: merged.prefs,
+        daily_plan: merged.dailyPlan,
+        updated_at: new Date().toISOString()
+      }, { onConflict: "user_id" });
+
+      if (upErr) {
+        setSyncBadge(`Sync failed (${upErr.code || "write"})`, "var(--danger)");
+        return;
+      }
+
+      writeJson(LS_ATTEMPTS, merged.attempts);
+      writeJson(LS_SRS, merged.srs);
+      writeJson(LS_PREFS, merged.prefs);
+      if (merged.dailyPlan) writeJson(LS_DAILY, merged.dailyPlan);
+
+      setSyncBadge("Synced", "var(--success)");
+      if (document.getElementById("view-smart")?.classList.contains("active")) {
+        render();
+      }
+    } catch (err) {
+      setSyncBadge("Sync failed", "var(--danger)");
+    } finally {
+      syncInFlight = false;
+    }
+  }
+
+  if (typeof window !== "undefined" && typeof window.addEventListener === "function") {
+    window.addEventListener("online", () => { syncWithSupabase(); });
+    window.addEventListener("offline", () => { setSyncBadge("Offline", "var(--warn)"); });
+  }
+
   // Expose API & unit-testable pure functions
-  window.wbpscSmartLearning = { recordTest, computeAnalytics, classifyPerformance, nextSrsState, buildDailyPlan, render };
+  window.wbpscSmartLearning = {
+    recordTest, computeAnalytics, classifyPerformance, nextSrsState, buildDailyPlan,
+    mergeSmartState, syncWithSupabase, render
+  };
 })();

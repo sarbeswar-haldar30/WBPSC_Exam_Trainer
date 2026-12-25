@@ -388,6 +388,9 @@
       if (typeof renderCAFeed === "function") renderCAFeed();
       if (typeof renderQuestionBankHealth === "function") renderQuestionBankHealth();
       if (typeof window.wbpscRefreshQC === "function") window.wbpscRefreshQC();
+      if (window.wbpscSmartLearning && typeof window.wbpscSmartLearning.syncWithSupabase === "function") {
+        window.wbpscSmartLearning.syncWithSupabase();
+      }
       if (typeof loadFlashcards === "function") loadFlashcards();
       if (typeof renderExamTracker === "function") renderExamTracker();
     } catch (err) {

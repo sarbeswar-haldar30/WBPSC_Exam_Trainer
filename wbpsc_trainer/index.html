@@ -540,9 +540,15 @@
 
     <!-- SMART LEARNING VIEW -->
     <section id="view-smart" class="view">
-      <div class="card" style="margin-bottom:16px;">
-        <h2 style="margin:0;">Smart Learning &amp; Personalised Revision</h2>
-        <p class="muted" style="margin:4px 0 0;">Analyses your real quiz attempts to detect weak areas, schedule spaced repetition, and build a daily study plan — 100% locally with zero AI API cost.</p>
+      <div class="card" style="margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+        <div>
+          <h2 style="margin:0;">Smart Learning &amp; Personalised Revision</h2>
+          <p class="muted" style="margin:4px 0 0;">Analyses your real quiz attempts to detect weak areas, schedule spaced repetition, and build a daily study plan — with zero AI API cost.</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <span class="badge" id="sl-sync-status" style="border:1px solid var(--muted);color:var(--muted);">Local only</span>
+          <button class="btn outline small" id="sl-sync-now" onclick="window.wbpscSmartLearning && window.wbpscSmartLearning.syncWithSupabase()" title="Sync Smart Learning data with Supabase">🔄 Sync</button>
+        </div>
       </div>
       <div id="smart-learning-body"></div>
     </section>
@@ -677,7 +683,7 @@
   <script src="current_affairs.js?v=20261224c"></script>
   <script src="supabase_config.js?v=20261224c"></script>
   <script src="app.js?v=20261224g"></script>
-  <script src="smart_learning.js?v=20261225"></script>
+  <script src="smart_learning.js?v=20261225b"></script>
   <script src="verification.js?v=20261224f"></script>
   <script src="cloud_sync.js?v=20261224c"></script>
 </body>
