@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sarbeswar-haldar30.github.io/WBPSC_Exam_Trainer/sitemap.xml
