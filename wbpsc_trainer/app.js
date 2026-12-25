@@ -40,16 +40,27 @@ let state = {
   completedChapters: JSON.parse(localStorage.getItem("wbpsc_completed_chapters") || "[]")
 };
 
-// Safe mathematical notation formatter (renders raw ^ exponents & => arrows cleanly without touching HTML tags)
+// Safe mathematical notation formatter:
+// - Leaves HTML tags and LaTeX ($...$ / $$...$$) untouched for MathJax 3.
+// - Formats plain-text exponents (7^25, 2^10) and arrows (=>) cleanly.
 function formatMath(s) {
   if (!s) return "";
-  return String(s).split(/(<[^>]+>)/g).map(seg => {
-    if (seg.startsWith("<")) return seg;
+  return String(s).split(/(<[^>]+>|\$\$[\s\S]*?\$\$|\$[^$]+\$)/g).map(seg => {
+    if (!seg || seg.startsWith("<") || seg.startsWith("$")) return seg;
     return seg
       .replace(/([A-Za-z0-9০-৯\)\]])\^(-?\d+|[A-Za-z])/g, '$1<sup class="math-sup">$2</sup>')
       .replace(/=>/g, "⇒");
   }).join("");
 }
+
+window.typesetMath = function (el) {
+  try {
+    if (window.MathJax && typeof window.MathJax.typesetPromise === "function") {
+      const targets = el ? [el] : undefined;
+      window.MathJax.typesetPromise(targets).catch(() => {});
+    }
+  } catch (e) {}
+};
 
 // Bilingual formatting helpers
 function fmtText(en, bn) {
@@ -405,6 +416,7 @@ function renderQuestion() {
   } else {
     fb.classList.add("hidden");
   }
+  window.typesetMath(document.getElementById("quiz-active"));
 }
 
 function selectOption(optIdx) {
@@ -994,6 +1006,7 @@ function renderStudyChapters() {
     </div>
     ${secsHtml}
   `;
+  window.typesetMath(content);
 }
 
 function toggleChapterDone(chapId) {

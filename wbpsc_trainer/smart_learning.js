@@ -445,6 +445,7 @@
         if (srs[id]) { srs[id].mastered = true; writeJson(LS_SRS, srs); render(); }
       });
     });
+    if (typeof window.typesetMath === "function") window.typesetMath(container);
   }
 
   function getSbClient() {

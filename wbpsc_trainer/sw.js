@@ -1,4 +1,4 @@
-const CACHE_NAME = "wbpsc-trainer-v13";
+const CACHE_NAME = "wbpsc-trainer-v14";
 const CORE_ASSETS = [
   "./",
   "./index.html",
