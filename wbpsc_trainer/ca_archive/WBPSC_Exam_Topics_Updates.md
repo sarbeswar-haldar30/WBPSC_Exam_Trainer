@@ -1,5 +1,11 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2026-12-24] (WB Schemes & Governance) Bengal’s new industrial policy to be released before Diwali to have transparent land and incentive policies: CM
+
+Bengal’s new industrial policy to be released before Diwali to have transparent land and incentive policies: CM DD News
+
+---
+
 ## [2026-12-24] (WB Schemes & Governance) West Bengal government to roll out Annapurna scheme with monthly aid of 3,000 rupees for women from June 1
 
 West Bengal government to roll out Annapurna scheme with monthly aid of 3,000 rupees for women from June 1 News On AIR

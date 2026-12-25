@@ -39,6 +39,18 @@ window.WBPSC_EXAM_INTEL = [
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3RQUF84cng1MC1FaWo3RDVLOXY0M1B3bWREX2YzX0VJUzQ1Mk03eVkzWUVDQVNZdWhqTlljaHpWM3hfeFExOFMwSTE4NkZjQ0t6WlAyWVAyZFo0cEdDQWNPelJ3M3VWSmpMYWh1ZGFSQWVLY29FQnIwSTNmNHJlN1IzTFg3VVdvaFdtMnVDc2VhZFdSZkEtLXJoR2g2bEZEWFZQZFMtdkt3bjFMZXNYQUFLNFY3ckk2cHV0bXZlOA?oc=5"
   },
   {
+    "id": "INTEL-D52B1BD74E",
+    "date": "2026-12-21",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "ELECTION COMMISSION OF INDIA INFORMS ON SIR",
+    "summary": "ELECTION COMMISSION OF INDIA INFORMS ON SIR DIPR Nagaland",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ENExJaF9jQlpUVndPSG12a21EZkw4U1BUOXA5VUNvT1paREpOUGdMNm96Smh2N0hlOHRnQkpTdlBnQ0JmNHRZeGU3VjItNkUwN1ZCX2haWkJrdGZrYXpZMFhPLUJfdWFoWlo4QVA0ZjBqbjNjdm5UZ3JiQQ?oc=5"
+  },
+  {
     "id": "INTEL-AB07EB6F13",
     "date": "2026-12-19",
     "category": "exam_date",
@@ -73,6 +85,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They?",
     "summary": "Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They? TheWire.in",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUlRJWWNUWmhEZHk0ZmJkRmhMNElpaDhwaGJoSjR4YlVfQXlHQ3lwUWtBM1FqaXF4TDdkMnFVT25oVWtIakpPdUh5TS1EV3JZLVJmMnp5SFMzd2szVlUzelhJVmRFT2F1Vl90LXZ1bEdrWEw5c0duM0dYbzBRVHNvaVFqR3FPc2xrcm81cTlwb2ZndUFrSDlmUUpiN2JUd1JIaHMyRDN5dnpfY05KYVZXaDBDSTBZZGg5cUY3RVEwby1KVjJMclNLME4zQUZWLW9EY3pkVkQyNHDSAd4BQVVfeXFMT1pCTVdSbHJBT3lUSGhISlBZQkV4WVF2Z0VlUllJc1JPcF91Q2J3ME9SenBBS3QtQVJSUUgzaFVRSEUyQ29BTERPaHRFdGo2WktzMTZNMUZIRHJiRXYzbUxOLXhQS2RYOUtPZUJTXzJVTDZ1RHdzVnpSNUQwY28xNzdLSTdTcnVxek9pLVVrdWd1bk9hUGIydFZzZ3dSX1hsM29DVzdMVi05NHZMMUxCcTNUeTluVUVqeWRDakR0eFJLVzU4dW5YWWtfc0ZyWnVkbjQxX2hXYXBwMFI5cG1R?oc=5"
+  },
+  {
+    "id": "INTEL-5E35074716",
+    "date": "2026-12-18",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt",
+    "summary": "Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc1VKdjYwZXBKeTR0WHM3S3dVbzRZTUlPMy11aW1qRWV6RFQzMkxGWlZwbmRGQVNpcFVQRm9Jc3BKVkl2OVlZcjdGWFpWU3ZjUDNwc1p6aWhiUmM5WFlCdHlIOHdLZWFYdjBzUHE0NDhJOGJINHJOLU5sV3hCWDBlM1dkclR6bWtVWHRscmx5Z3pNSHhheElTSFJTNWFNemJWUlpoTXhfYW5CSVlWOE1oakkyRkowQzQ1RDdsWm5CeXF0ZHVaZWxKd2RNTUhPSF9sN0x4dWQteVJYTXPSAeABQVVfeXFMTWZCQ3pOdTR0MXQ0djFkZzJoZGhhZWpfMjJxWS10V1M5c0x1M2VtTUpad2dGZ3N4Z0s3NEdOT1JtaTlqNTBUNFdubF9qTmZJVFNJbWFmaTl3Z2RLNkJCdUQ1cnc2STVvOXowb19ULXJQelloUHJjdF90RjVYZ05SeGU0T0pDeV9fQjdUc184YjBCdG5Ic0V4R21yemVkOElSNDlyYWJmSUVQTmRrTTJ1MTV3cVBFMmlnc0ZFVnVVMmFmaFp4Wm4tZmxhOE1vcVk2QnYwRnd0ZmJMUnFoV1YzQ2w?oc=5"
   },
   {
     "id": "INTEL-5BE9FAFBCD",
@@ -181,6 +205,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks",
     "summary": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KTGFNZGFRMFZRTDNpeldSODlNRVF3TkZCajFwb0JVOVQ3TDQ0Nnl4TFZvZ1A5blIzZE5Ga0tHOVlGRUk5X0N6SXh3a2dNSVlaQ2xBRXNoSzBmVnVIbjVVUU1DQS0?oc=5"
+  },
+  {
+    "id": "INTEL-9BDE476FAD",
+    "date": "2026-11-30",
+    "category": "syllabus_pattern",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "exams": [
+      "ido"
+    ],
+    "title": "WBPSC Exam Announcement for 247 IDO Vacancies: Check Details",
+    "summary": "WBPSC Exam Announcement for 247 IDO Vacancies: Check Details Sakshi Education",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS0FJMzVwajk1b0h6cGJ0dmR6bW1zemVRSjNEbVhQWTFTa1FpYjBXZTRudmIwZkxpa3pMNXdaVElQcFU2dlJUQTJVMUllTjQweDY1NEY1R0MxSlZNOXlHV3M2cXpYai1VNUtucF9URUJTUjhhOEVJRjZSNGF0RnJ1QTNKamtyXzVpSmI0OXRENXBCcHFfUW54ZDRCVDhGcHh2S1RBdVNsbG9wZXYzRzI1WDEwV0o?oc=5"
   },
   {
     "id": "INTEL-770E073BAF",

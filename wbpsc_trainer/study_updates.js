@@ -3,6 +3,13 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "SU-2026-12-24-31518",
+    "date": "2026-12-24",
+    "topicGroup": "WB Schemes & Governance",
+    "title": "Bengal’s new industrial policy to be released before Diwali to have transparent land and incentive policies: CM",
+    "summary": "Bengal’s new industrial policy to be released before Diwali to have transparent land and incentive policies: CM DD News"
+  },
+  {
     "id": "SU-2026-12-24-27824",
     "date": "2026-12-24",
     "topicGroup": "WB Schemes & Governance",
@@ -59,6 +66,13 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "K.M. Nataraj Supreme Court Observer"
   },
   {
+    "id": "INTEL-D52B1BD74E",
+    "date": "2026-12-21",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "ELECTION COMMISSION OF INDIA INFORMS ON SIR",
+    "summary": "ELECTION COMMISSION OF INDIA INFORMS ON SIR DIPR Nagaland"
+  },
+  {
     "id": "SU-2026-12-21-1",
     "date": "2026-12-21",
     "topicGroup": "WB Schemes & Governance",
@@ -99,6 +113,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "WBPSC Exams & Notifications",
     "title": "WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January",
     "summary": "WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January Adda247"
+  },
+  {
+    "id": "INTEL-5E35074716",
+    "date": "2026-12-18",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt",
+    "summary": "Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt The Times of India"
   },
   {
     "id": "INTEL-5BE9FAFBCD",
@@ -190,6 +211,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "Syllabus & Exam Pattern",
     "title": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks",
     "summary": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power"
+  },
+  {
+    "id": "INTEL-9BDE476FAD",
+    "date": "2026-11-30",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "title": "WBPSC Exam Announcement for 247 IDO Vacancies: Check Details",
+    "summary": "WBPSC Exam Announcement for 247 IDO Vacancies: Check Details Sakshi Education"
   },
   {
     "id": "INTEL-770E073BAF",

@@ -1,16 +1,18 @@
 # WBPSC Daily Web Intelligence Report
 
-*Last auto-updated: 2026-12-24*
+*Last auto-updated: 2026-12-25*
 
 Covers upcoming exam dates, syllabus/pattern alerts, PYQs, study materials, and high-yield WB/India GK.
 
 ---
 
-## Syllabus & Exam Pattern (5)
+## Syllabus & Exam Pattern (6)
 - **[2026-12-23]** *(general)* **WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies** — [Source](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDOHU2VW13S3pnN0syU2NSaHp4M3N3LU8ySjZEeXNlUXZXN3VwMDdwRkhqSDZudWtyYXBqRnZrZFhTUER3X2hFaURWaWhkYjJlTUJpVmxxbEtrZWRHa0lOZkczbmdLLUdDS0MtRl93R2E5WmQ4ZzhsQkl3Z09naFE?oc=5)
   - WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies Adda247
 - **[2026-12-10]** *(clerkship)* **WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks** — [Source](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KTGFNZGFRMFZRTDNpeldSODlNRVF3TkZCajFwb0JVOVQ3TDQ0Nnl4TFZvZ1A5blIzZE5Ga0tHOVlGRUk5X0N6SXh3a2dNSVlaQ2xBRXNoSzBmVnVIbjVVUU1DQS0?oc=5)
   - WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power
+- **[2026-11-30]** *(ido)* **WBPSC Exam Announcement for 247 IDO Vacancies: Check Details** — [Source](https://news.google.com/rss/articles/CBMitAFBVV95cUxOS0FJMzVwajk1b0h6cGJ0dmR6bW1zemVRSjNEbVhQWTFTa1FpYjBXZTRudmIwZkxpa3pMNXdaVElQcFU2dlJUQTJVMUllTjQweDY1NEY1R0MxSlZNOXlHV3M2cXpYai1VNUtucF9URUJTUjhhOEVJRjZSNGF0RnJ1QTNKamtyXzVpSmI0OXRENXBCcHFfUW54ZDRCVDhGcHh2S1RBdVNsbG9wZXYzRzI1WDEwV0o?oc=5)
+  - WBPSC Exam Announcement for 247 IDO Vacancies: Check Details Sakshi Education
 - **[2026-11-30]** *(general)* **WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online** — [Source](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIbEZTeGpkU3A1NGFwX1o4YU9fNklzekMtUUlzWmFqaFh5b2kxVFZTZmRINHBGNzBnMkE3VnN0c084X1VEdFdMMndZLWFzUHc3QmZobk9ScHNhYkJRUk5mUg?oc=5)
   - WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online PW
 - **[2026-11-28]** *(clerkship)* **WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December** — [Source](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSUlHZmhralN1SnpHcm9HQl92MmhwbmduTUM0NnJNNXY5OC1aTWdFUy1xMmg0dm5LNFN2dU5VaF8zYWh3WVJXQnIzRE9uVGVNWjVSZkRHZWMzWGc?oc=5)
@@ -26,11 +28,15 @@ Covers upcoming exam dates, syllabus/pattern alerts, PYQs, study materials, and 
 - **[2026-12-16]** *(general)* **WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates** — [Source](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTTUwQjZ5YUo0V1V0SHl6OHF6QVlqT3dXY1M1TmlfXzQteDlLRWZCY3B0TmNFOVpCT2ZkTnN6OGQwU2FWOElsSThBQWpIQ1VCamhnWVBDOVFVRWstTnV0RW9LZS05ZjRkRzZyN2FQY1JSd0c2QTlFUkZpLXNHYlQ5bl93?oc=5)
   - WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates Adda247
 
-## WB Schemes & High-Yield GK (5)
+## WB Schemes & High-Yield GK (7)
 - **[2026-12-23]** *(general)* **India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list** — [Source](https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3RQUF84cng1MC1FaWo3RDVLOXY0M1B3bWREX2YzX0VJUzQ1Mk03eVkzWUVDQVNZdWhqTlljaHpWM3hfeFExOFMwSTE4NkZjQ0t6WlAyWVAyZFo0cEdDQWNPelJ3M3VWSmpMYWh1ZGFSQWVLY29FQnIwSTNmNHJlN1IzTFg3VVdvaFdtMnVDc2VhZFdSZkEtLXJoR2g2bEZEWFZQZFMtdkt3bjFMZXNYQUFLNFY3ckk2cHV0bXZlOA?oc=5)
   - India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list The Business Standard
+- **[2026-12-21]** *(general)* **ELECTION COMMISSION OF INDIA INFORMS ON SIR** — [Source](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ENExJaF9jQlpUVndPSG12a21EZkw4U1BUOXA5VUNvT1paREpOUGdMNm96Smh2N0hlOHRnQkpTdlBnQ0JmNHRZeGU3VjItNkUwN1ZCX2haWkJrdGZrYXpZMFhPLUJfdWFoWlo4QVA0ZjBqbjNjdm5UZ3JiQQ?oc=5)
+  - ELECTION COMMISSION OF INDIA INFORMS ON SIR DIPR Nagaland
 - **[2026-12-19]** *(general)* **Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They?** — [Source](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUlRJWWNUWmhEZHk0ZmJkRmhMNElpaDhwaGJoSjR4YlVfQXlHQ3lwUWtBM1FqaXF4TDdkMnFVT25oVWtIakpPdUh5TS1EV3JZLVJmMnp5SFMzd2szVlUzelhJVmRFT2F1Vl90LXZ1bEdrWEw5c0duM0dYbzBRVHNvaVFqR3FPc2xrcm81cTlwb2ZndUFrSDlmUUpiN2JUd1JIaHMyRDN5dnpfY05KYVZXaDBDSTBZZGg5cUY3RVEwby1KVjJMclNLME4zQUZWLW9EY3pkVkQyNHDSAd4BQVVfeXFMT1pCTVdSbHJBT3lUSGhISlBZQkV4WVF2Z0VlUllJc1JPcF91Q2J3ME9SenBBS3QtQVJSUUgzaFVRSEUyQ29BTERPaHRFdGo2WktzMTZNMUZIRHJiRXYzbUxOLXhQS2RYOUtPZUJTXzJVTDZ1RHdzVnpSNUQwY28xNzdLSTdTcnVxek9pLVVrdWd1bk9hUGIydFZzZ3dSX1hsM29DVzdMVi05NHZMMUxCcTNUeTluVUVqeWRDakR0eFJLVzU4dW5YWWtfc0ZyWnVkbjQxX2hXYXBwMFI5cG1R?oc=5)
   - Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They? TheWire.in
+- **[2026-12-18]** *(general)* **Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt** — [Source](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc1VKdjYwZXBKeTR0WHM3S3dVbzRZTUlPMy11aW1qRWV6RFQzMkxGWlZwbmRGQVNpcFVQRm9Jc3BKVkl2OVlZcjdGWFpWU3ZjUDNwc1p6aWhiUmM5WFlCdHlIOHdLZWFYdjBzUHE0NDhJOGJINHJOLU5sV3hCWDBlM1dkclR6bWtVWHRscmx5Z3pNSHhheElTSFJTNWFNemJWUlpoTXhfYW5CSVlWOE1oakkyRkowQzQ1RDdsWm5CeXF0ZHVaZWxKd2RNTUhPSF9sN0x4dWQteVJYTXPSAeABQVVfeXFMTWZCQ3pOdTR0MXQ0djFkZzJoZGhhZWpfMjJxWS10V1M5c0x1M2VtTUpad2dGZ3N4Z0s3NEdOT1JtaTlqNTBUNFdubF9qTmZJVFNJbWFmaTl3Z2RLNkJCdUQ1cnc2STVvOXowb19ULXJQelloUHJjdF90RjVYZ05SeGU0T0pDeV9fQjdUc184YjBCdG5Ic0V4R21yemVkOElSNDlyYWJmSUVQTmRrTTJ1MTV3cVBFMmlnc0ZFVnVVMmFmaFp4Wm4tZmxhOE1vcVk2QnYwRnd0ZmJMUnFoV1YzQ2w?oc=5)
+  - Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt The Times of India
 - **[2026-12-18]** *(general)* **No welfare benefits for deleted voters? SC wants Bengal to rethink policy** — [Source](https://news.google.com/rss/articles/CBMitwFBVV95cUxONlJaeWhfY2JMV01xWWxleGtva3A0UUtZR1pqU0N1blJYWWlfUllvSkkzNy15c1JWaVV2aGl0cmtHVlU3MVZsQjQ3bzJJdDRrRnBIczE3c0x3ODZrMmJLdWFjTkY1Mmg4SkY5NzRnVlN1MXM5TDN5bXRYdm9GUjVFSnExemZMY1RGZ2FGV0gwYWV6VkVlQ2RCOEdtQTE0UXY1T3dlWm5uNHBadndUSmZaVjZZYUhtQ1XSAb4BQVVfeXFMTm9iTjdzOWRuNmN1VHk0cXhuTndQR28yak5CZmd4ZjlIR2ZnZ2hxSmZ6SjlkdUllbThkYy0wd3RBU3NEZDZGaXotZ0NUQkFfNnJheDZZNUs3dzEydEh0eFk5c3pQUUNrRWZ3dmhkTHVVVVJ6OWs5dTA1dXJ6UExTRWNJcUpCWUlLdjRwa0FGMS0zTnFMVHFnZFAwRHcwMlVOS2U4NDJJWDBTYmptVTVBLXBJaG9jRTF4dGJYeG1uUQ?oc=5)
   - No welfare benefits for deleted voters? SC wants Bengal to rethink policy The Indian Express
 - **[2026-12-18]** *(general)* **AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage** — [Source](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGVjkyQ0FSd0J4cnM5RHA0TFRJQ0VVQ2VfTUs3RlQ1c3lrcjlndkUxS2lFLWh2OHBzN29pQmd4RThIeHdJQWY4YzhKYjY5bnR5NkN2NGpoeFZLNnFocmhaN3lUd0pyMlQzZUVrdUZadEQ1YTJDYlQ1dzc0ZkxtQQ?oc=5)
@@ -55,3 +61,10 @@ Covers upcoming exam dates, syllabus/pattern alerts, PYQs, study materials, and 
   - WBPSC Livestock Development Assistant Previous Year Question Papers, Download PDF Adda247
 - **[2026-11-30]** *(general)* **WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here** — [Source](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjlDMTIxSkNTQndxYkhfemJDNkp3V0hZcHRkM1VGZlY2djZ1MnE0WklBbE56MU9HM2lna2xlNEwtOUgwSWdpaHBNMlpVRng0bFpCZE9yei1fMjhfYXZETFdKanY4cG5pZVhXN2x1a0VJdkluOEpIUElDemU1RGhfUDBRdnczWHhhaTJOdzZJWnhsT1BEVl9qR3J2NktrWVMxX2FUUFVMX0RxWUkwYWQ4UGhub0dVSlNFakFxRmxJVmdDbHhwNEVvbDdJaElzTVZkcm1fUG5QMG5jY1U3UHFSTlhsbFVKZ9IB7AFBVV95cUxQWDVKS1p4aEoyWFZ2WERwTGJFQ01lZ29UamFvMC11TUZzMEx3OFIwWG5BVm12aDF2dmFaTDZGN3preGZtWC1RZzJueVQxTnJ2Sl93Ym9vWDBiMjdBNGk3Qjd4ek1FWGVRYTlPOFFaY0Q1RmRZR1JMZVFuRjRKcTlEU2xGMTNpQXgtc1ZDQW12TlBrTWlkbXNqV3BCYm8tZzZfMXFuQUFBNW95cjlJUG9tWnZkQWpXVFpCaHRhd1R0Ul93X05OQ1h4NWx5TjRHRTJlVld4eDlwZ0ZnVHpKcHF3WG9nS3I5QzhFeVFjeQ?oc=5)
   - WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here Jagran Josh
+
+## Auto-Generated Practice MCQs (5)
+- **[Daily Update 2026-12-25] The Supreme Court of India has interpreted the 'Right to Food' as an integral part of which Fundamental Right?** → **(C) Article 21** *(The Supreme Court has consistently held that the Right to Food is an inherent component of the Right to Life guaranteed under Article 21.)*
+- **[Daily Update 2026-12-25] Which Article of the Constitution of India provides for the superintendence, direction, and control of elections by the Election Commission of India?** → **(A) Article 324** *(Article 324 of the Indian Constitution vests the superintendence, direction, and control of elections in the Election Commission.)*
+- **[Daily Update 2026-12-25] In which year was the National Food Security Act (NFSA) enacted in India to provide subsidized food grains to eligible households?** → **(C) 2013** *(The National Food Security Act was enacted in 2013 to provide subsidized food grains to approximately two-thirds of India's population.)*
+- **[Daily Update 2026-12-25] The Industrial Development Officer (IDO) cadre in West Bengal primarily functions under which Government Department?** → **(B) Department of Micro, Small and Medium Enterprises and Textiles** *(In West Bengal, Industrial Development Officers (IDO) serve under the Directorate of Micro, Small and Medium Enterprises (MSME & Textiles).)*
+- **[Daily Update 2026-12-25] In India, the 'Right to Vote' is categorized as which type of right?** → **(B) Constitutional / Legal Right** *(The Right to Vote in India is a constitutional right under Article 326 and a statutory right governed by the Representation of the People Act, 1951.)*

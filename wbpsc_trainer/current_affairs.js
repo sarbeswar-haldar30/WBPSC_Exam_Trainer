@@ -3,6 +3,160 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-25-51868",
+    "date": "2026-12-25",
+    "category": "Awards & Sports",
+    "title": "India's teenage sports stars in 2026: Vaibhav Sooryavanshi, Anahat Singh, Kumkum Mohod and others",
+    "title_bn": "",
+    "summary": "India's teenage sports stars in 2026: Vaibhav Sooryavanshi, Anahat Singh, Kumkum Mohod and others BusinessLine",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-65790",
+    "date": "2026-12-25",
+    "category": "Awards & Sports",
+    "title": "MKU drops rifle shooting from sports calendar, medal aspirants left in limbo",
+    "title_bn": "",
+    "summary": "MKU drops rifle shooting from sports calendar, medal aspirants left in limbo The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-37991",
+    "date": "2026-12-25",
+    "category": "West Bengal",
+    "title": "কলকাতা ও শহরতলিতে বাড়তে পারে বাসভাড়া! ৭০% বৃদ্ধির দাবি মালিকদের, কী ভাবছে রাজ্য সরকার?",
+    "title_bn": "কলকাতা ও শহরতলিতে বাড়তে পারে বাসভাড়া! ৭০% বৃদ্ধির দাবি মালিকদের, কী ভাবছে রাজ্য সরকার?",
+    "summary": "কলকাতা ও শহরতলিতে বাড়তে পারে বাসভাড়া! ৭০% বৃদ্ধির দাবি মালিকদের, কী ভাবছে রাজ্য সরকার? News18 Bengali",
+    "summary_bn": "কলকাতা ও শহরতলিতে বাড়তে পারে বাসভাড়া! ৭০% বৃদ্ধির দাবি মালিকদের, কী ভাবছে রাজ্য সরকার? News18 Bengali",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-11535",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "Muted Christmas celebrations in West Bengal",
+    "title_bn": "",
+    "summary": "Muted Christmas celebrations in West Bengal The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-85484",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "Mamata Banerjee hits out at West Bengal govt, says administration \"has turned from a protector into a predator\"",
+    "title_bn": "",
+    "summary": "Mamata Banerjee hits out at West Bengal govt, says administration \"has turned from a protector into a predator\" ANI News",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-97024",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "SC acquits 2 brothers after 43 years, reduces attempt-to-murder conviction to hurt",
+    "title_bn": "",
+    "summary": "SC acquits 2 brothers after 43 years, reduces attempt-to-murder conviction to hurt Telegraph India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-55542",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "SC flags lack of menstrual hygiene facilities in schools, seeks time-bound action from States",
+    "title_bn": "",
+    "summary": "SC flags lack of menstrual hygiene facilities in schools, seeks time-bound action from States The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-30348",
+    "date": "2026-12-24",
+    "category": "International",
+    "title": "Pope Hopes \"Peace Of Christmas\" Will Spread Around The World",
+    "title_bn": "",
+    "summary": "Pope Hopes \"Peace Of Christmas\" Will Spread Around The World NDTV Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters Pope at Audience: Let us be filled with wonder at Child Jesus Vatican News 'You are all brothers': Pope Leo XIV delivers powerful message of unity on Christmas Eve Firstpost St. Peter’s Square Radiates Christmas Spirit as Pope Leo XIV Set to Deliver Message of Peace and Hope Hindusthan Samachar English",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-79622",
+    "date": "2026-12-24",
+    "category": "International",
+    "title": "WhatsApp-Arattai interoperability should be mandatory for Made-in-India platforms: Vaishnaw",
+    "title_bn": "",
+    "summary": "WhatsApp-Arattai interoperability should be mandatory for Made-in-India platforms: Vaishnaw Moneycontrol.com IT Ministry publishes ‘online safety’ consultation paper mooting VPN registration, WhatsApp interoperability The Hindu Govt proposes AI content labels, bot disclosures and opt-out from online recommendations Telegraph India Why India’s plan for your social media feed could worry Big Tech The Indian Express Platforms to disclose algorithm changes, verify users—Centre’s 2,000-page online safety paper ThePrint",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-45015",
+    "date": "2026-12-24",
+    "category": "International",
+    "title": "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing...",
+    "title_bn": "",
+    "summary": "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing... Live Law Justices Girish Kathpalia and Manoj Jain retire from Delhi High Court Bar and Bench \"Thought Of Killing Self\": Retiring Delhi Judge Alleges 'Insult' By Collegium NDTV Outgoing Delhi HC Justice Kathpalia Says He Was Slaughtered With Dagger of Injustice TheWire.in High Court judge criticises Collegium for superseding his elevation twice The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-61712",
+    "date": "2026-12-24",
+    "category": "Awards & Sports",
+    "title": "Sports Minister Mansukh Mandaviya says World Girmitya Games 2027 will strengthen India's sporting and cultural connect with global Indian diaspora",
+    "title_bn": "",
+    "summary": "Sports Minister Mansukh Mandaviya says World Girmitya Games 2027 will strengthen India's sporting and cultural connect with global Indian diaspora ANI News",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-28117",
+    "date": "2026-12-24",
+    "category": "West Bengal",
+    "title": "কলকাতায় প্রথম ওয়ার্ল্ড গিরমিটিয়া গেমসের সূচনা অনুষ্ঠানে পশ্চিমবঙ্গের মুখ্যমন্ত্রী শ্রী শুভেন্দু অধিকারী বলেন, ‘এটি ভারতীয় ঐতিহ্যকে তুলে ধরার এক বড় উদ্যোগ’",
+    "title_bn": "কলকাতায় প্রথম ওয়ার্ল্ড গিরমিটিয়া গেমসের সূচনা অনুষ্ঠানে পশ্চিমবঙ্গের মুখ্যমন্ত্রী শ্রী শুভেন্দু অধিকারী বলেন, ‘এটি ভারতীয় ঐতিহ্যকে তুলে ধরার এক বড় উদ্যোগ’",
+    "summary": "কলকাতায় প্রথম ওয়ার্ল্ড গিরমিটিয়া গেমসের সূচনা অনুষ্ঠানে পশ্চিমবঙ্গের মুখ্যমন্ত্রী শ্রী শুভেন্দু অধিকারী বলেন, ‘এটি ভারতীয় ঐতিহ্যকে তুলে ধরার এক বড় উদ্যোগ’ Press Information Bureau",
+    "summary_bn": "কলকাতায় প্রথম ওয়ার্ল্ড গিরমিটিয়া গেমসের সূচনা অনুষ্ঠানে পশ্চিমবঙ্গের মুখ্যমন্ত্রী শ্রী শুভেন্দু অধিকারী বলেন, ‘এটি ভারতীয় ঐতিহ্যকে তুলে ধরার এক বড় উদ্যোগ’ Press Information Bureau",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-96483",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "Mobile Covers to Get Costlier: সস্তায় মোবাইল কভার কেনার দিন শেষ? চিনা আমদানিতে বাড়তি শুল্ক ভারতের",
+    "title_bn": "Mobile Covers to Get Costlier: সস্তায় মোবাইল কভার কেনার দিন শেষ? চিনা আমদানিতে বাড়তি শুল্ক ভারতের",
+    "summary": "Mobile Covers to Get Costlier: সস্তায় মোবাইল কভার কেনার দিন শেষ? চিনা আমদানিতে বাড়তি শুল্ক ভারতের AajTak Bangla",
+    "summary_bn": "Mobile Covers to Get Costlier: সস্তায় মোবাইল কভার কেনার দিন শেষ? চিনা আমদানিতে বাড়তি শুল্ক ভারতের AajTak Bangla",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-20934",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "Sheikh Hasina Extradition Bangladesh Government: শেখ হাসিনার দেশে ফেরা নিয়ে কী বলছে বাংলাদেশ? জানালেন প্রেস মিনিস্টার, তারেক রহমানের ভারত সফর নিয়েও ইঙ্গিত",
+    "title_bn": "Sheikh Hasina Extradition Bangladesh Government: শেখ হাসিনার দেশে ফেরা নিয়ে কী বলছে বাংলাদেশ? জানালেন প্রেস মিনিস্টার, তারেক রহমানের ভারত সফর নিয়েও ইঙ্গিত",
+    "summary": "Sheikh Hasina Extradition Bangladesh Government: শেখ হাসিনার দেশে ফেরা নিয়ে কী বলছে বাংলাদেশ? জানালেন প্রেস মিনিস্টার, তারেক রহমানের ভারত সফর নিয়েও ইঙ্গিত News18 Bengali",
+    "summary_bn": "Sheikh Hasina Extradition Bangladesh Government: শেখ হাসিনার দেশে ফেরা নিয়ে কী বলছে বাংলাদেশ? জানালেন প্রেস মিনিস্টার, তারেক রহমানের ভারত সফর নিয়েও ইঙ্গিত News18 Bengali",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-24-76415",
     "date": "2026-12-24",
     "category": "West Bengal",
