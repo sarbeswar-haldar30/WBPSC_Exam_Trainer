@@ -138,6 +138,14 @@
     let curWeekTotal = 0, curWeekOk = 0, prevWeekTotal = 0, prevWeekOk = 0;
     const oneWeek = 7 * DAY_MS;
 
+    function localDayKey(tsOrDate) {
+      const d = tsOrDate instanceof Date ? tsOrDate : new Date(tsOrDate);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
     attempts.forEach(a => {
       total++;
       if (a.ok) correct++;
@@ -152,7 +160,7 @@
       if (a.ok) byTopic[tKey].ok++;
 
       if (a.ts) {
-        daysActive.add(new Date(a.ts).toISOString().slice(0, 10));
+        daysActive.add(localDayKey(a.ts));
         const age = nowTs - a.ts;
         if (age <= oneWeek) {
           curWeekTotal++;
@@ -185,14 +193,14 @@
       .filter(([, r]) => (r.mistakes || 0) >= 2 && !r.mastered)
       .map(([id]) => id);
 
-    // Consecutive study streak ending today (or yesterday)
+    // Consecutive study streak ending today (or yesterday) in local timezone
     let streak = 0;
     const cursor = new Date();
     cursor.setHours(0, 0, 0, 0);
-    if (!daysActive.has(cursor.toISOString().slice(0, 10))) {
+    if (!daysActive.has(localDayKey(cursor))) {
       cursor.setDate(cursor.getDate() - 1);
     }
-    while (daysActive.has(cursor.toISOString().slice(0, 10))) {
+    while (daysActive.has(localDayKey(cursor))) {
       streak++;
       cursor.setDate(cursor.getDate() - 1);
     }
@@ -314,7 +322,25 @@
         }).join("")
       : `<p class="muted" style="margin:0;">${tx("No active mistakes in this filter. Keep practicing!", "এই ফিল্টারে কোনো সক্রিয় ভুল প্রশ্ন নেই।")}</p>`;
 
+    const firstTimeBanner = analytics.total === 0
+      ? `
+      <div class="card" style="border-left:4px solid var(--primary);margin-bottom:16px;">
+        <h3 style="margin:0 0 6px;">${tx("Welcome to Smart Learning!", "স্মার্ট লার্নিংয়ে স্বাগতম!")}</h3>
+        <p style="margin:0 0 10px;font-size:0.9rem;">
+          ${tx(
+            "Complete your first quiz or practice drill to unlock personalised weak-area detection, your Mistake Notebook, spaced-repetition scheduling, and weekly trend tracking. Reliable subject classifications require at least 10 attempted questions per subject.",
+            "ব্যক্তিগত দুর্বল বিষয় শনাক্তকরণ, ভুলের নোটবুক, স্পেসড রিপিটিশন এবং সাপ্তাহিক উন্নতির বিশ্লেষণ চালু করতে আপনার প্রথম কুইজ বা অনুশীলন শেষ করুন। প্রতিটি বিষয়ে নির্ভরযোগ্য বিশ্লেষণের জন্য ন্যূনতম ১০টি প্রশ্ন সমাধান করা প্রয়োজন।"
+          )}
+        </p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button class="btn primary small" id="sl-first-start">${tx("Start 10Q Practice Session", "১০টি প্রশ্নের অনুশীলন শুরু করুন")}</button>
+          <span class="muted" style="font-size:0.78rem;">${tx("Saved locally on this browser.", "এই ব্রাউজারে লোকালি সংরক্ষিত হয়।")}</span>
+        </div>
+      </div>`
+      : "";
+
     container.innerHTML = `
+      ${firstTimeBanner}
       <div class="hero-stats" style="margin-bottom:16px;flex-wrap:wrap;">
         <div class="stat-pill"><span>${analytics.prepScore}%</span><small>${tx("Prep Index*", "প্রস্তুতি সূচক*")}</small></div>
         <div class="stat-pill"><span>${analytics.total}</span><small>${tx("Attempts", "মোট চেষ্টা")}</small></div>
@@ -372,6 +398,11 @@
     `;
 
     // Wire events
+    document.getElementById("sl-first-start")?.addEventListener("click", () => {
+      if (typeof startQuiz === "function") {
+        startQuiz({ title: "First Smart Practice (10Q)", subject: "ALL", count: 10, pos: 1, neg: 0.25, mins: 12, instant: true });
+      }
+    });
     document.getElementById("sl-daily-mins")?.addEventListener("change", e => {
       const m = parseInt(e.target.value, 10) || 60;
       writeJson(LS_PREFS, { dailyMins: m });

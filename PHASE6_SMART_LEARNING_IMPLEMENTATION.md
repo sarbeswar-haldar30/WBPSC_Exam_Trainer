@@ -39,6 +39,7 @@
 - Unit tests (`new user`, `<10 attempts`, `Strong`, `Weak`, `SRS 1→3→7→14d`, `daily plan 60m`, `weekly trend`): **PASS**
 - Cross-device Supabase sync of `smart_learning_state`: **NOT TESTED** (run `supabase_smart_learning_migration.sql` manually if you want cloud backup of Smart Learning state).
 
-## 6. Remaining Limitations
-- Currently persists Smart Learning state in `localStorage`; cloud sync of `smart_learning_state` requires applying the optional migration and wiring push/pull inside `cloud_sync.js`.
-- Interactive browser click verification was not run in this turn; perform a hard refresh (`Cmd+Shift+R`) after deployment to test the **Smart Learning** tab visually.
+## 6. Remaining Limitations & Phase 6.1 Findings
+- Smart Learning is currently **`localStorage`-only** (`cloud_sync.js` does not yet sync `wbpsc_sl_*` to `public.smart_learning_state`). Cross-device sync requires applying `supabase_smart_learning_migration.sql` and wiring push/pull inside `cloud_sync.js`.
+- **Phase 6.1 fix:** Replaced UTC `toISOString().slice(0,10)` with `localDayKey()` so study streaks work accurately in IST (`+05:30`), and added a bilingual zero-data welcome card with a 1-click **`Start 10Q Practice Session`** button.
+- See [PHASE6_1_VALIDATION_REPORT.md](PHASE6_1_VALIDATION_REPORT.md) for full test results.
