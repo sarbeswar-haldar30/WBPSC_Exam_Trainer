@@ -74,7 +74,7 @@ window.WBPSC_STUDY = {
       ],
       focus: "Unique 7-part official syllabus (Advt. 15/2024): Mental Ability & Arithmetic (20), English (15), Environmental Issues & Renewable Energy (15), Physical Science (15), Industrial Scenario & Potential in WB (15), Industrial Safety & Pollution Control (10), and Elementary Computer Knowledge (10).",
       focus_bn: "IDO-এর ৭টি নির্ধারিত বিভাগ (Advt. 15/2024): রিজনিং ও পাটিগণিত (২০), ইংরেজি (১৫), পরিবেশ ও পুনর্নবীকরণযোগ্য শক্তি (১৫), ভৌতবিজ্ঞান (১৫), পশ্চিমবঙ্গের শিল্প পরিস্থিতি ও MSME সম্ভাবনা (১৫), শিল্প নিরাপত্তা ও দূষণ নিয়ন্ত্রণ (১০) এবং প্রাথমিক কম্পিউটার জ্ঞান (১০)।",
-      modules: ["Reasoning", "Arithmetic", "IDO_Industry_Safety", "Computer", "Science", "English"]
+      modules: ["Reasoning", "Arithmetic", "IDO_Industry_Safety", "IDO_Environment", "Computer", "Science", "English"]
     }
   ],
 
@@ -739,6 +739,56 @@ window.WBPSC_STUDY = {
             <li><strong>ক্রম ও অবস্থান:</strong> মোট সংখ্যা = (বাম দিকের স্থান + ডান দিকের স্থান) − ১।</li>
             <li><strong>ঘড়ি ও ক্যালেন্ডার:</strong> কাঁটা দুটির কোণ = |30H − 5.5M|। সাধারণ বছরে ১টি ও লিপ ইয়ারে ২টি অতিরিক্ত দিন (Odd day) থাকে।</li>
             <li><strong>ছক্কা (Dice):</strong> স্ট্যান্ডার্ড ডাইসে বিপরীত তলের যোগফল ৭।</li>
+          </ul>`
+        }
+      ]
+    },
+
+    // ==================== 10B. IDO: ENVIRONMENTAL ISSUES & RENEWABLE ENERGY ====================
+    {
+      id: "IDO_Environment",
+      title: "Environmental Issues & Renewable Energy",
+      title_bn: "পরিবেশগত সমস্যা ও নবীকরণযোগ্য শক্তি",
+      examTag: "WBPSC IDO (15 Marks, Advt. 15/2024)",
+      sections: [
+        {
+          heading: "1. Pollution, Climate Change & Environmental Laws in India",
+          heading_bn: "১. দূষণ, জলবায়ু পরিবর্তন ও ভারতের পরিবেশ আইন",
+          body: `<ul>
+            <li><strong>Air Pollution &amp; AQI:</strong> Key pollutants tracked under India's National Air Quality Index (NAQI) include PM2.5, PM10, NO<sub>2</sub>, SO<sub>2</sub>, CO, O<sub>3</sub>, NH<sub>3</sub>, and Pb.</li>
+            <li><strong>Greenhouse Effect &amp; Global Warming:</strong> Primary greenhouse gases — CO<sub>2</sub>, Methane (CH<sub>4</sub>), Nitrous Oxide (N<sub>2</sub>O), CFCs/HFCs, and water vapour.</li>
+            <li><strong>Ozone Layer Depletion:</strong> Caused mainly by CFCs/halons in the stratosphere. Protected globally by the <strong>Montreal Protocol (1987)</strong>.</li>
+            <li><strong>Key International Agreements:</strong> Stockholm Conference (1972), Earth Summit Rio (1992), Kyoto Protocol (1997), <strong>Paris Agreement (2015)</strong> (limit warming well below 2°C, aim for 1.5°C).</li>
+            <li><strong>Key Indian Acts:</strong> Wildlife Protection Act (1972), Water Act (1974), Air Act (1981), <strong>Environment (Protection) Act (1986)</strong>, National Green Tribunal Act (2010).</li>
+            <li><strong>Industrial Waste Management:</strong> Effluent Treatment Plants (ETPs), Common Effluent Treatment Plants (CETPs), hazardous waste disposal, and Zero Liquid Discharge (ZLD) norms regulated by <strong>CPCB</strong> and <strong>WBPCB</strong>.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>বায়ু দূষণ ও AQI:</strong> ভারতের জাতীয় বায়ু মান সূচক (NAQI)-এ PM2.5, PM10, NO<sub>2</sub>, SO<sub>2</sub>, CO, O<sub>3</sub>, NH<sub>3</sub> এবং Pb পরিমাপ করা হয়।</li>
+            <li><strong>গ্রিনহাউস গ্যাস ও বিশ্ব উষ্ণায়ন:</strong> প্রধান গ্রিনহাউস গ্যাসগুলি হলো CO<sub>2</sub>, মিথেন (CH<sub>4</sub>), নাইট্রাস অক্সাইড (N<sub>2</sub>O), CFC এবং জলীয় বাষ্প।</li>
+            <li><strong>ওজোন স্তর ক্ষয়:</strong> স্ট্র্যাটোস্ফিয়ারে CFC-এর কারণে ওজোন স্তর ক্ষয় হয়। এটি রক্ষার জন্য <strong>মন্ট্রিল প্রোটোকল (১৯৮৭)</strong> স্বাক্ষরিত হয়।</li>
+            <li><strong>আন্তর্জাতিক পরিবেশ চুক্তি:</strong> স্টকহোম সম্মেলন (১৯৭২), রিও আর্থ সামিট (১৯৯২), কিয়োটো প্রোটোকল (১৯৯৭), <strong>প্যারিস চুক্তি (২০১৫)</strong>।</li>
+            <li><strong>ভারতের প্রধান পরিবেশ আইন:</strong> বন্যপ্রাণী সংরক্ষণ আইন (১৯৭২), জল দূষণ আইন (১৯৭৪), বায়ু দূষণ আইন (১৯৮১), <strong>পরিবেশ সুরক্ষা আইন (১৯৮৬)</strong>, ন্যাশনাল গ্রিন ট্রাইব্যুনাল (NGT) আইন (২০১০)।</li>
+            <li><strong>শিল্পবর্জ্য ব্যবস্থাপনা:</strong> ETP, CETP এবং Zero Liquid Discharge (ZLD) নিয়মাবলী কেন্দ্রীয় (<strong>CPCB</strong>) ও রাজ্য দূষণ নিয়ন্ত্রণ পর্ষদ (<strong>WBPCB</strong>) দ্বারা নিয়ন্ত্রিত হয়।</li>
+          </ul>`
+        },
+        {
+          heading: "2. Renewable & Non-Conventional Energy Sources",
+          heading_bn: "২. নবীকরণযোগ্য ও অপ্রচলিত শক্তির উৎস",
+          body: `<ul>
+            <li><strong>Solar Energy:</strong> Photovoltaic (PV) cells convert sunlight directly into electricity using semiconductor materials (mainly silicon). India co-founded the <strong>International Solar Alliance (ISA)</strong>, headquartered in Gurugram.</li>
+            <li><strong>Wind Energy:</strong> Kinetic energy of wind drives turbines. Leading Indian states include Gujarat, Tamil Nadu, Karnataka, and Maharashtra.</li>
+            <li><strong>Hydro, Biomass &amp; Biogas:</strong> Biogas mainly contains <strong>Methane (CH<sub>4</sub>, ~55–65%)</strong> and CO<sub>2</sub> produced by anaerobic digestion of organic waste.</li>
+            <li><strong>Geothermal &amp; Tidal Energy:</strong> Geothermal energy uses Earth's internal heat (e.g., Puga Valley, Ladakh). Tidal energy exploits ocean tides (e.g., Gulf of Kutch, Sundarbans potential).</li>
+            <li><strong>India's Climate Targets (Panchamrit):</strong> 500 GW non-fossil fuel electricity capacity by 2030 and <strong>Net-Zero emissions by 2070</strong>.</li>
+            <li><strong>West Bengal Renewable Initiatives:</strong> West Bengal Renewable Energy Development Agency (<strong>WBREDA</strong>) promotes solar parks, rooftop solar, and rural biogas projects.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>সৌরশক্তি:</strong> ফটোভোলটাইক (PV) সেল সূর্যালোককে সরাসরি বিদ্যুতে রূপান্তরিত করে (প্রধান উপাদান সিলিকন)। <strong>ইন্টারন্যাশনাল সোলার অ্যালায়েন্স (ISA)</strong>-এর সদর দপ্তর গুরুগ্রামে।</li>
+            <li><strong>বায়ুশক্তি:</strong> বায়ুর গতিশক্তি টারবাইনের মাধ্যমে বিদ্যুতে রূপান্তরিত হয়। ভারতের অগ্রণী রাজ্য: গুজরাট, তামিলনাড়ু, কর্ণাটক ও মহারাষ্ট্র।</li>
+            <li><strong>জলবিদ্যুৎ, বায়োমাস ও বায়োগ্যাস:</strong> বায়োগ্যাসের প্রধান উপাদান <strong>মিথেন (CH<sub>4</sub>, প্রায় ৫৫–৬৫%)</strong> ও CO<sub>2</sub>।</li>
+            <li><strong>ভূ-তাপীয় ও জোয়ার-ভাটা শক্তি:</strong> ভূ-তাপীয় শক্তি (যেমন— লাদাখের পুগা ভ্যালি) এবং জোয়ার-ভাটা শক্তি (কচ্ছ উপসাগর, সুন্দরবন অঞ্চল)।</li>
+            <li><strong>ভারতের লক্ষ্যমাত্রা (পঞ্চামৃত):</strong> ২০৩০ সালের মধ্যে ৫০০ গিগাওয়াট অ-জীবাশ্ম জ্বালানি বিদ্যুৎ ক্ষমতা এবং <strong>২০৭০ সালের মধ্যে নেট-জিরো কার্বন নিঃসরণ</strong>।</li>
+            <li><strong>পশ্চিমবঙ্গের উদ্যোগ:</strong> <strong>WBREDA</strong> রাজ্যে সোলার পার্ক, রুফটপ সোলার ও গ্রামীণ বায়োগ্যাস প্রকল্প পরিচালনা করে।</li>
           </ul>`
         }
       ]

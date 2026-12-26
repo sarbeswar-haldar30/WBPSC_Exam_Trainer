@@ -556,21 +556,33 @@ def main():
     if sb_url and sb_secret:
         try:
             ca_entries = load_js_json(CA_JS, "WBPSC_CA", [])
-            ca_rows = [
-                {
+            # Never overwrite existing non-empty Bengali translations in Supabase with blank strings!
+            existing_bn_map = {}
+            try:
+                cur_ca = supabase_select(sb_url, sb_secret, "current_affairs?select=id,title_bn,summary_bn")
+                for r in cur_ca:
+                    if r.get("id") and (r.get("title_bn") or r.get("summary_bn")):
+                        existing_bn_map[r["id"]] = (r.get("title_bn", ""), r.get("summary_bn", ""))
+            except Exception:
+                pass
+            ca_rows = []
+            for e in ca_entries[:60]:
+                if not (e.get("id") and e.get("title")):
+                    continue
+                old_tbn, old_sbn = existing_bn_map.get(e["id"], ("", ""))
+                tbn = e.get("title_bn", "") or old_tbn
+                sbn = e.get("summary_bn", "") or old_sbn
+                ca_rows.append({
                     "id": e["id"],
                     "date": e.get("date", datetime.date.today().isoformat()),
                     "category": e.get("category", "National"),
                     "title": e.get("title", ""),
-                    "title_bn": e.get("title_bn", ""),
+                    "title_bn": tbn,
                     "summary": e.get("summary", ""),
-                    "summary_bn": e.get("summary_bn", ""),
+                    "summary_bn": sbn,
                     "exam_tip": e.get("examTip", ""),
                     "mcq": e.get("mcq"),
-                }
-                for e in ca_entries[:60]
-                if e.get("id") and e.get("title")
-            ]
+                })
             n_ca = supabase_upsert(sb_url, sb_secret, "current_affairs", ca_rows)
 
             su_rows = [
