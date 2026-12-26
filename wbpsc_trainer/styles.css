@@ -974,3 +974,85 @@ input[type="text"], input[type="date"], textarea {
   font-size: 0.9rem;
 }
 
+/* User Profile Section inside Cloud Account Modal */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+.profile-avatar-wrap {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--primary);
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.profile-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.profile-avatar-fallback {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+.profile-header-info {
+  min-width: 0;
+  word-break: break-word;
+}
+.profile-section {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+.profile-section:last-of-type {
+  border-bottom: none;
+  padding-bottom: 4px;
+}
+.profile-section-title {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+}
+.profile-photo-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.profile-label {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+#profile-new-password, #profile-confirm-password {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+.cloud-btn .btn-avatar {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  object-fit: cover;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+#cloud-modal .modal-card {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+

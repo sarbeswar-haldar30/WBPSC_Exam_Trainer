@@ -25,12 +25,58 @@
     msgBox.className = `cloud-msg ${isError ? "error" : "ok"} ${text ? "" : "hidden"}`;
   }
 
+  function getProfileName() {
+    const metaName = currentUser?.user_metadata?.display_name || "";
+    return (localStorage.getItem("wbpsc_student_name") || metaName || "").trim();
+  }
+
+  function getProfileAvatar() {
+    const metaAvatar = currentUser?.user_metadata?.avatar_dataurl || "";
+    return (localStorage.getItem("wbpsc_avatar_dataurl") || metaAvatar || "").trim();
+  }
+
+  function renderProfilePreview() {
+    const name = getProfileName();
+    const avatar = getProfileAvatar();
+    const nameInput = document.getElementById("profile-name-input");
+    const headingEl = document.getElementById("profile-display-heading");
+    const imgEl = document.getElementById("profile-avatar-img");
+    const fbEl = document.getElementById("profile-avatar-fallback");
+    const removeBtn = document.getElementById("btn-profile-remove-photo");
+
+    if (nameInput && document.activeElement !== nameInput) nameInput.value = name;
+    if (headingEl) headingEl.textContent = name || "Candidate";
+    if (imgEl && fbEl) {
+      if (avatar && avatar.startsWith("data:image/")) {
+        imgEl.src = avatar;
+        imgEl.classList.remove("hidden");
+        fbEl.classList.add("hidden");
+        if (removeBtn) removeBtn.classList.remove("hidden");
+      } else {
+        imgEl.removeAttribute("src");
+        imgEl.classList.add("hidden");
+        fbEl.classList.remove("hidden");
+        if (removeBtn) removeBtn.classList.add("hidden");
+      }
+    }
+  }
+
   function updateCloudButton() {
     if (!cloudBtn) return;
     if (currentUser) {
-      cloudBtn.textContent = "☁ Synced";
+      const name = getProfileName();
+      const avatar = getProfileAvatar();
+      cloudBtn.innerHTML = "";
+      if (avatar && avatar.startsWith("data:image/")) {
+        const img = document.createElement("img");
+        img.src = avatar;
+        img.alt = "";
+        img.className = "btn-avatar";
+        cloudBtn.appendChild(img);
+      }
+      cloudBtn.appendChild(document.createTextNode(name ? name.split(/\s+/)[0].slice(0, 12) : "☁ Synced"));
       cloudBtn.classList.add("synced");
-      cloudBtn.title = `Signed in as ${currentUser.email}`;
+      cloudBtn.title = `Signed in as ${currentUser.email} — click to open Profile & Sync`;
     } else if (isConfigured) {
       cloudBtn.textContent = "☁ Sign In";
       cloudBtn.classList.remove("synced");
@@ -56,6 +102,7 @@
       accountBox.classList.remove("hidden");
       document.getElementById("cloud-user-email").textContent = currentUser.email;
       document.getElementById("cloud-last-sync").textContent = lastSynced || "Not synced yet in this session";
+      renderProfilePreview();
     } else {
       accountBox.classList.add("hidden");
       authForm.classList.remove("hidden");
@@ -90,6 +137,138 @@
     authMode = "signup";
     renderModalState();
   });
+
+  // ---- User Profile: Avatar Upload, Display Name & Password ----
+  function resizeAvatarFile(file) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onerror = () => reject(new Error("Could not read image file."));
+      reader.onload = () => {
+        const img = new Image();
+        img.onerror = () => reject(new Error("Invalid image file."));
+        img.onload = () => {
+          const size = 160;
+          const canvas = document.createElement("canvas");
+          canvas.width = size;
+          canvas.height = size;
+          const ctx = canvas.getContext("2d");
+          const minSide = Math.min(img.width, img.height);
+          const sx = (img.width - minSide) / 2;
+          const sy = (img.height - minSide) / 2;
+          ctx.drawImage(img, sx, sy, minSide, minSide, 0, 0, size, size);
+          resolve(canvas.toDataURL("image/jpeg", 0.78));
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+
+  async function saveProfileToCloud(name, avatarDataUrl) {
+    if (typeof name === "string") {
+      localStorage.setItem("wbpsc_student_name", name);
+      if (typeof setStudentName === "function") setStudentName(name);
+    }
+    if (typeof avatarDataUrl === "string") {
+      if (avatarDataUrl) localStorage.setItem("wbpsc_avatar_dataurl", avatarDataUrl);
+      else localStorage.removeItem("wbpsc_avatar_dataurl");
+    }
+    renderProfilePreview();
+    updateCloudButton();
+
+    if (!supabaseClient || !currentUser) {
+      setMsg("Profile saved on this device.", false);
+      return;
+    }
+    try {
+      const meta = {
+        display_name: (localStorage.getItem("wbpsc_student_name") || "").trim(),
+        avatar_dataurl: (localStorage.getItem("wbpsc_avatar_dataurl") || "").trim()
+      };
+      const { data, error } = await supabaseClient.auth.updateUser({ data: meta });
+      if (error) throw error;
+      if (data && data.user) currentUser = data.user;
+      await syncNow();
+      setMsg("Profile saved & synced! Ready for leaderboards.", false);
+    } catch (err) {
+      setMsg(`Saved locally, cloud update failed: ${err.message}`, true);
+    }
+  }
+
+  const avatarInput = document.getElementById("profile-avatar-input");
+  const uploadAvatarBtn = document.getElementById("btn-profile-upload");
+  const removeAvatarBtn = document.getElementById("btn-profile-remove-photo");
+  const saveProfileBtn = document.getElementById("btn-profile-save");
+  const updatePwdBtn = document.getElementById("btn-profile-password");
+
+  if (uploadAvatarBtn && avatarInput) {
+    uploadAvatarBtn.addEventListener("click", () => avatarInput.click());
+    avatarInput.addEventListener("change", async () => {
+      const file = avatarInput.files && avatarInput.files[0];
+      if (!file) return;
+      if (!file.type.startsWith("image/")) {
+        setMsg("Please choose an image file (JPG, PNG, WebP).", true);
+        return;
+      }
+      try {
+        setMsg("Processing photo...", false);
+        const dataUrl = await resizeAvatarFile(file);
+        await saveProfileToCloud(undefined, dataUrl);
+      } catch (err) {
+        setMsg(err.message || "Could not process image.", true);
+      } finally {
+        avatarInput.value = "";
+      }
+    });
+  }
+
+  if (removeAvatarBtn) {
+    removeAvatarBtn.addEventListener("click", async () => {
+      await saveProfileToCloud(undefined, "");
+    });
+  }
+
+  if (saveProfileBtn) {
+    saveProfileBtn.addEventListener("click", async () => {
+      const input = document.getElementById("profile-name-input");
+      const name = (input ? input.value : "").trim();
+      if (!name) {
+        setMsg("Please enter a display name.", true);
+        return;
+      }
+      setMsg("Saving profile...", false);
+      await saveProfileToCloud(name, undefined);
+    });
+  }
+
+  if (updatePwdBtn) {
+    updatePwdBtn.addEventListener("click", async () => {
+      if (!supabaseClient || !currentUser) {
+        setMsg("Please sign in first to change your password.", true);
+        return;
+      }
+      const p1 = (document.getElementById("profile-new-password")?.value || "");
+      const p2 = (document.getElementById("profile-confirm-password")?.value || "");
+      if (p1.length < 6) {
+        setMsg("Password must be at least 6 characters.", true);
+        return;
+      }
+      if (p1 !== p2) {
+        setMsg("Passwords do not match.", true);
+        return;
+      }
+      setMsg("Updating password...", false);
+      try {
+        const { error } = await supabaseClient.auth.updateUser({ password: p1 });
+        if (error) throw error;
+        document.getElementById("profile-new-password").value = "";
+        document.getElementById("profile-confirm-password").value = "";
+        setMsg("Password updated successfully!", false);
+      } catch (err) {
+        setMsg(`Password update failed: ${err.message}`, true);
+      }
+    });
+  }
 
   function readLocalPayload() {
     return {
@@ -145,6 +324,8 @@
     if (merged.student_name && typeof setStudentName === "function") {
       setStudentName(merged.student_name);
     }
+    renderProfilePreview();
+    updateCloudButton();
   }
 
   async function syncNow() {

@@ -38,7 +38,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="logo.svg" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=20261225e" />
+  <link rel="stylesheet" href="styles.css?v=20261226a" />
   <script>
     window.MathJax = {
       tex: {
@@ -706,11 +706,41 @@
       </form>
 
       <div id="cloud-account-box" class="hidden">
-        <p style="margin:0 0 6px;">Signed in as <strong id="cloud-user-email"></strong></p>
-        <p class="muted" style="margin:0 0 14px;font-size:0.85rem;" id="cloud-last-sync"></p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn primary" id="btn-cloud-sync-now">🔄 Sync Now</button>
-          <button class="btn outline" id="btn-cloud-signout">Sign Out</button>
+        <div class="profile-header">
+          <div class="profile-avatar-wrap">
+            <img id="profile-avatar-img" class="profile-avatar hidden" alt="Profile picture" />
+            <span id="profile-avatar-fallback" class="profile-avatar-fallback" aria-hidden="true">👤</span>
+          </div>
+          <div class="profile-header-info">
+            <p style="margin:0 0 2px;"><strong id="profile-display-heading">Candidate</strong></p>
+            <p class="muted" style="margin:0 0 2px;font-size:0.82rem;" id="cloud-user-email"></p>
+            <p class="muted" style="margin:0;font-size:0.78rem;" id="cloud-last-sync"></p>
+          </div>
+        </div>
+
+        <div class="profile-section">
+          <h4 class="profile-section-title">Profile Settings <span class="muted" style="font-weight:400;">(used for Exam Leaderboard)</span></h4>
+          <div class="profile-photo-actions">
+            <input type="file" id="profile-avatar-input" accept="image/*" class="hidden" />
+            <button type="button" class="btn outline small" id="btn-profile-upload">📷 Upload Photo</button>
+            <button type="button" class="btn outline small" id="btn-profile-remove-photo">Remove</button>
+          </div>
+          <label class="profile-label" for="profile-name-input">Display Name</label>
+          <input type="text" id="profile-name-input" maxlength="40" placeholder="Enter your name for the leaderboard" />
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+            <button type="button" class="btn primary small" id="btn-profile-save">💾 Save Profile</button>
+            <button type="button" class="btn outline small" id="btn-cloud-sync-now">🔄 Sync Now</button>
+            <button type="button" class="btn outline small" id="btn-cloud-signout">Sign Out</button>
+          </div>
+        </div>
+
+        <div class="profile-section">
+          <h4 class="profile-section-title">Change Password</h4>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <input type="password" id="profile-new-password" placeholder="New password (min 6 chars)" minlength="6" autocomplete="new-password" />
+            <input type="password" id="profile-confirm-password" placeholder="Confirm new password" minlength="6" autocomplete="new-password" />
+          </div>
+          <button type="button" class="btn outline small" id="btn-profile-password" style="margin-top:10px;">🔒 Update Password</button>
         </div>
       </div>
 
@@ -727,6 +757,6 @@
   <script src="app.js?v=20261225e"></script>
   <script src="smart_learning.js?v=20261225e"></script>
   <script src="verification.js?v=20261224f"></script>
-  <script src="cloud_sync.js?v=20261224c"></script>
+  <script src="cloud_sync.js?v=20261226a"></script>
 </body>
 </html>
