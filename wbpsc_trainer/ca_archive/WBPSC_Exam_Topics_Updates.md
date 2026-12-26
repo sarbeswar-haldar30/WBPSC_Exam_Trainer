@@ -1,5 +1,29 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2026-12-26] (WBPSC Exams & Notifications) WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper PDF
+
+WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper PDF Adda247
+
+---
+
+## [2026-12-25] (WB Schemes & Governance) To boost West Bengal manufacturing, ADB calls for $21-billion policy push
+
+To boost West Bengal manufacturing, ADB calls for $21-billion policy push The Indian Express
+
+---
+
+## [2026-12-25] (Polity, Economy & Science) From SIR to euthanasia: Supreme Court rulings that shaped India in 2026
+
+From SIR to euthanasia: Supreme Court rulings that shaped India in 2026 Business Standard
+
+---
+
+## [2026-12-25] (WB Schemes & High-Yield GK) Her Progress, India’s Progress
+
+Her Progress, India’s Progress Press Information Bureau
+
+---
+
 ## [2026-12-24] (WB Schemes & Governance) Bengal’s new industrial policy to be released before Diwali to have transparent land and incentive policies: CM
 
 Bengal’s new industrial policy to be released before Diwali to have transparent land and incentive policies: CM DD News
@@ -15,6 +39,12 @@ West Bengal government to roll out Annapurna scheme with monthly aid of 3,000 ru
 ## [2026-12-24] (WB Schemes & Governance) West Bengal SIR | SC directs ECI to expedite appeals
 
 West Bengal SIR | SC directs ECI to expedite appeals Supreme Court Observer
+
+---
+
+## [2026-12-23] (WBPSC Exams & Notifications) WBPSC Clerkship Admit Card 2026 Out, Download PSC Clerkship Hall Ticket PDF
+
+WBPSC Clerkship Admit Card 2026 Out, Download PSC Clerkship Hall Ticket PDF Adda247
 
 ---
 

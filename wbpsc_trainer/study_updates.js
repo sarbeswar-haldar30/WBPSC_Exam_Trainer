@@ -3,6 +3,41 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "INTEL-D671B5E9D0",
+    "date": "2026-12-26",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Ayushman Bharat expansion to Bengal, HPV vaccination drive among health ministry's 2026 achievements",
+    "summary": "Ayushman Bharat expansion to Bengal, HPV vaccination drive among health ministry's 2026 achievements ET Government"
+  },
+  {
+    "id": "INTEL-F79014145E",
+    "date": "2026-12-26",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "SIR, internal differences, state polls to test Election Commission in 2027",
+    "summary": "SIR, internal differences, state polls to test Election Commission in 2027 Business Standard"
+  },
+  {
+    "id": "SU-2026-12-26-60307",
+    "date": "2026-12-26",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper PDF",
+    "summary": "WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper PDF Adda247"
+  },
+  {
+    "id": "SU-2026-12-25-59854",
+    "date": "2026-12-25",
+    "topicGroup": "WB Schemes & Governance",
+    "title": "To boost West Bengal manufacturing, ADB calls for $21-billion policy push",
+    "summary": "To boost West Bengal manufacturing, ADB calls for $21-billion policy push The Indian Express"
+  },
+  {
+    "id": "SU-2026-12-25-97279",
+    "date": "2026-12-25",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "From SIR to euthanasia: Supreme Court rulings that shaped India in 2026",
+    "summary": "From SIR to euthanasia: Supreme Court rulings that shaped India in 2026 Business Standard"
+  },
+  {
     "id": "INTEL-86BBB75343",
     "date": "2026-12-25",
     "topicGroup": "WB Schemes & High-Yield GK",
@@ -31,6 +66,13 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "West Bengal SIR | SC directs ECI to expedite appeals Supreme Court Observer"
   },
   {
+    "id": "SU-2026-12-23-50496",
+    "date": "2026-12-23",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "WBPSC Clerkship Admit Card 2026 Out, Download PSC Clerkship Hall Ticket PDF",
+    "summary": "WBPSC Clerkship Admit Card 2026 Out, Download PSC Clerkship Hall Ticket PDF Adda247"
+  },
+  {
     "id": "INTEL-6A408B2DDA",
     "date": "2026-12-23",
     "topicGroup": "Syllabus & Exam Pattern",
@@ -57,6 +99,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "WBPSC Exams & Notifications",
     "title": "WBPSC Clerkship 2026 Part-I & Part-II High-Yield Revision Focus",
     "summary": "Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Prepositions, Phrasal Verbs, West Bengal Schemes (BHARSHA 2026, Kanyashree, Swasthya Sathi), and Madhyamik Arithmetic shortcuts."
+  },
+  {
+    "id": "INTEL-9A9D631830",
+    "date": "2026-12-22",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "561.17 km of Indo-Bangladesh border in West Bengal still unfenced; 1,037.26 cr released in FY27: MoS Home Nityanand Rai",
+    "summary": "561.17 km of Indo-Bangladesh border in West Bengal still unfenced; 1,037.26 cr released in FY27: MoS Home Nityanand Rai https://www.indiagazette.com/"
   },
   {
     "id": "SU-2026-12-22-33794",
@@ -232,6 +281,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "Syllabus & Exam Pattern",
     "title": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks",
     "summary": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power"
+  },
+  {
+    "id": "INTEL-6F7095C000",
+    "date": "2026-12-09",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "title": "WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in",
+    "summary": "WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in Jagran Josh"
   },
   {
     "id": "INTEL-9BDE476FAD",

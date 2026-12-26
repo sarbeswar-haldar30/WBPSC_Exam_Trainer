@@ -3,6 +3,182 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-26-61506",
+    "date": "2026-12-26",
+    "category": "West Bengal",
+    "title": "Justice denied: on ‘encounter’ killings in West Bengal",
+    "title_bn": "",
+    "summary": "Justice denied: on ‘encounter’ killings in West Bengal The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-1241",
+    "date": "2026-12-26",
+    "category": "West Bengal",
+    "title": "In 2026 | BJP ends 15-year TMC rule in West Bengal amid political upheaval and tragedies",
+    "title_bn": "",
+    "summary": "In 2026 | BJP ends 15-year TMC rule in West Bengal amid political upheaval and tragedies The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-91276",
+    "date": "2026-12-26",
+    "category": "West Bengal",
+    "title": "West Bengal Education Dept directs all schools to organise various programmes on Dec26 to mark ‘Veer Bal Diwas’",
+    "title_bn": "",
+    "summary": "West Bengal Education Dept directs all schools to organise various programmes on Dec26 to mark ‘Veer Bal Diwas’ News On AIR",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-10624",
+    "date": "2026-12-26",
+    "category": "National",
+    "title": "Know Thy Judge | Justice Sanjeev Sachdeva: career, education and notable judgments of the Supreme Court judge",
+    "title_bn": "",
+    "summary": "Know Thy Judge | Justice Sanjeev Sachdeva: career, education and notable judgments of the Supreme Court judge SCC Online",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-44610",
+    "date": "2026-12-26",
+    "category": "National",
+    "title": "Supreme Court Mandates Inclusive Digital KYC and Liveness Alternatives for RBI Regulated Entities",
+    "title_bn": "",
+    "summary": "Supreme Court Mandates Inclusive Digital KYC and Liveness Alternatives for RBI Regulated Entities Legal Wires",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-33931",
+    "date": "2026-12-26",
+    "category": "National",
+    "title": "IANS Year Ender: Supreme Court's significant judgments and interventions in 2026",
+    "title_bn": "",
+    "summary": "IANS Year Ender: Supreme Court's significant judgments and interventions in 2026 MorungExpress",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-26618",
+    "date": "2026-12-26",
+    "category": "International",
+    "title": "Three killed, 7-year-old girl missing as avalanche hits village in J&K",
+    "title_bn": "",
+    "summary": "Three killed, 7-year-old girl missing as avalanche hits village in J&K The New Indian Express J&K CM expresses grief over 7 deaths in avalanche, boulder strike incidents The Hindu Seven dead in Jammu & Kashmir, two killed in Ladakh as heavy snowfall triggers avalanches Telegraph India Odisha CM, DyCM mourn death of four Odia tourists in J&K accident ThePrint 7 killed in J&K in 24 hours amid weather chaos; all flights at Srinagar airport cancelled, Vaishno Devi yatra suspended Hindustan Times",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-29093",
+    "date": "2026-12-26",
+    "category": "International",
+    "title": "Chandigarh Setback For AAP Ahead Of Punjab Polls, BJP And Congress Gain",
+    "title_bn": "",
+    "summary": "Chandigarh Setback For AAP Ahead Of Punjab Polls, BJP And Congress Gain NDTV Chandigarh Municipal poll results: BJP wins 12 wards, Congress bags eight; AAP wins one The Hindu Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 15 wards, Congress 12 in key civic polls The Indian Express Chandigarh municipal polls: Counting of votes for 35 wards underway ThePrint LIVE! Ch'garh municipal polls: Setback for AAP; BJP, Cong gain Rediff.com",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-75415",
+    "date": "2026-12-26",
+    "category": "Awards & Sports",
+    "title": "In 2026 | Indian boxers deliver inside ring, while administrators stumble outside",
+    "title_bn": "",
+    "summary": "In 2026 | Indian boxers deliver inside ring, while administrators stumble outside The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-31074",
+    "date": "2026-12-26",
+    "category": "Awards & Sports",
+    "title": "Indian Chess Celebrates Milestones Amidst Gukesh's Setback",
+    "title_bn": "",
+    "summary": "Indian Chess Celebrates Milestones Amidst Gukesh's Setback Rediff.com",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-56883",
+    "date": "2026-12-26",
+    "category": "Awards & Sports",
+    "title": "3rd T20I: Shreyas Iyer's Form In Focus As India Eye Series Sweep vs Sri Lanka",
+    "title_bn": "",
+    "summary": "3rd T20I: Shreyas Iyer's Form In Focus As India Eye Series Sweep vs Sri Lanka NDTV Sports",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-19331",
+    "date": "2026-12-26",
+    "category": "West Bengal",
+    "title": "Zee 24 Ghanta. . Weather Update | ফের হাওয়া বদল! চলতি বছরে আর শীত নেই? | Zee 24 Ghanta #WeatherUpdate #WinterUpdate #KolkataWeather #WestBengalWeather #WinterNews #Zee24Ghanta",
+    "title_bn": "Zee 24 Ghanta. . Weather Update | ফের হাওয়া বদল! চলতি বছরে আর শীত নেই? | Zee 24 Ghanta #WeatherUpdate #WinterUpdate #KolkataWeather #WestBengalWeather #WinterNews #Zee24Ghanta",
+    "summary": "Zee 24 Ghanta. . Weather Update | ফের হাওয়া বদল! চলতি বছরে আর শীত নেই? | Zee 24 Ghanta #WeatherUpdate #WinterUpdate #KolkataWeather #WestBengalWeather #WinterNews #Zee24Ghanta Facebook",
+    "summary_bn": "Zee 24 Ghanta. . Weather Update | ফের হাওয়া বদল! চলতি বছরে আর শীত নেই? | Zee 24 Ghanta #WeatherUpdate #WinterUpdate #KolkataWeather #WestBengalWeather #WinterNews #Zee24Ghanta Facebook",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-62429",
+    "date": "2026-12-26",
+    "category": "West Bengal",
+    "title": "রাজ্যে তৈরি হচ্ছে আরও নতুন ৫টি জেলা, শুরু হল প্রশাসনিক তৎপরতা",
+    "title_bn": "রাজ্যে তৈরি হচ্ছে আরও নতুন ৫টি জেলা, শুরু হল প্রশাসনিক তৎপরতা",
+    "summary": "রাজ্যে তৈরি হচ্ছে আরও নতুন ৫টি জেলা, শুরু হল প্রশাসনিক তৎপরতা India Hood Bangla",
+    "summary_bn": "রাজ্যে তৈরি হচ্ছে আরও নতুন ৫টি জেলা, শুরু হল প্রশাসনিক তৎপরতা India Hood Bangla",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-44888",
+    "date": "2026-12-26",
+    "category": "National",
+    "title": "রহস্যের নাম শেখ হাসিনা! দেশে ফিরবেন মুজিব-কন্যা? আগামী ৪৮ ঘণ্টাই ঠিক করে দেবে ভারত ও বাংলাদেশ সম্পর্কের গতিপথ",
+    "title_bn": "রহস্যের নাম শেখ হাসিনা! দেশে ফিরবেন মুজিব-কন্যা? আগামী ৪৮ ঘণ্টাই ঠিক করে দেবে ভারত ও বাংলাদেশ সম্পর্কের গতিপথ",
+    "summary": "রহস্যের নাম শেখ হাসিনা! দেশে ফিরবেন মুজিব-কন্যা? আগামী ৪৮ ঘণ্টাই ঠিক করে দেবে ভারত ও বাংলাদেশ সম্পর্কের গতিপথ Anandabazar Patrika",
+    "summary_bn": "রহস্যের নাম শেখ হাসিনা! দেশে ফিরবেন মুজিব-কন্যা? আগামী ৪৮ ঘণ্টাই ঠিক করে দেবে ভারত ও বাংলাদেশ সম্পর্কের গতিপথ Anandabazar Patrika",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-26-91475",
+    "date": "2026-12-26",
+    "category": "National",
+    "title": "ভারতের মহিলা ফাইটার পাইলটকে পাকিস্তান ধরেছে বলে ‘মিথ্যে’ খবর করেছিল, সেই মিডিয়ারই অফিস বন্ধ করে দিল ইসলামাবাদ | Hindustan Times Bangla",
+    "title_bn": "ভারতের মহিলা ফাইটার পাইলটকে পাকিস্তান ধরেছে বলে ‘মিথ্যে’ খবর করেছিল, সেই মিডিয়ারই অফিস বন্ধ করে দিল ইসলামাবাদ | Hindustan Times Bangla",
+    "summary": "ভারতের মহিলা ফাইটার পাইলটকে পাকিস্তান ধরেছে বলে ‘মিথ্যে’ খবর করেছিল, সেই মিডিয়ারই অফিস বন্ধ করে দিল ইসলামাবাদ | Hindustan Times Bangla Hindustan Times",
+    "summary_bn": "ভারতের মহিলা ফাইটার পাইলটকে পাকিস্তান ধরেছে বলে ‘মিথ্যে’ খবর করেছিল, সেই মিডিয়ারই অফিস বন্ধ করে দিল ইসলামাবাদ | Hindustan Times Bangla Hindustan Times",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-25-52644",
+    "date": "2026-12-25",
+    "category": "International",
+    "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+    "title_bn": "",
+    "summary": "Sheikh Hasina to return to Bangladesh on December 28: Awami League The Hindu \"Political Bluff\": Bangladesh PM's Aide On Sheikh Hasina's New Return Date NDTV Sheikh Hasina to return to Bangladesh via Bengal route on December 28: Awami League Telegraph India Bangladesh adopts three-pronged security approach ahead of Sheikh Hasina’s planned return: Report The Times of India Border guards, drones and sandbags: Bangladesh prepares for Sheikh Hasina's return Deccan Herald",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-25-84233",
     "date": "2026-12-25",
     "category": "West Bengal",
@@ -187,6 +363,17 @@ window.WBPSC_CA = [
     "summary": "কলকাতা ও শহরতলিতে বাড়তে পারে বাসভাড়া! ৭০% বৃদ্ধির দাবি মালিকদের, কী ভাবছে রাজ্য সরকার? News18 Bengali",
     "summary_bn": "কলকাতা ও শহরতলিতে বাড়তে পারে বাসভাড়া! ৭০% বৃদ্ধির দাবি মালিকদের, কী ভাবছে রাজ্য সরকার? News18 Bengali",
     "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-24-95116",
+    "date": "2026-12-24",
+    "category": "National",
+    "title": "PIB Backgrounder",
+    "title_bn": "PIB Backgrounder",
+    "summary": "PIB Backgrounder Press Information Bureau",
+    "summary_bn": "PIB Backgrounder Press Information Bureau",
+    "examTip": "Auto-fetched daily update (National).",
     "mcq": null
   },
   {

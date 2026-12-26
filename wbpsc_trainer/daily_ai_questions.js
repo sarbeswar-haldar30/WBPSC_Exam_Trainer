@@ -3,6 +3,121 @@
 
 window.WBPSC_DAILY_AI_QS = [
   {
+    "id": "AI-2026-12-26-A0536B1380",
+    "subject": "Geography",
+    "q": "[Daily Update 2026-12-26] Which Indian state shares the longest international land border with Bangladesh?",
+    "q_bn": "কোন ভারতীয় রাজ্যটি বাংলাদেশের সাথে দীর্ঘতম আন্তর্জাতিক স্থলসীমানা ভাগ করে নিয়েছে?",
+    "options": [
+      "Assam",
+      "Tripura",
+      "West Bengal",
+      "Meghalaya"
+    ],
+    "options_bn": [
+      "আসাম",
+      "ত্রিপুরা",
+      "পশ্চিমবঙ্গ",
+      "মেঘালয়"
+    ],
+    "ans": 2,
+    "exp": "West Bengal shares the longest international border with Bangladesh, stretching approximately 2,217 km.",
+    "exp_bn": "পশ্চিমবঙ্গ বাংলাদেশের সাথে দীর্ঘতম আন্তর্জাতিক সীমানা ভাগ করে নিয়েছে, যার দৈর্ঘ্য প্রায় ২,২১৭ কিমি।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-26-E4F0C338AC",
+    "subject": "Science",
+    "q": "[Daily Update 2026-12-26] The Human Papillomavirus (HPV) vaccine is primarily administered for the prevention of which condition?",
+    "q_bn": "হিউম্যান প্যাপিলোমাভাইরাস (HPV) টিকা প্রধানত কোন রোগ প্রতিরোধের জন্য প্রদান করা হয়?",
+    "options": [
+      "Cervical cancer",
+      "Breast cancer",
+      "Hepatitis B",
+      "Oral cancer"
+    ],
+    "options_bn": [
+      "জরায়ুমুখের ক্যান্সার (সারভাইকাল ক্যান্সার)",
+      "স্তন ক্যান্সার",
+      "হেপাটাইটিস বি",
+      "মুখের ক্যান্সার"
+    ],
+    "ans": 0,
+    "exp": "The HPV vaccine protects against human papillomaviruses that cause the vast majority of cervical cancer cases.",
+    "exp_bn": "এইচপিভি (HPV) টিকা প্রধানত জরায়ুমুখের ক্যান্সার সৃষ্টিকারী হিউম্যান প্যাপিলোমাভাইরাস সংক্রমণ প্রতিরোধ করে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-26-0846CAFA81",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-26] Under which Article of the Constitution of India is the Election Commission of India established?",
+    "q_bn": "ভারতের সংবিধানের কোন অনুচ্ছেদের অধীনে ভারতের নির্বাচন কমিশন গঠিত হয়েছে?",
+    "options": [
+      "Article 280",
+      "Article 324",
+      "Article 352",
+      "Article 368"
+    ],
+    "options_bn": [
+      "অনুচ্ছেদ ২৮০",
+      "অনুচ্ছেদ ৩২৪",
+      "অনুচ্ছেদ ৩৫২",
+      "অনুচ্ছেদ ৩৬৮"
+    ],
+    "ans": 1,
+    "exp": "Article 324 of the Constitution vests the superintendence, direction, and control of elections in the Election Commission of India.",
+    "exp_bn": "ভারতীয় সংবিধানের ৩২৪ নম্বর অনুচ্ছেদে নির্বাচন পরিচালনা, নির্দেশনা ও নিয়ন্ত্রণের ক্ষমতা নির্বাচন কমিশনকে প্রদান করা হয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-26-43B4A7DF12",
+    "subject": "Current_Affairs",
+    "q": "[Daily Update 2026-12-26] What is the annual health coverage provided per eligible family under the Ayushman Bharat - PMJAY scheme?",
+    "q_bn": "আয়ুষ্মান ভারত - PMJAY প্রকল্পের অধীনে যোগ্য পরিবার পিছু বার্ষিক কত টাকার স্বাস্থ্য বীমা প্রদান করা হয়?",
+    "options": [
+      "₹2 lakh",
+      "₹3 lakh",
+      "₹5 lakh",
+      "₹10 lakh"
+    ],
+    "options_bn": [
+      "২ লক্ষ টাকা",
+      "৩ লক্ষ টাকা",
+      "৫ লক্ষ টাকা",
+      "১০ লক্ষ টাকা"
+    ],
+    "ans": 2,
+    "exp": "Under Ayushman Bharat - PMJAY, eligible families receive cashless health coverage of up to ₹5 lakh per year for secondary and tertiary care.",
+    "exp_bn": "আয়ুষ্মান ভারত - PMJAY প্রকল্পের অধীনে মাধ্যমিক ও টারশিয়ারি চিকিৎসার জন্য প্রতি পরিবারকে বছরে সর্বোচ্চ ৫ লক্ষ টাকার স্বাস্থ্য বীমা প্রদান করা হয়।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-26-5A8E9B60CD",
+    "subject": "WB_GK",
+    "q": "[Daily Update 2026-12-26] West Bengal shares its international boundaries with how many sovereign nations?",
+    "q_bn": "পশ্চিমবঙ্গ কয়টি স্বাধীন সার্বভৌম রাষ্ট্রের সাথে আন্তর্জাতিক সীমানা ভাগ করে নিয়েছে?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_bn": [
+      "১টি",
+      "২টি",
+      "৩টি",
+      "৪টি"
+    ],
+    "ans": 2,
+    "exp": "West Bengal shares international borders with three foreign countries: Bangladesh, Nepal, and Bhutan.",
+    "exp_bn": "পশ্চিমবঙ্গ তিনটি প্রতিবেশী দেশের সাথে আন্তর্জাতিক সীমানা ভাগ করেছে: বাংলাদেশ, নেপাল এবং ভুটান।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
     "id": "AI-2026-12-25-84833A7EC9",
     "subject": "Polity",
     "q": "[Daily Update 2026-12-25] The Supreme Court of India has interpreted the 'Right to Food' as an integral part of which Fundamental Right?",

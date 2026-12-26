@@ -3,6 +3,42 @@
 
 window.WBPSC_EXAM_INTEL = [
   {
+    "id": "INTEL-9AA82966DD",
+    "date": "2026-12-26",
+    "category": "pyq_paper",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper PDF",
+    "summary": "WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper PDF Adda247",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3I4YmR4eHhxcFZqYm16M0JOT2pUWVlyMENKbXJaZ1Q1cG5PMG9YdThQeVYycGdleFMxZjk1aHI1N1ZqRFV1ZC1VZGxPd3NENl9NaTlqY1ozN2hQSkJOSVM1b1dsOWFJSUo1enVOd3pBN0lSeUY5NU1oMDFJQTJyWXJoMHo?oc=5"
+  },
+  {
+    "id": "INTEL-D671B5E9D0",
+    "date": "2026-12-26",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Ayushman Bharat expansion to Bengal, HPV vaccination drive among health ministry's 2026 achievements",
+    "summary": "Ayushman Bharat expansion to Bengal, HPV vaccination drive among health ministry's 2026 achievements ET Government",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYllLNjVtaFg4VzYxaUxiTmd2Qmw0aGhCQy1QbFd0cXJCS0hnLTUxVjRMZTRMSkQ2VlBZN25xSW93d01fSEJWVU0xSndTNVRReXU1ZWs4Qi12UU5mcU9XaVhQQ0tsRmtSSGptRkZhdm5sVXZtbmlwTlJONU8zVmVnSzY2dkM0Q1RvQnZqNzRidlN0bk1vRHY1MGh0MGlSSWNacGp1eWpBdUpRUm1fSEZteUMwX3Y2V3NVeHlQc1NQNUVBMzFQTWVhVnF3SXhac0gyQVhCWnY2VUFVbWV2VXFnUGR6QU1BOHhHWnR2OUROQ28zX0RJRUMwR3VLMEd0ak1PaEHSAYcCQVVfeXFMT2RiM0ZycGdVaWctdzVPT3hwN3JldzlZZTZQel9tZS1OWUIwd1IwaUozRDh5WFNCdjB1YTNwcjlKVUNtWTNFYnZCWG5jZXljelBPSWVkc1VYNm1nRTg5Yy1Jd19mcHdTa3dsbzlCZ0ZYekU0RjM5cHpSYmpSekZfV3pRcmszY3JxLS1EQkRJdDNpcUlnT0c0ZDB3VjdRVXhSLXNEVVBiaHpyVU5JUXVKYlhUSkoycUNXVlIwVklMT3ZmNzItVFo3emVTLTZreWVDUF83ZkVNa2NENkR3cjU3MDBCb1NpYU02dXZic3BqNzdscnMyejB2OFBVM3ROVW9pTGJuTTIzYVU?oc=5"
+  },
+  {
+    "id": "INTEL-F79014145E",
+    "date": "2026-12-26",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "SIR, internal differences, state polls to test Election Commission in 2027",
+    "summary": "SIR, internal differences, state polls to test Election Commission in 2027 Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOam5hd2twTC1tU1M1RUMzZjZCd1J0OWsycU5ORGRjU2h3ZUFfbEEtSHlXeVRrS1h4X2FPWHhGQzl4MXVKd0pTZ0YwUU80aWZzUWpkdUN5am5GQ0ZOb1NmUng5b0RCWVBrb2xZQnRhMlNCZ2YwOUMxSVB0WVFQYjRhc3NCUGotdE15aVFObHFkTWZOaTJDOERCRW9EcTBOd2wxaVZnU2hqVXBCeTh0bVdfM2cxVXg4YWdUeXNCR2RrYWZHc1NSX3RCVTA1TzNSY1ZjMkEySNIB2gFBVV95cUxOZnRpSVJpcmNOVG1Rdm5adHJkTFVnZUY5RDFmVkhKdU9zb1JXc0tXc2tldHFoM1dxYXlUWDdLV3A0Z3VOdVBlUlBMZG5BaGxjbFhxMFJjZWJaRHRyeVoydXd3RnM1b2I1YS13bFA3cjM5NkpEUHNOQV9LWXFGQmNKRWJCUnR6QTZENkZrY3lzV1ZHZGR2LV9kV0N5alNrdHNDb1hjc3pYRFU0c1liTzd0SWhMemZiVEZueXpTeVdtVmVsREx3cWhfdVFPa1NqNmV6X3FNWUhPMGoxdw?oc=5"
+  },
+  {
     "id": "INTEL-86BBB75343",
     "date": "2026-12-25",
     "category": "topic_deep_dive",
@@ -13,6 +49,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "Her Progress, India’s Progress",
     "summary": "Her Progress, India’s Progress Press Information Bureau",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjdmVOZ1h6WXFNSGtwVGZsdXpiaXIxeTF3Q3ZSdDZ0VHM2ZkoxVlF2eVc0cnhmcVBlWHpSNXFtRG1JWkNXd1QyTDJLbUdxR19XUFp6aUotVFNOWkFZTmR5MmxMSk9NbkZX?oc=5"
+  },
+  {
+    "id": "INTEL-F3B36A81B3",
+    "date": "2026-12-23",
+    "category": "exam_date",
+    "topicGroup": "Exam Dates & Notifications",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship Admit Card 2026 Out, Download PSC Clerkship Hall Ticket PDF",
+    "summary": "WBPSC Clerkship Admit Card 2026 Out, Download PSC Clerkship Hall Ticket PDF Adda247",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCcHdxb3VGOGRmSGN5NEhTM2dwVE16ZGlSRENBSXN6WXQyZkVPX1JFR2FUek5OOUVqNUU0SXpaQWgyQUxnMFFiVlRzZlZuUjBvODZ1TmZucm1ScjRGdlRxdmo0Z0x0dTdTZG1PLVAweS1JZ0lWR3g5SmF5UHY5OVU?oc=5"
   },
   {
     "id": "INTEL-6A408B2DDA",
@@ -49,6 +97,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list",
     "summary": "India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list The Business Standard",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3RQUF84cng1MC1FaWo3RDVLOXY0M1B3bWREX2YzX0VJUzQ1Mk03eVkzWUVDQVNZdWhqTlljaHpWM3hfeFExOFMwSTE4NkZjQ0t6WlAyWVAyZFo0cEdDQWNPelJ3M3VWSmpMYWh1ZGFSQWVLY29FQnIwSTNmNHJlN1IzTFg3VVdvaFdtMnVDc2VhZFdSZkEtLXJoR2g2bEZEWFZQZFMtdkt3bjFMZXNYQUFLNFY3ckk2cHV0bXZlOA?oc=5"
+  },
+  {
+    "id": "INTEL-9A9D631830",
+    "date": "2026-12-22",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "561.17 km of Indo-Bangladesh border in West Bengal still unfenced; 1,037.26 cr released in FY27: MoS Home Nityanand Rai",
+    "summary": "561.17 km of Indo-Bangladesh border in West Bengal still unfenced; 1,037.26 cr released in FY27: MoS Home Nityanand Rai https://www.indiagazette.com/",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcG1BTmdXN2NnS2Zmc1MtVHJZNHZBdDV1QVBLVTh2TmlWVW9xbzRZY1RVOS02TllKcG1SYWtYRXBxZXN0MXhEUUQyZks1ZGJfQ3dYNURUUWozTUtLcUE2YmNlYnRqd1hhX2s1M2JJdWF1cVlNd01iVWYzaDRpNmFDZUV6dzhVT1p3VzZ4VjdlY2tIcFRQbnZ0ZGxDS0xlZFNqT1UwTm4zUG1tRHVNUW13SGZ4dEZZcXpZSjJxakFXX0FraUxwMGtKS2xsWnFPdVFxYXZCSlRuTUl0QWNIMkF3em1PVm53Z0oxcG45VkJaSQ?oc=5"
   },
   {
     "id": "INTEL-D52B1BD74E",
@@ -217,6 +277,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks",
     "summary": "WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KTGFNZGFRMFZRTDNpeldSODlNRVF3TkZCajFwb0JVOVQ3TDQ0Nnl4TFZvZ1A5blIzZE5Ga0tHOVlGRUk5X0N6SXh3a2dNSVlaQ2xBRXNoSzBmVnVIbjVVUU1DQS0?oc=5"
+  },
+  {
+    "id": "INTEL-6F7095C000",
+    "date": "2026-12-09",
+    "category": "pyq_paper",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in",
+    "summary": "WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in Jagran Josh",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRUQtSmVRbTlWb19VemZwX1dIMmg5SjFjcjNVcEV6YXpWYTdYZUVzc1dMbENSTG1wMHpVQ3VCQ2JSb29WZ1dzeG10OEZFWXZlV1BadDIzZm1iYmtNRG5mS3hYVkFWQ2hUUU5DM3VITkZwcFNiVC1IMGNWSzdxRm1sZkpTaTgzQVNVdVBwUEhEYW1OMFNmS0tlWDJla21tOGt0azZXYXFVa1d1SHc0WHVNZmFlLTVBR3NQVDZyZlNxdU9PV3EyZnBLZE9VcjZRNlptYk92VndTOHZVdVprT0tEXy01VdIB6gFBVV95cUxNbmpJNGw1NF8zQXhpMHBXZDRpU0puVHZvZllST3phZUlmajh2T0lQTERWZ2tGUjNjd2oxM0ZJaUs5aGdTR3ZaZmpnakwyZUJHSkRudDRiREs0RThILXZ0YlhmM2RnNkZjVHNmdlFIZWtvSWlQNEl6RGMxbzZoOFJJTHFtQ0NPeEktdTZwVjVKaENUcC1pd3J0ekZ3ZW9kNWZQSmJScFVWbHpVQ094MDVZcms1VGMzNXcxdVpNSThYLUdibF9oLUNlVXZUeXJlQ2ZFTWtlWGd2WE5UT2c1Z2wwRzkybm5zRVRlX2c?oc=5"
   },
   {
     "id": "INTEL-9BDE476FAD",
