@@ -405,6 +405,36 @@ def load_all_repo_questions():
     return json.loads(proc.stdout)
 
 
+def load_all_repo_study_data():
+    """Loads exam_patterns, study_chapters & flashcards from JS files using Node."""
+    js_script = (
+        "global.window = {}; "
+        "require('./wbpsc_trainer/study_data.js'); "
+        "require('./wbpsc_trainer/data.js'); "
+        "const defaultDates = { clerkship: '2026-12-26', misc: '', wbcs: '', foodsi: '', ido: '' }; "
+        "const exams = (window.WBPSC_STUDY?.exams || []).map((ex, i) => ({ "
+        "  id: ex.id, name: ex.name, name_bn: ex.name_bn || '', "
+        "  qual: ex.qual || '', qual_bn: ex.qual_bn || '', "
+        "  stages: ex.stages || [], focus: ex.focus || '', focus_bn: ex.focus_bn || '', "
+        "  modules: ex.modules || [], default_date: defaultDates[ex.id] || '', sort_order: i "
+        "})); "
+        "const chapters = (window.WBPSC_STUDY?.chapters || []).map((ch, i) => ({ "
+        "  id: ch.id, title: ch.title, title_bn: ch.title_bn || '', "
+        "  exam_tag: ch.examTag || '', sections: ch.sections || [], sort_order: i "
+        "})); "
+        "const flashcards = (window.WBPSC_DATA?.flashcards || []).map((fc) => ({ "
+        "  id: fc.id, deck: fc.deck, front: fc.front, front_bn: fc.front_bn || '', "
+        "  back: fc.back, back_bn: fc.back_bn || '' "
+        "})); "
+        "process.stdout.write(JSON.stringify({ exams, chapters, flashcards }));"
+    )
+    repo_root = os.path.dirname(BASE_DIR)
+    proc = subprocess.run(["node", "-e", js_script], cwd=repo_root, capture_output=True, text=True, timeout=30)
+    if proc.returncode != 0:
+        raise RuntimeError(f"node study export failed: {proc.stderr[:200]}")
+    return json.loads(proc.stdout)
+
+
 def supabase_upsert(supabase_url, secret_key, table, rows, batch_size=150):
     if not rows:
         return 0
@@ -621,7 +651,19 @@ def main():
             if all_q_rows:
                 n_q = supabase_upsert(sb_url, sb_secret, "questions", all_q_rows, batch_size=150)
 
-            print(f"[SUPABASE] Synced live DB: current_affairs={n_ca}, study_updates={n_su}, questions={n_q}")
+            n_ex, n_ch, n_fc = 0, 0, 0
+            try:
+                study_bundle = load_all_repo_study_data()
+                n_ex = supabase_upsert(sb_url, sb_secret, "exam_patterns", study_bundle["exams"], batch_size=50)
+                n_ch = supabase_upsert(sb_url, sb_secret, "study_chapters", study_bundle["chapters"], batch_size=25)
+                n_fc = supabase_upsert(sb_url, sb_secret, "flashcards", study_bundle["flashcards"], batch_size=100)
+            except Exception as exc:
+                print(f"[WARN] Could not sync study_data/flashcards via node: {exc}", file=sys.stderr)
+
+            print(
+                f"[SUPABASE] Synced live DB: exam_patterns={n_ex}, study_chapters={n_ch}, "
+                f"flashcards={n_fc}, current_affairs={n_ca}, study_updates={n_su}, questions={n_q}"
+            )
 
             if gemini_key:
                 backfill_bilingual_supabase(sb_url, sb_secret, gemini_key, q_limit=25, ca_limit=15)
