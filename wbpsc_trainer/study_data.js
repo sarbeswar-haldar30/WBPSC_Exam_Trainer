@@ -712,6 +712,23 @@ window.WBPSC_STUDY = {
             <li><strong>PPE:</strong> হেলমেট, গগলস, ইয়ারপ্লাগ (>৮৫ ডেসিবেল), মাস্ক/রেসপিরেটর, সেফটি হার্নেস, গ্লাভস ও বুট।</li>
             <li><strong>দূষণ নিয়ন্ত্রণ ও শক্তি সংরক্ষণ:</strong> বায়ু আইন (১৯৮১), জল আইন (১৯৭৪), পরিবেশ সুরক্ষা আইন (১৯৮৬), শক্তি সংরক্ষণ আইন (২০০১, <strong>BEE</strong>)। যন্ত্রপাতি: <em>ESP</em> ও <em>ব্যাগহাউস</em> (ধূলিকণা), <em>স্ক্রাবার</em> ($SO_2$/গ্যাস), <em>ETP/STP</em> (বর্জ্য জল শোধন)।</li>
           </ul>`
+        },
+        {
+          heading: "3. Factories Act 1948, MSMED Act 2006 & Industrial Wastewater (ETP)",
+          heading_bn: "৩. কারখানা আইন ১৯৪৮, MSMED আইন ২০০৬ ও শিল্প বর্জ্য জল শোধন (ETP)",
+          body: `<ul>
+            <li><strong>Factories Act, 1948 (Key Sections):</strong> Applies to premises with <strong>≥10 workers</strong> (with power) or <strong>≥20 workers</strong> (without power). Health (Sec. 11–20), Safety (Sec. 21–41), Welfare (Sec. 42–50). Safety Officer mandatory if <strong>≥1,000 workers</strong> (Sec. 40B); Creche if <strong>&gt;30 women</strong> (Sec. 48); Canteen if <strong>&gt;250 workers</strong> (Sec. 46); Welfare Officer if <strong>≥500 workers</strong> (Sec. 49).</li>
+            <li><strong>MSMED Act, 2006 &amp; Registration:</strong> Replaced old EM-I/II with <strong>Udyam Registration</strong> (Aadhaar + PAN based, online, free). Key bodies: <strong>SIDBI</strong> (HQ: Lucknow, 1990), <strong>KVIC</strong> (Khadi &amp; Village Industries), <strong>DIC</strong> (District Industries Centre at every district).</li>
+            <li><strong>Industrial Wastewater Parameters:</strong> <strong>BOD</strong> (Biochemical Oxygen Demand — organic load, 5 days at 20°C); <strong>COD</strong> (Chemical Oxygen Demand — always ≥ BOD); <strong>TSS/TDS</strong> (suspended/dissolved solids); <strong>pH</strong> (standard discharge: 5.5–9.0).</li>
+            <li><strong>ETP Treatment Stages:</strong> <em>Preliminary</em> (screening, grit chamber) → <em>Primary</em> (equalization, sedimentation/coagulation using alum) → <em>Secondary / Biological</em> (Activated Sludge Process, Trickling Filter, aeration) → <em>Tertiary</em> (activated carbon, disinfection/chlorination, RO/ZLD).</li>
+            <li><strong>Hazard Standards &amp; Codes:</strong> Fire Triangle = Heat + Fuel + Oxygen. Permissible occupational noise limit = <strong>85–90 dB(A) for 8 hrs</strong>. First aid box mandatory for every <strong>150 workers</strong>; ambulance room for <strong>&gt;500 workers</strong>.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>কারখানা আইন, ১৯৪৮:</strong> বিদ্যুৎসহ <strong>≥১০ জন</strong> অথবা বিদ্যুৎ ছাড়া <strong>≥২০ জন</strong> কর্মী থাকলে প্রযোজ্য। ≥১,০০০ কর্মী হলে সেফটি অফিসার (ধারা ৪০বি); &gt;৩০ জন মহিলা কর্মী হলে ক্রেশ (ধারা ৪৮); &gt;২৫০ কর্মী হলে ক্যান্টিন (ধারা ৪৬); ≥৫০০ কর্মী হলে ওয়েলফেয়ার অফিসার (ধারা ৪৯)।</li>
+            <li><strong>MSMED আইন, ২০০৬ ও সংস্থা:</strong> অনলাইন নিবন্ধন <strong>উদ্যম (Udyam)</strong> পোর্টালের মাধ্যমে। প্রধান সংস্থা: <strong>SIDBI</strong> (সদর দপ্তর: লখনউ, ১৯৯০), <strong>KVIC</strong>, প্রতিটি জেলায় <strong>DIC</strong>।</li>
+            <li><strong>বর্জ্য জলের মানদণ্ড:</strong> <strong>BOD</strong> (জৈব দূষণের মাত্রা, ২০°C-এ ৫ দিন); <strong>COD</strong> (রাসায়নিক অক্সিজেন চাহিদা, সর্বদা ≥ BOD); <strong>pH</strong> (নিষ্কাশন মান: ৫.৫–৯.০)।</li>
+            <li><strong>ETP শোধন ধাপ:</strong> প্রাথমিক (স্ক্রিনিং, গ্রিট) → প্রাইমারি (সেডিমেন্টেশন, ফিটকিরি/কোয়াগুলেশন) → সেকেন্ডারি/জৈবিক (Activated Sludge, এয়ারেশন) → টার্শিয়ারি (অ্যাক্টিভেটেড কার্বন, জীবাণুমুক্তকরণ, RO/ZLD)।</li>
+          </ul>`
         }
       ]
     },
@@ -739,6 +756,22 @@ window.WBPSC_STUDY = {
             <li><strong>ক্রম ও অবস্থান:</strong> মোট সংখ্যা = (বাম দিকের স্থান + ডান দিকের স্থান) − ১।</li>
             <li><strong>ঘড়ি ও ক্যালেন্ডার:</strong> কাঁটা দুটির কোণ = |30H − 5.5M|। সাধারণ বছরে ১টি ও লিপ ইয়ারে ২টি অতিরিক্ত দিন (Odd day) থাকে।</li>
             <li><strong>ছক্কা (Dice):</strong> স্ট্যান্ডার্ড ডাইসে বিপরীত তলের যোগফল ৭।</li>
+          </ul>`
+        },
+        {
+          heading: "2. Series, Blood Relations, Syllogism & Seating Tricks",
+          heading_bn: "২. সিরিজ, রক্তের সম্পর্ক, সিলোজিজম ও বসার বিন্যাস",
+          body: `<ul>
+            <li><strong>Number Series Patterns:</strong> Check differences first → second differences → square/cube ($n^2 \\pm k$, $n^3 \\pm k$) → alternate series → geometric ratio ($\\times 2 + 1$).</li>
+            <li><strong>Blood Relations:</strong> Use clear symbols: Male (<code>+</code>), Female (<code>−</code>), Married couple (<code>=</code>), Siblings (<code>—</code>), Next generation (vertical arrow ↓).</li>
+            <li><strong>Coding-Decoding:</strong> Common shifts (+1/+2/+3, reverse alphabet sum = 27), direct letter substitution, or word-to-word coding.</li>
+            <li><strong>Seating Arrangement:</strong> Facing centre: Left = clockwise, Right = anticlockwise. Facing outward: reversed. Always place the most definite clue first.</li>
+            <li><strong>Mirror &amp; Water Image:</strong> Mirror time = <strong>11:60 − given time</strong> (or 23:60 − time). Water image time ≈ <strong>18:30 − given time</strong>.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>নাম্বার সিরিজ:</strong> প্রথমে পার্থক্য দেখুন → দ্বিতীয় পার্থক্য → বর্গ/ঘন ($n^2 \\pm k$, $n^3 \\pm k$) → অল্টারনেট সিরিজ → গুণাত্মক ধারা।</li>
+            <li><strong>রক্তের সম্পর্ক:</strong> চিহ্ন ব্যবহার করুন: পুরুষ (<code>+</code>), মহিলা (<code>−</code>), দম্পতি (<code>=</code>), ভাই/বোন (<code>—</code>), প্রজন্ম (↓)।</li>
+            <li><strong>দর্পণ ও জল প্রতিবিম্ব:</strong> দর্পণ সময় = <strong>১১:৬০ − প্রদত্ত সময়</strong> (বা ২৩:৬০ − সময়)। জল প্রতিবিম্ব ≈ <strong>১৮:৩০ − প্রদত্ত সময়</strong>।</li>
           </ul>`
         }
       ]
@@ -790,6 +823,24 @@ window.WBPSC_STUDY = {
             <li><strong>ভারতের লক্ষ্যমাত্রা (পঞ্চামৃত):</strong> ২০৩০ সালের মধ্যে ৫০০ গিগাওয়াট অ-জীবাশ্ম জ্বালানি বিদ্যুৎ ক্ষমতা এবং <strong>২০৭০ সালের মধ্যে নেট-জিরো কার্বন নিঃসরণ</strong>।</li>
             <li><strong>পশ্চিমবঙ্গের উদ্যোগ:</strong> <strong>WBREDA</strong> রাজ্যে সোলার পার্ক, রুফটপ সোলার ও গ্রামীণ বায়োগ্যাস প্রকল্প পরিচালনা করে।</li>
           </ul>`
+        },
+        {
+          heading: "3. Ecology, Biodiversity & Environmental Indicators",
+          heading_bn: "৩. বাস্তুবিদ্যা, জীববৈচিত্র্য ও পরিবেশগত সূচক",
+          body: `<ul>
+            <li><strong>Ecosystem Basics (Tansley, 1935):</strong> Biotic (producers, consumers, decomposers) + Abiotic. <strong>Lindeman's 10% Law:</strong> Only ~10% energy transfers to the next trophic level.</li>
+            <li><strong>Conservation Types:</strong> <em>In-situ</em> (National Parks, Wildlife Sanctuaries, Biosphere Reserves — e.g., <strong>Sundarbans</strong>, Neora Valley, Buxa, Jaldapara); <em>Ex-situ</em> (Zoos, Botanical Gardens, Seed Banks, Cryopreservation).</li>
+            <li><strong>Ramsar Wetlands in WB:</strong> <strong>East Kolkata Wetlands (EKW)</strong> (natural sewage treatment ecosystem, designated 2002) and <strong>Sundarbans Wetland</strong> (2019).</li>
+            <li><strong>Important Environmental Days:</strong> Wetlands Day (2 Feb), Forest Day (21 Mar), Water Day (22 Mar), Earth Day (22 Apr), Biodiversity Day (22 May), <strong>Environment Day (5 Jun)</strong>, Ozone Day (16 Sep).</li>
+            <li><strong>Water &amp; Air Diseases:</strong> Minamata (Mercury), Itai-Itai (Cadmium), Blue Baby Syndrome / Methemoglobinemia (Nitrates), Black Foot (Arsenic), Fluorosis (Fluoride).</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>বাস্তুতন্ত্র (Tansley, ১৯৩৫):</strong> লিন্ডেম্যানের <strong>১০% সূত্র</strong> অনুযায়ী প্রতিটি পুষ্টিস্তরে প্রায় ১০% শক্তি স্থানান্তরিত হয়।</li>
+            <li><strong>সংরক্ষণ পদ্ধতি:</strong> <em>ইন-সিটু</em> (সুন্দরবন, নেওড়া ভ্যালি, বক্সা, জলদাপাড়া) এবং <em>এক্স-সিটু</em> (চিড়িয়াখানা, বোটানিক্যাল গার্ডেন, সিড ব্যাংক)।</li>
+            <li><strong>পশ্চিমবঙ্গের রামসার জলাভূমি:</strong> <strong>পূর্ব কলকাতা জলাভূমি (২০০২)</strong> ও <strong>সুন্দরবন জলাভূমি (২০১৯)</strong>।</li>
+            <li><strong>গুরুত্বপূর্ণ দিবস:</strong> জলাভূমি দিবস (২ ফেব্রুয়ারি), জল দিবস (২২ মার্চ), বসুন্ধরা দিবস (২২ এপ্রিল), জীববৈচিত্র্য দিবস (২২ মে), <strong>পরিবেশ দিবস (৫ জুন)</strong>, ওজোন দিবস (১৬ সেপ্টেম্বর)।</li>
+            <li><strong>দূষণজনিত রোগ:</strong> মিনামাটা (পারদ), ইটাই-ইটাই (ক্যাডমিয়াম), ব্লু-বেবি সিনড্রোম (নাইট্রেট), ব্ল্যাক ফুট (আর্সেনিক)।</li>
+          </ul>`
         }
       ]
     },
@@ -816,6 +867,24 @@ window.WBPSC_STUDY = {
             <li><strong>RAM ও ROM:</strong> <strong>RAM</strong> অস্থায়ী (Volatile); <strong>ROM</strong> স্থায়ী (Non-volatile, এতে <strong>BIOS</strong> থাকে)।</li>
             <li><strong>ইনপুট ও আউটপুট:</strong> ইনপুট: কিবোর্ড, মাউস, স্ক্যানার, MICR, OCR। আউটপুট: মনিটর, প্রিন্টার, প্লটার।</li>
             <li><strong>শর্টকাট:</strong> Ctrl+C (কপি), Ctrl+V (পেস্ট), Ctrl+Z (আন্ডু), Ctrl+S (সেভ), F2 (রিনেম), F5 (রিফ্রেশ/স্লাইডশো)।</li>
+          </ul>`
+        },
+        {
+          heading: "2. Internet Protocols, Cybersecurity, Number System & MS Office",
+          heading_bn: "২. ইন্টারনেট প্রোটোকল, সাইবার নিরাপত্তা, সংখ্যা পদ্ধতি ও MS Office",
+          body: `<ul>
+            <li><strong>OSI Model (7 Layers):</strong> Physical → Data Link → Network (IP/Router) → Transport (TCP/UDP) → Session → Presentation → Application (HTTP, FTP, SMTP, DNS).</li>
+            <li><strong>Common Ports &amp; Protocols:</strong> HTTP (80), HTTPS (443), FTP (20/21), SMTP (25, send mail), POP3 (110) / IMAP (143, receive mail), DNS (53), SSH (22).</li>
+            <li><strong>Cybersecurity &amp; Malware:</strong> Virus (attaches to host file), Worm (self-replicating over network), Trojan (disguised as useful software), Ransomware (encrypts files for ransom), Phishing (fraudulent login/email), Firewall (filters network traffic).</li>
+            <li><strong>Number Systems:</strong> Binary (base 2: 0–1), Octal (base 8: 0–7), Decimal (base 10: 0–9), Hexadecimal (base 16: 0–9, A–F). 1 Nibble = 4 Bits.</li>
+            <li><strong>MS Excel Essentials:</strong> Formulas start with <code>=</code> (<code>SUM</code>, <code>AVERAGE</code>, <code>IF</code>, <code>COUNT</code>, <code>VLOOKUP</code>). Cell reference <code>$A$1</code> is Absolute; <code>A1</code> is Relative. Default extension: <code>.xlsx</code> (Word: <code>.docx</code>, PowerPoint: <code>.pptx</code>).</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>OSI মডেল (৭টি স্তর):</strong> Physical → Data Link → Network → Transport → Session → Presentation → Application (HTTP, FTP, SMTP, DNS)।</li>
+            <li><strong>প্রোটোকল ও পোর্ট:</strong> HTTP (80), HTTPS (443), FTP (20/21), SMTP (25 — ইমেল পাঠানো), POP3 (110)/IMAP (143 — ইমেল গ্রহণ), DNS (53)।</li>
+            <li><strong>ম্যালওয়্যার ও নিরাপত্তা:</strong> ভাইরাস, ওয়ার্ম, ট্রোজান হর্স, র‍্যানসমওয়্যার, ফিশিং, ফায়ারওয়াল।</li>
+            <li><strong>সংখ্যা পদ্ধতি:</strong> বাইনারি (বেস ২), অক্টাল (বেস ৮), ডেসিমাল (বেস ১০), হেক্সাডেসিমাল (বেস ১৬)। ১ নিবল = ৪ বিট।</li>
+            <li><strong>MS Excel:</strong> সূত্র <code>=</code> দিয়ে শুরু হয়। <code>$A$1</code> হলো Absolute Reference। ফাইল এক্সটেনশন: <code>.xlsx</code>, <code>.docx</code>, <code>.pptx</code>।</li>
           </ul>`
         }
       ]

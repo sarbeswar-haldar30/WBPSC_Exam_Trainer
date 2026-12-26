@@ -5,7 +5,7 @@ const PRESETS = {
   misc: { name: "WBPSC Miscellaneous Prelims", pos: 2, neg: 0.5, mins: 35, count: 40, fullMins: 90, fullCount: 100 },
   foodsi: { name: "WBPSC Food SI Written", pos: 1, neg: 0.33, mins: 35, count: 40 },
   wbcs: { name: "WBCS Prelims Sprint", pos: 1, neg: 0.25, mins: 40, count: 50 },
-  ido: { name: "WBPSC IDO Written Sprint", pos: 1, neg: 0.25, mins: 25, count: 30 }
+  ido: { name: "WBPSC IDO Written Sprint", pos: 1, neg: 0.25, mins: 25, count: 30, fullMins: 90, fullCount: 100 }
 };
 
 const SUBJECT_BN = {
@@ -19,6 +19,7 @@ const SUBJECT_BN = {
   Bengali: "বাংলা ব্যাকরণ",
   Reasoning: "রিজনিং ও মানসিক দক্ষতা",
   IDO_Industry_Safety: "শিল্প, MSME, নিরাপত্তা ও দূষণ (IDO)",
+  IDO_Environment: "পরিবেশ ও পুনর্নবীকরণযোগ্য শক্তি (IDO)",
   Computer: "প্রাথমিক কম্পিউটার জ্ঞান"
 };
 
@@ -187,9 +188,14 @@ const PRESET_POOLS = {
   },
   ido: {
     parts: [
-      { subjects: ["Reasoning", "Arithmetic", "IDO_Industry_Safety", "Computer", "Science", "English"], share: 1 }
+      { subjects: ["Reasoning", "Arithmetic"], share: 0.20 },
+      { subjects: ["English"], share: 0.15 },
+      { subjects: ["IDO_Environment"], share: 0.15 },
+      { subjects: ["Science"], share: 0.15 },
+      { subjects: ["IDO_Industry_Safety"], share: 0.25 },
+      { subjects: ["Computer"], share: 0.10 }
     ],
-    fallbackSubjects: ["Reasoning", "Arithmetic", "IDO_Industry_Safety", "Computer", "Science", "English"]
+    fallbackSubjects: ["Reasoning", "Arithmetic", "IDO_Industry_Safety", "IDO_Environment", "Computer", "Science", "English"]
   }
 };
 
