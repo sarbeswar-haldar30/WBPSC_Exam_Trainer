@@ -3,6 +3,121 @@
 
 window.WBPSC_DAILY_AI_QS = [
   {
+    "id": "AI-2026-12-27-D5000002E7",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-27] Which landmark Supreme Court judgment laid down specific guidelines to be followed by police during arrest and detention to prevent custodial violence?",
+    "q_bn": "হেফাজতে নির্যাতন প্রতিরোধে গ্রেফতার ও আটকের সময় পুলিশের জন্য সুনির্দিষ্ট নির্দেশিকা প্রদান করেছিল সুপ্রিম কোর্টের কোন ঐতিহাসিক রায়?",
+    "options": [
+      "D.K. Basu v. State of West Bengal",
+      "Maneka Gandhi v. Union of India",
+      "Kesavananda Bharati v. State of Kerala",
+      "Vishaka v. State of Rajasthan"
+    ],
+    "options_bn": [
+      "ডি.কে. বসু বনাম পশ্চিমবঙ্গ রাজ্য",
+      "মানেকা গান্ধী বনাম ভারত ইউনিয়ন",
+      "কেশব নন্দ ভারতী বনাম কেরালা রাজ্য",
+      "বিশাখা বনাম রাজস্থান রাজ্য"
+    ],
+    "ans": 0,
+    "exp": "In the landmark 1997 D.K. Basu v. State of West Bengal case, the Supreme Court laid down detailed guidelines to ensure custodial accountability and prevent deaths in police custody.",
+    "exp_bn": "১৯৯৭ সালের ঐতিহাসিক ডি.কে. বসু বনাম পশ্চিমবঙ্গ রাজ্য মামলায় সুপ্রিম কোর্ট হেফাজতে নির্যাতন ও মৃত্যু রোধ করতে গ্রেফতার সংক্রান্ত স্পষ্ট নির্দেশিকা জারি করেছিল।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-27-F3EEC030CE",
+    "subject": "WB_GK",
+    "q": "[Daily Update 2026-12-27] The JSW Group's major mega-project site in West Bengal is located at which of the following places?",
+    "q_bn": "পশ্চিমবঙ্গে জেএসডব্লিউ (JSW) গোষ্ঠীর প্রস্তাবিত মেগা প্রকল্প এলাকাটি নিচের কোন স্থানে অবস্থিত?",
+    "options": [
+      "Salboni",
+      "Kharagpur",
+      "Raghunathpur",
+      "Haldia"
+    ],
+    "options_bn": [
+      "শালবনী",
+      "খড়গপুর",
+      "রঘুনাথপুর",
+      "হলদিয়া"
+    ],
+    "ans": 0,
+    "exp": "JSW Bengal Steel acquired land for its large industrial and cement manufacturing complex at Salboni in West Bengal.",
+    "exp_bn": "জেএসডব্লিউ (JSW) বেঙ্গল স্টিল তাদের বৃহৎ শিল্প ও সিমেন্ট কারখানার জন্য পশ্চিমবঙ্গের শালবনীতে জমি অধিগ্রহণ করেছিল।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-27-870484D0E0",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-27] In which year was the West Bengal Human Rights Commission (WBHRC) formally constituted?",
+    "q_bn": "পশ্চিমবঙ্গ মানবাধিকার কমিশন (WBHRC) আনুষ্ঠানিকভাবে কোন সালে গঠিত হয়?",
+    "options": [
+      "1993",
+      "1995",
+      "1998",
+      "2001"
+    ],
+    "options_bn": [
+      "১৯৯৩",
+      "১৯৯৫",
+      "১৯৯৮",
+      "২০০১"
+    ],
+    "ans": 1,
+    "exp": "The West Bengal Human Rights Commission was established in 1995 under the Protection of Human Rights Act, 1993.",
+    "exp_bn": "মানবাধিকার সুরক্ষা আইন, ১৯৯৩-এর অধীনে ১৯৯৫ সালে পশ্চিমবঙ্গ মানবাধিকার কমিশন গঠন করা হয়।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-27-D326392A2D",
+    "subject": "Geography",
+    "q": "[Daily Update 2026-12-27] Salboni, known for industrial activities and large-scale state investments, is situated in which district of West Bengal?",
+    "q_bn": "শিল্পোদ্যোগ ও রাজ্য বিনিয়োগের জন্য পরিচিত শালবনী পশ্চিমবঙ্গের কোন জেলায় অবস্থিত?",
+    "options": [
+      "Paschim Medinipur",
+      "Jhargram",
+      "Purulia",
+      "Bankura"
+    ],
+    "options_bn": [
+      "পশ্চিম মেদিনীপুর",
+      "ঝাড়গ্রাম",
+      "পুরুলিয়া",
+      "বাঁকুড়া"
+    ],
+    "ans": 0,
+    "exp": "Salboni is a community development block and census town located in the Paschim Medinipur district of West Bengal.",
+    "exp_bn": "শালবনী হলো পশ্চিমবঙ্গের পশ্চিম মেদিনীপুর জেলার অন্তর্গত একটি সমষ্টি উন্নয়ন ব্লক তথা সেন্সাস টাউন।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-27-C7BD655F78",
+    "subject": "Current_Affairs",
+    "q": "[Daily Update 2026-12-27] Under statutory criminal procedure laws in India, an inquiry into any custodial death must be conducted by which authority?",
+    "q_bn": "ভারতে সংবিধিবদ্ধ ফৌজদারি কার্যবিধি অনুযায়ী, পুলিশ হেফাজতে মৃত্যুর ক্ষেত্রে বাধ্যতামূলক তদন্ত কার দ্বারা সম্পন্ন হতে হবে?",
+    "options": [
+      "Judicial Magistrate or Metropolitan Magistrate",
+      "Superintendent of Police",
+      "Sub-Divisional Police Officer",
+      "Executive Magistrate only"
+    ],
+    "options_bn": [
+      "জুডিশিয়াল ম্যাজিস্ট্রেট বা মেট্রোপলিটন ম্যাজিস্ট্রেট",
+      "পুলিশ সুপারিনটেনডেন্ট",
+      "মহকুমা পুলিশ আধিকারিক",
+      "শুধুমাত্র এক্সিকিউটিভ ম্যাজিস্ট্রেট"
+    ],
+    "ans": 0,
+    "exp": "Under Section 176(1A) of the CrPC, any death occurring in police custody mandates an inquiry by a Judicial Magistrate or a Metropolitan Magistrate.",
+    "exp_bn": "ফৌজদারি কার্যবিধির ১৭৬(১এ) ধারা অনুযায়ী, পুলিশ হেফাজতে মৃত্যুর ঘটনার তদন্ত বাধ্যতামূলকভাবে একজন জুডিশিয়াল বা মেট্রোপলিটন ম্যাজিস্ট্রেটকে করতে হয়।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
     "id": "AI-2026-12-26-A0536B1380",
     "subject": "Geography",
     "q": "[Daily Update 2026-12-26] Which Indian state shares the longest international land border with Bangladesh?",

@@ -3,6 +3,27 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "INTEL-9DF0A36ADE",
+    "date": "2026-12-26",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Police encounter deaths and custodial accountability in West Bengal | Current Affairs",
+    "summary": "Police encounter deaths and custodial accountability in West Bengal | Current Affairs Vision IAS"
+  },
+  {
+    "id": "INTEL-37C954C0ED",
+    "date": "2026-12-26",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Bengal govt seeks farmers' consent for land purchase for JSW project",
+    "summary": "Bengal govt seeks farmers' consent for land purchase for JSW project Business Standard"
+  },
+  {
+    "id": "SU-2026-12-26-60466",
+    "date": "2026-12-26",
+    "topicGroup": "WB Schemes & Governance",
+    "title": "Atal Krishak Samman Nidhi scheme launched in West Bengal: All about ₹4,000– ₹6,000 payout; Eligibility, how to apply",
+    "summary": "Atal Krishak Samman Nidhi scheme launched in West Bengal: All about ₹4,000– ₹6,000 payout; Eligibility, how to apply Livemint"
+  },
+  {
     "id": "INTEL-D671B5E9D0",
     "date": "2026-12-26",
     "topicGroup": "WB Schemes & High-Yield GK",
@@ -66,6 +87,13 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "West Bengal SIR | SC directs ECI to expedite appeals Supreme Court Observer"
   },
   {
+    "id": "SU-2026-12-23-58739",
+    "date": "2026-12-23",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "Kolkata Metro Announces Special Early-Morning Services for PSC Clerkship (Part-I) Examination on December 27",
+    "summary": "Kolkata Metro Announces Special Early-Morning Services for PSC Clerkship (Part-I) Examination on December 27 IBG News"
+  },
+  {
     "id": "SU-2026-12-23-50496",
     "date": "2026-12-23",
     "topicGroup": "WBPSC Exams & Notifications",
@@ -99,6 +127,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "WBPSC Exams & Notifications",
     "title": "WBPSC Clerkship 2026 Part-I & Part-II High-Yield Revision Focus",
     "summary": "Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Prepositions, Phrasal Verbs, West Bengal Schemes (BHARSHA 2026, Kanyashree, Swasthya Sathi), and Madhyamik Arithmetic shortcuts."
+  },
+  {
+    "id": "SU-2026-12-22-83332",
+    "date": "2026-12-22",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "WBPSC Assistant Master Mistress Recruitment 2026-27, Notification Soon and Eligibility",
+    "summary": "WBPSC Assistant Master Mistress Recruitment 2026-27, Notification Soon and Eligibility Career Power"
   },
   {
     "id": "INTEL-9A9D631830",

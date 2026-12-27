@@ -3,6 +3,30 @@
 
 window.WBPSC_EXAM_INTEL = [
   {
+    "id": "INTEL-9DF0A36ADE",
+    "date": "2026-12-26",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Police encounter deaths and custodial accountability in West Bengal | Current Affairs",
+    "summary": "Police encounter deaths and custodial accountability in West Bengal | Current Affairs Vision IAS",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQekNZaG9FSTAxWURXWkI2YVgwUlI0QkM3azJJVU1iYUJ5NlBCdGxYYTJ5TjhMcGdJM3hyMWZ4SC1VVFR4c2t0blV2dUVtZ3p0UHh2am0yUk5WOUE2dW9Ed1I5ZlVIUllDRHRzT212V1FiWUtoV0xURlFZbU96ZGlBdWpYZGRPbFBKTklCMkZ1UnA3YVRFOV9aZkVqUjhlWV9OLUJlaHZhZVV2bDJEQWVobFBHS2gxSUMxa1BySjl3SkFJMFRlVGtIRVNtT1VSb1BnMkMxaW1jbFhVWXBtZk5pSGt3?oc=5"
+  },
+  {
+    "id": "INTEL-37C954C0ED",
+    "date": "2026-12-26",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Bengal govt seeks farmers' consent for land purchase for JSW project",
+    "summary": "Bengal govt seeks farmers' consent for land purchase for JSW project Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRE9DRW1OdmpzMWozanNhNWhkU1NVNWRuSmNuNXFESUZUbnROSXZlTnlWTUVlSkxNRzNud0lFcFhHUHdfaUJCWFFRU1lQZS1abE9YaHl0NS1EV0F1WWtWYWp6alVqR2tJRmJKM2JsbVBGM3loSjZ0VWVIVmVEd3M4aDU0Zll6NU82S0hHbkxuWm9ISXVuRGZidGRDZ3NEdXlub2xKTUljWmo5ci1aVmlZS1JkYlhhUnBmUnF1QlF6cXdLOGZRMXVPYVk5UzbSAdIBQVVfeXFMTUlqbi1aRnkxMGZhTEJ0OGxyWnhaTVlKOFJjQldCb3NnMl9oQlFDNGdkQW53QTViSEpqMjhtM01KY2g4Y0gzdVllTERwZ3MxTjVnR0pkSzdkYWlEa3lFZXFyak9TeE11ODBhQXRJWk5rdGhVN0pJYmd1ZFJpeGdEUEY4UHoydzYyajVZamlqaTV6RVZLQUxYSVhvaHBBc0UwRXZ0eUwyQ1AwemNMUEd2SHBKdVhlTHVpTG8wMnpLUVhLQ0VQb1I0SUdnTXlMNUlMemNB?oc=5"
+  },
+  {
     "id": "INTEL-9AA82966DD",
     "date": "2026-12-26",
     "category": "pyq_paper",
@@ -121,6 +145,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "ELECTION COMMISSION OF INDIA INFORMS ON SIR",
     "summary": "ELECTION COMMISSION OF INDIA INFORMS ON SIR DIPR Nagaland",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ENExJaF9jQlpUVndPSG12a21EZkw4U1BUOXA5VUNvT1paREpOUGdMNm96Smh2N0hlOHRnQkpTdlBnQ0JmNHRZeGU3VjItNkUwN1ZCX2haWkJrdGZrYXpZMFhPLUJfdWFoWlo4QVA0ZjBqbjNjdm5UZ3JiQQ?oc=5"
+  },
+  {
+    "id": "INTEL-3FDE1B4074",
+    "date": "2026-12-19",
+    "category": "syllabus_pattern",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "exams": [
+      "general"
+    ],
+    "title": "WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January",
+    "summary": "WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January Adda247",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYWo1VUE2aXN3WTh6RmpRUVZHT01NR0J2Y1ZQMkhCQUR2UDhLTk9qbTg0NmJPY3BsbFVvb2UwT28xXzg4Y0xHWktTVlROX2cybUJTVlZRZ0lUZkdHZGQzaUtrbVBNUEZUb1RpZ181S0h4WTV4RGhWaG9aNGNyNTg2MlRn?oc=5"
   },
   {
     "id": "INTEL-AB07EB6F13",

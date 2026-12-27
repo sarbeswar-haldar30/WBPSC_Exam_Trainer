@@ -1,5 +1,23 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2026-12-26] (WB Schemes & Governance) Atal Krishak Samman Nidhi scheme launched in West Bengal: All about ₹4,000– ₹6,000 payout; Eligibility, how to apply
+
+Atal Krishak Samman Nidhi scheme launched in West Bengal: All about ₹4,000– ₹6,000 payout; Eligibility, how to apply Livemint
+
+---
+
+## [2026-12-26] (WB Schemes & High-Yield GK) Ayushman Bharat expansion to Bengal, HPV vaccination drive among health ministry's 2026 achievements
+
+Ayushman Bharat expansion to Bengal, HPV vaccination drive among health ministry's 2026 achievements ET Government
+
+---
+
+## [2026-12-26] (WB Schemes & High-Yield GK) SIR, internal differences, state polls to test Election Commission in 2027
+
+SIR, internal differences, state polls to test Election Commission in 2027 Business Standard
+
+---
+
 ## [2026-12-26] (WBPSC Exams & Notifications) WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper PDF
 
 WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper PDF Adda247
@@ -42,6 +60,12 @@ West Bengal SIR | SC directs ECI to expedite appeals Supreme Court Observer
 
 ---
 
+## [2026-12-23] (WBPSC Exams & Notifications) Kolkata Metro Announces Special Early-Morning Services for PSC Clerkship (Part-I) Examination on December 27
+
+Kolkata Metro Announces Special Early-Morning Services for PSC Clerkship (Part-I) Examination on December 27 IBG News
+
+---
+
 ## [2026-12-23] (WBPSC Exams & Notifications) WBPSC Clerkship Admit Card 2026 Out, Download PSC Clerkship Hall Ticket PDF
 
 WBPSC Clerkship Admit Card 2026 Out, Download PSC Clerkship Hall Ticket PDF Adda247
@@ -69,6 +93,18 @@ India Supreme Court asks West Bengal to review welfare benefit denial to those e
 ## [2026-12-23] (WBPSC Exams & Notifications) WBPSC Clerkship 2026 Part-I & Part-II High-Yield Revision Focus
 
 Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Prepositions, Phrasal Verbs, West Bengal Schemes (BHARSHA 2026, Kanyashree, Swasthya Sathi), and Madhyamik Arithmetic shortcuts.
+
+---
+
+## [2026-12-22] (WBPSC Exams & Notifications) WBPSC Assistant Master Mistress Recruitment 2026-27, Notification Soon and Eligibility
+
+WBPSC Assistant Master Mistress Recruitment 2026-27, Notification Soon and Eligibility Career Power
+
+---
+
+## [2026-12-22] (WB Schemes & High-Yield GK) 561.17 km of Indo-Bangladesh border in West Bengal still unfenced; 1,037.26 cr released in FY27: MoS Home Nityanand Rai
+
+561.17 km of Indo-Bangladesh border in West Bengal still unfenced; 1,037.26 cr released in FY27: MoS Home Nityanand Rai https://www.indiagazette.com/
 
 ---
 
@@ -219,6 +255,12 @@ WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Card
 ## [2026-12-10] (Syllabus & Exam Pattern) WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks
 
 WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power
+
+---
+
+## [2026-12-09] (Previous Year Papers & Answer Keys) WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in
+
+WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in Jagran Josh
 
 ---
 
