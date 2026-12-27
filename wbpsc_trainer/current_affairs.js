@@ -3,6 +3,61 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-27-31011",
+    "date": "2026-12-27",
+    "category": "West Bengal",
+    "title": "West Bengal government to provide security to Sheikh Hasina till border, says CM Adhikari",
+    "title_bn": "",
+    "summary": "West Bengal government to provide security to Sheikh Hasina till border, says CM Adhikari The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-27-32362",
+    "date": "2026-12-27",
+    "category": "National",
+    "title": "Muslim Personal Law Judgments 2026: Supreme Court and High Court Rulings on Divorce, Maintenance, Inheritance, Marriage and Women's Rights",
+    "title_bn": "",
+    "summary": "Muslim Personal Law Judgments 2026: Supreme Court and High Court Rulings on Divorce, Maintenance, Inheritance, Marriage and Women's Rights Legal Service India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-27-36764",
+    "date": "2026-12-27",
+    "category": "International",
+    "title": "Drunk Men In Scorpio Refuse To Move, Chase Delhi Man, Ram His Car. He Dies",
+    "title_bn": "",
+    "summary": "Drunk Men In Scorpio Refuse To Move, Chase Delhi Man, Ram His Car. He Dies NDTV Delhi road-rage murder: CCTV shows 3 vehicles chasing car at high speed, Scorpio crashing into wall The Times of India Delhi: Told to move SUV, men drinking on road chase, kill one, injure another Rediff.com Delhi man killed after group of 10-12 men chase him, repeatedly rams SUV into his car The Indian Express 1 killed, 1 injured in road-rage incident in south Delhi; 2 held ThePrint",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-27-33214",
+    "date": "2026-12-27",
+    "category": "West Bengal",
+    "title": "হাসিনা পশ্চিমবঙ্গের উপর দিয়ে গেলে ‘জ়িরো পয়েন্ট’ পর্যন্ত পূর্ণ নিরাপত্তা দেবে রাজ্য সরকার, জানিয়ে দিলেন মুখ্যমন্ত্রী শুভেন্দু",
+    "title_bn": "হাসিনা পশ্চিমবঙ্গের উপর দিয়ে গেলে ‘জ়িরো পয়েন্ট’ পর্যন্ত পূর্ণ নিরাপত্তা দেবে রাজ্য সরকার, জানিয়ে দিলেন মুখ্যমন্ত্রী শুভেন্দু",
+    "summary": "হাসিনা পশ্চিমবঙ্গের উপর দিয়ে গেলে ‘জ়িরো পয়েন্ট’ পর্যন্ত পূর্ণ নিরাপত্তা দেবে রাজ্য সরকার, জানিয়ে দিলেন মুখ্যমন্ত্রী শুভেন্দু Anandabazar Patrika",
+    "summary_bn": "হাসিনা পশ্চিমবঙ্গের উপর দিয়ে গেলে ‘জ়িরো পয়েন্ট’ পর্যন্ত পূর্ণ নিরাপত্তা দেবে রাজ্য সরকার, জানিয়ে দিলেন মুখ্যমন্ত্রী শুভেন্দু Anandabazar Patrika",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-27-16659",
+    "date": "2026-12-27",
+    "category": "West Bengal",
+    "title": "হাসিনা কলকাতা হয়ে দেশে ফিরলে পূর্ণ নিরাপত্তা-সম্মানের আশ্বাস শুভেন্দুর",
+    "title_bn": "হাসিনা কলকাতা হয়ে দেশে ফিরলে পূর্ণ নিরাপত্তা-সম্মানের আশ্বাস শুভেন্দুর",
+    "summary": "হাসিনা কলকাতা হয়ে দেশে ফিরলে পূর্ণ নিরাপত্তা-সম্মানের আশ্বাস শুভেন্দুর ETV Bharat",
+    "summary_bn": "হাসিনা কলকাতা হয়ে দেশে ফিরলে পূর্ণ নিরাপত্তা-সম্মানের আশ্বাস শুভেন্দুর ETV Bharat",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-27-49422",
     "date": "2026-12-27",
     "category": "West Bengal",

@@ -1,5 +1,17 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2026-12-26] (WB Schemes & High-Yield GK) Police encounter deaths and custodial accountability in West Bengal | Current Affairs
+
+Police encounter deaths and custodial accountability in West Bengal | Current Affairs Vision IAS
+
+---
+
+## [2026-12-26] (WB Schemes & High-Yield GK) Bengal govt seeks farmers' consent for land purchase for JSW project
+
+Bengal govt seeks farmers' consent for land purchase for JSW project Business Standard
+
+---
+
 ## [2026-12-26] (WB Schemes & Governance) Atal Krishak Samman Nidhi scheme launched in West Bengal: All about ₹4,000– ₹6,000 payout; Eligibility, how to apply
 
 Atal Krishak Samman Nidhi scheme launched in West Bengal: All about ₹4,000– ₹6,000 payout; Eligibility, how to apply Livemint
