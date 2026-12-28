@@ -3,6 +3,20 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "SU-2026-12-28-71846",
+    "date": "2026-12-28",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly",
+    "summary": "WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly Jagran Josh"
+  },
+  {
+    "id": "INTEL-271823B312",
+    "date": "2026-12-27",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Shivraj Singh Chouhan releases Rs 25,863 crore first instalment to states for rollout of VB-G-RAM-G",
+    "summary": "Shivraj Singh Chouhan releases Rs 25,863 crore first instalment to states for rollout of VB-G-RAM-G DD News"
+  },
+  {
     "id": "INTEL-9DF0A36ADE",
     "date": "2026-12-26",
     "topicGroup": "WB Schemes & High-Yield GK",
@@ -127,6 +141,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "WBPSC Exams & Notifications",
     "title": "WBPSC Clerkship 2026 Part-I & Part-II High-Yield Revision Focus",
     "summary": "Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Prepositions, Phrasal Verbs, West Bengal Schemes (BHARSHA 2026, Kanyashree, Swasthya Sathi), and Madhyamik Arithmetic shortcuts."
+  },
+  {
+    "id": "SU-2026-12-22-40390",
+    "date": "2026-12-22",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "Ashwani Kumar Mishra",
+    "summary": "Ashwani Kumar Mishra Supreme Court Observer"
   },
   {
     "id": "SU-2026-12-22-83332",

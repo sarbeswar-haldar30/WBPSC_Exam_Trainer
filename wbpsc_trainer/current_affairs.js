@@ -3,6 +3,182 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-28-62301",
+    "date": "2026-12-28",
+    "category": "West Bengal",
+    "title": "West Bengal Issues Closure Notices to 221 More Unrecognised Madrasas; Total Rises to 464",
+    "title_bn": "",
+    "summary": "West Bengal Issues Closure Notices to 221 More Unrecognised Madrasas; Total Rises to 464 Telegraph India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-293",
+    "date": "2026-12-28",
+    "category": "National",
+    "title": "Supreme Court in 2026: On finding finality in questions of urgency",
+    "title_bn": "",
+    "summary": "Supreme Court in 2026: On finding finality in questions of urgency The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-78865",
+    "date": "2026-12-28",
+    "category": "National",
+    "title": "Former Supreme Court Judge Pankaj Mithal appointed Uttar Pradesh Lokayukta",
+    "title_bn": "",
+    "summary": "Former Supreme Court Judge Pankaj Mithal appointed Uttar Pradesh Lokayukta India Legal",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-81106",
+    "date": "2026-12-28",
+    "category": "National",
+    "title": "2027 ahead: Will India get its first woman chief justice? A year of exits and historic firsts at the Supreme Court",
+    "title_bn": "",
+    "summary": "2027 ahead: Will India get its first woman chief justice? A year of exits and historic firsts at the Supreme Court The Week",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-22408",
+    "date": "2026-12-28",
+    "category": "International",
+    "title": "Denied entry to Bangladesh, Sheikh Hasina says she will attempt again next month | LIVE",
+    "title_bn": "",
+    "summary": "Denied entry to Bangladesh, Sheikh Hasina says she will attempt again next month | LIVE The Hindu 'I am relieved': Sheikh Hasina unlikely to return to Bangladesh until government change, says son The Times of India Stopped at the border, Hasina unlikely to try returning till govt changes, says son Telegraph India India cautions citizens in Bangladesh amid unrest Rediff.com Sheikh Hasina came to India legally at Bangladesh government’s request, says official The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-71065",
+    "date": "2026-12-28",
+    "category": "International",
+    "title": "U.S. strikes Cuba LIVE updates: Trump warns of 'severe' attack if Cuba retaliates",
+    "title_bn": "",
+    "summary": "U.S. strikes Cuba LIVE updates: Trump warns of 'severe' attack if Cuba retaliates The Hindu U.S. hit military targets in Cuba, says Trump The Hindu US strikes Cuba: The Caribbean island explained in maps and charts Al Jazeera Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba ABC News - Breaking News, Latest News and Videos Donald Trump announces 'precision strike' on Cuba, targets drone and missile programme Telegraph India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-59574",
+    "date": "2026-12-28",
+    "category": "International",
+    "title": "Kurnool Road Accident: Nara Lokesh Mourns Death of Six Young Cricketers",
+    "title_bn": "",
+    "summary": "Kurnool Road Accident: Nara Lokesh Mourns Death of Six Young Cricketers Deccan Chronicle Chandrababu: ఆ యువకులు విగతజీవులుగా మారడం తీవ్ర విచారకరం: సీఎం చంద్రబాబు Eenadu కర్నూలు జిల్లాలో ఘోర రోడ్డు ప్రమాదం.. ఆరుగురు యువ క్రికెటర్ల మృతి Andhrajyothy \"Deep anguish\": Nara Lokesh condoles death of six young cricketers in Kurnool accident, assures support to families ANI News Prime Minister condoles loss of lives in a mishap in Kurnool district, Andhra Pradesh NarendraModi.in",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-70506",
+    "date": "2026-12-28",
+    "category": "Awards & Sports",
+    "title": "“True Icon,” Billiards Champion Pankaj Advani Recalls How MS Dhoni Handled Fan Frenzy In Coorg",
+    "title_bn": "",
+    "summary": "“True Icon,” Billiards Champion Pankaj Advani Recalls How MS Dhoni Handled Fan Frenzy In Coorg Curly Tales",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-21416",
+    "date": "2026-12-28",
+    "category": "Awards & Sports",
+    "title": "flydubai Hero Captain Smit Machchhar Receives Gujarat Bravery Award",
+    "title_bn": "",
+    "summary": "flydubai Hero Captain Smit Machchhar Receives Gujarat Bravery Award NDTV",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-45995",
+    "date": "2026-12-28",
+    "category": "Awards & Sports",
+    "title": "President Murmu presents Pradhan Mantri Rashtriya Bal Puraskar to 22 children",
+    "title_bn": "",
+    "summary": "President Murmu presents Pradhan Mantri Rashtriya Bal Puraskar to 22 children Manorama Yearbook",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-60489",
+    "date": "2026-12-28",
+    "category": "West Bengal",
+    "title": "West Bengal Government: ১০ লক্ষ টাকা পর্যন্ত সরকারি কাজে লাগবে না ক্রেডেনশিয়াল, বাংলায় তরুণ উদ্যোক্তা তৈরিতে বড় ঘোষণা মুখ্যমন্ত্রীর",
+    "title_bn": "West Bengal Government: ১০ লক্ষ টাকা পর্যন্ত সরকারি কাজে লাগবে না ক্রেডেনশিয়াল, বাংলায় তরুণ উদ্যোক্তা তৈরিতে বড় ঘোষণা মুখ্যমন্ত্রীর",
+    "summary": "West Bengal Government: ১০ লক্ষ টাকা পর্যন্ত সরকারি কাজে লাগবে না ক্রেডেনশিয়াল, বাংলায় তরুণ উদ্যোক্তা তৈরিতে বড় ঘোষণা মুখ্যমন্ত্রীর News18 Bengali",
+    "summary_bn": "West Bengal Government: ১০ লক্ষ টাকা পর্যন্ত সরকারি কাজে লাগবে না ক্রেডেনশিয়াল, বাংলায় তরুণ উদ্যোক্তা তৈরিতে বড় ঘোষণা মুখ্যমন্ত্রীর News18 Bengali",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-9347",
+    "date": "2026-12-28",
+    "category": "West Bengal",
+    "title": "কলকাতা হয়ে আজ দেশে ফিরছেন আওয়ামী লিগের আশ্রয়প্রার্থীরা",
+    "title_bn": "কলকাতা হয়ে আজ দেশে ফিরছেন আওয়ামী লিগের আশ্রয়প্রার্থীরা",
+    "summary": "কলকাতা হয়ে আজ দেশে ফিরছেন আওয়ামী লিগের আশ্রয়প্রার্থীরা TheWall",
+    "summary_bn": "কলকাতা হয়ে আজ দেশে ফিরছেন আওয়ামী লিগের আশ্রয়প্রার্থীরা TheWall",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-91808",
+    "date": "2026-12-28",
+    "category": "National",
+    "title": "বাংলাদেশে ঢুকতে পারলেন না শেখ হাসিনা, কী জানাল ভারত সরকার সূত্র ? তুলে ধরল ANI...",
+    "title_bn": "বাংলাদেশে ঢুকতে পারলেন না শেখ হাসিনা, কী জানাল ভারত সরকার সূত্র ? তুলে ধরল ANI...",
+    "summary": "বাংলাদেশে ঢুকতে পারলেন না শেখ হাসিনা, কী জানাল ভারত সরকার সূত্র ? তুলে ধরল ANI... ABP Ananda",
+    "summary_bn": "বাংলাদেশে ঢুকতে পারলেন না শেখ হাসিনা, কী জানাল ভারত সরকার সূত্র ? তুলে ধরল ANI... ABP Ananda",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-11339",
+    "date": "2026-12-28",
+    "category": "National",
+    "title": "Sheikh Hasina | বেনাপোলের দিকে হাসিনা! এবার কী? | Zee 24 Ghanta #SheikhHasina #BenapoleBorder #Petrapole #BangladeshNews #Zee24Ghanta",
+    "title_bn": "Sheikh Hasina | বেনাপোলের দিকে হাসিনা! এবার কী? | Zee 24 Ghanta #SheikhHasina #BenapoleBorder #Petrapole #BangladeshNews #Zee24Ghanta",
+    "summary": "Sheikh Hasina | বেনাপোলের দিকে হাসিনা! এবার কী? | Zee 24 Ghanta #SheikhHasina #BenapoleBorder #Petrapole #BangladeshNews #Zee24Ghanta Facebook",
+    "summary_bn": "Sheikh Hasina | বেনাপোলের দিকে হাসিনা! এবার কী? | Zee 24 Ghanta #SheikhHasina #BenapoleBorder #Petrapole #BangladeshNews #Zee24Ghanta Facebook",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-30905",
+    "date": "2026-12-28",
+    "category": "National",
+    "title": "প্রায় আড়াই বছর পর প্রকাশ্যে এসেই ‘রাজনৈতিক অধিকার’ ফেরত চাইলেন হাসিনা! দিল্লির ‘বিড়ম্বনায় বিব্রত’ মুজিব-কন্যা",
+    "title_bn": "প্রায় আড়াই বছর পর প্রকাশ্যে এসেই ‘রাজনৈতিক অধিকার’ ফেরত চাইলেন হাসিনা! দিল্লির ‘বিড়ম্বনায় বিব্রত’ মুজিব-কন্যা",
+    "summary": "প্রায় আড়াই বছর পর প্রকাশ্যে এসেই ‘রাজনৈতিক অধিকার’ ফেরত চাইলেন হাসিনা! দিল্লির ‘বিড়ম্বনায় বিব্রত’ মুজিব-কন্যা Anandabazar Patrika",
+    "summary_bn": "প্রায় আড়াই বছর পর প্রকাশ্যে এসেই ‘রাজনৈতিক অধিকার’ ফেরত চাইলেন হাসিনা! দিল্লির ‘বিড়ম্বনায় বিব্রত’ মুজিব-কন্যা Anandabazar Patrika",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-27-16204",
+    "date": "2026-12-27",
+    "category": "West Bengal",
+    "title": "West Bengal Food Minister Ashok Kirtania says the state government will",
+    "title_bn": "",
+    "summary": "West Bengal Food Minister Ashok Kirtania says the state government will Al Arabiya English",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-27-31011",
     "date": "2026-12-27",
     "category": "West Bengal",

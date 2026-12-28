@@ -3,6 +3,30 @@
 
 window.WBPSC_EXAM_INTEL = [
   {
+    "id": "INTEL-BDB11F41F4",
+    "date": "2026-12-28",
+    "category": "pyq_paper",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly",
+    "summary": "WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly Jagran Josh",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORkc2Ukx5YW0xV000UkQ1TGVadFIzVU0zcVBSUGdaVDhabXZ5ZWg0TWFSRkFpMDQ0UEJHUlRXYkdfMWNIeEJTalFpUS1UbzdYQUR5UTg3OEhLdHBKdnEzV1ZZUWEzdlhOOXVfMmFsbnRiVEY0ckJDUk5sNzFvTUkyc0ZJQjFndy1WWVhUU09nZVEzU0Q0NHZqZ2gzZldZWkQ4T0VnWnhaemstQm1FVHhWWWw3eUVxcEp6U0c4TVE0aUZIeE81THZJ0gHOAUFVX3lxTE9TR1FyT09QeTJ4WnotSTRVWFg5aGFTOWRJam1BVi1mQkdzbi1XOUpQVjk3d2N0cERrVTJZZXBHaG9KSS0wNGUwZG9WeGNUMFV5TXEwU3h2RVY5SldjTFdDcEc4c0xnNndTZG1XdVczY2llTGxzcEdGa3RkaGkwMUxPUG9MWGs5RGV0Qmt2SG9pRGZJN0pGVzNDVTJQa2hxdC13cjhjRTFGNkJwaWZVeXVNOVhrMnFlYnJqSUMwU2JGZ1BucEwtcFZOX0Njd3RR?oc=5"
+  },
+  {
+    "id": "INTEL-271823B312",
+    "date": "2026-12-27",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Shivraj Singh Chouhan releases Rs 25,863 crore first instalment to states for rollout of VB-G-RAM-G",
+    "summary": "Shivraj Singh Chouhan releases Rs 25,863 crore first instalment to states for rollout of VB-G-RAM-G DD News",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObV8xVWRRY1F2aEhWQ3QzbUJPQXBzVWcxZTZVREkwY0xiaUdPZ1dSZHMwdXV6M2JpSV9BQUlPODV4WEZKYUV0YndqVGRFOWd4LVNKWnNHd1dmWEdydV9JWFB2Ul9fOUw4cjdqdGJBTi1ZMkYtbkxXbWpvcVJVVW1EakszOHZoOEF1OXZpOTc1Y29sWjB5NHI0UllhTkh1LUhvNTBHU254cVpfcmJvWDY4ZTZnSEhwb0xPRDVMMmFNMy1iQQ?oc=5"
+  },
+  {
     "id": "INTEL-9DF0A36ADE",
     "date": "2026-12-26",
     "category": "topic_deep_dive",
@@ -121,6 +145,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list",
     "summary": "India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list The Business Standard",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3RQUF84cng1MC1FaWo3RDVLOXY0M1B3bWREX2YzX0VJUzQ1Mk03eVkzWUVDQVNZdWhqTlljaHpWM3hfeFExOFMwSTE4NkZjQ0t6WlAyWVAyZFo0cEdDQWNPelJ3M3VWSmpMYWh1ZGFSQWVLY29FQnIwSTNmNHJlN1IzTFg3VVdvaFdtMnVDc2VhZFdSZkEtLXJoR2g2bEZEWFZQZFMtdkt3bjFMZXNYQUFLNFY3ckk2cHV0bXZlOA?oc=5"
+  },
+  {
+    "id": "INTEL-C3C7FD2152",
+    "date": "2026-12-22",
+    "category": "exam_date",
+    "topicGroup": "Exam Dates & Notifications",
+    "exams": [
+      "general"
+    ],
+    "title": "WBPSC Assistant Master Mistress Recruitment 2026-27, Notification Soon and Eligibility",
+    "summary": "WBPSC Assistant Master Mistress Recruitment 2026-27, Notification Soon and Eligibility Career Power",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kcWRlUWJDM2dkaDB5NHNEVDZhREZONl9nbzNfVGdIUm4wbHZPSk0xZDQwSjNIaFE3WVFYR2MyOUQ3LTE1SXVSZmp3WU41dm9FbHg1M0ZzakpFNWN2dzNxRmdrcFFlVlNWcF9tV3ZpczA?oc=5"
   },
   {
     "id": "INTEL-9A9D631830",

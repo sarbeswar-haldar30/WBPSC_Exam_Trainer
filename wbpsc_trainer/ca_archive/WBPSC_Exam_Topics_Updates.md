@@ -1,5 +1,11 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2026-12-28] (WBPSC Exams & Notifications) WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly
+
+WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly Jagran Josh
+
+---
+
 ## [2026-12-26] (WB Schemes & High-Yield GK) Police encounter deaths and custodial accountability in West Bengal | Current Affairs
 
 Police encounter deaths and custodial accountability in West Bengal | Current Affairs Vision IAS
@@ -105,6 +111,12 @@ India Supreme Court asks West Bengal to review welfare benefit denial to those e
 ## [2026-12-23] (WBPSC Exams & Notifications) WBPSC Clerkship 2026 Part-I & Part-II High-Yield Revision Focus
 
 Key focus areas trending across Adda247 Bengali & TWS Academy: Fixed Prepositions, Phrasal Verbs, West Bengal Schemes (BHARSHA 2026, Kanyashree, Swasthya Sathi), and Madhyamik Arithmetic shortcuts.
+
+---
+
+## [2026-12-22] (Polity, Economy & Science) Ashwani Kumar Mishra
+
+Ashwani Kumar Mishra Supreme Court Observer
 
 ---
 

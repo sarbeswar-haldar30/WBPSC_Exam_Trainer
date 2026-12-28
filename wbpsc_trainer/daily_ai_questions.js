@@ -3,6 +3,121 @@
 
 window.WBPSC_DAILY_AI_QS = [
   {
+    "id": "AI-2026-12-28-CBD18A9A4B",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-28] Under which Article of the Constitution of India is a Public Service Commission established for the Union and for each State?",
+    "q_bn": "ভারতের সংবিধানের কোন অনুচ্ছেদ অনুযায়ী কেন্দ্র এবং প্রতিটি রাজ্যের জন্য একটি পাবলিক সার্ভিস কমিশন গঠিত হয়?",
+    "options": [
+      "Article 312",
+      "Article 315",
+      "Article 320",
+      "Article 324"
+    ],
+    "options_bn": [
+      "অনুচ্ছেদ ৩১২",
+      "অনুচ্ছেদ ৩১৫",
+      "অনুচ্ছেদ ৩২০",
+      "অনুচ্ছেদ ৩২৪"
+    ],
+    "ans": 1,
+    "exp": "Article 315 of the Indian Constitution provides for the establishment of a Public Service Commission for the Union and for each State.",
+    "exp_bn": "ভারতের সংবিধানের ৩১৫ নম্বর অনুচ্ছেদে কেন্দ্র এবং প্রতিটি রাজ্যের জন্য পাবলিক সার্ভিস কমিশন গঠনের বিধান রয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-28-FF658F2D3F",
+    "subject": "Current_Affairs",
+    "q": "[Daily Update 2026-12-28] Union Minister Shivraj Singh Chouhan currently holds which of the following portfolios in the Government of India?",
+    "q_bn": "কেন্দ্রীয় মন্ত্রী শিবরাজ সিং চৌহান বর্তমানে ভারত সরকারের কোন মন্ত্রকের দায়িত্বে রয়েছেন?",
+    "options": [
+      "Ministry of Jal Shakti",
+      "Ministry of Rural Development and Agriculture",
+      "Ministry of Education",
+      "Ministry of Road Transport and Highways"
+    ],
+    "options_bn": [
+      "জলশক্তি মন্ত্রক",
+      "গ্রামীণ উন্নয়ন ও কৃষি মন্ত্রক",
+      "শিক্ষা মন্ত্রক",
+      "সড়ক পরিবহন ও মহাসড়ক মন্ত্রক"
+    ],
+    "ans": 1,
+    "exp": "Shivraj Singh Chouhan serves as the Union Minister for Agriculture and Farmers' Welfare as well as the Ministry of Rural Development.",
+    "exp_bn": "শিবরাজ সিং চৌহান কেন্দ্রীয় কৃষি ও কৃষক কল্যাণ এবং গ্রামীণ উন্নয়ন মন্ত্রকের দায়িত্বে রয়েছেন।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-28-B7FE6442A0",
+    "subject": "WB_GK",
+    "q": "[Daily Update 2026-12-28] Under the provisions of which Act was the Public Service Commission, Bengal (now WBPSC) first established in 1937?",
+    "q_bn": "কোন আইনের বিধান অনুযায়ী ১৯৩৭ সালে প্রথম পাবলিক সার্ভিস কমিশন, বেঙ্গল (বর্তমানে WBPSC) গঠিত হয়েছিল?",
+    "options": [
+      "Government of India Act, 1919",
+      "Government of India Act, 1935",
+      "Indian Independence Act, 1947",
+      "Charter Act of 1853"
+    ],
+    "options_bn": [
+      "ভারত শাসন আইন, ১৯১৯",
+      "ভারত শাসন আইন, ১৯৩৫",
+      "ভারতীয় স্বাধীনতা আইন, ১৯৪৭",
+      "সনদ আইন, ১৮৫৩"
+    ],
+    "ans": 1,
+    "exp": "The Public Service Commission, Bengal was first constituted in 1937 under the provisions of the Government of India Act, 1935.",
+    "exp_bn": "ভারত শাসন আইন, ১৯৩৫-এর বিধান অনুযায়ী ১৯৩৭ সালে পাবলিক সার্ভিস কমিশন, বেঙ্গল প্রথম গঠিত হয়েছিল।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-28-2E7AFE735D",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-28] Who appoints the Chairman and other members of a State Public Service Commission in India?",
+    "q_bn": "ভারতে রাজ্য পাবলিক সার্ভিস কমিশনের (SPSC) চেয়ারম্যান এবং অন্যান্য সদস্যদের কে নিযুক্ত করেন?",
+    "options": [
+      "President of India",
+      "Governor of the State",
+      "Chief Minister of the State",
+      "Chief Justice of the High Court"
+    ],
+    "options_bn": [
+      "ভারতের রাষ্ট্রপতি",
+      "রাজ্যের রাজ্যপাল",
+      "রাজ্যের মুখ্যমন্ত্রী",
+      "হাইকোর্টের প্রধান বিচারপতি"
+    ],
+    "ans": 1,
+    "exp": "Under Article 316 of the Constitution, the Chairman and other members of a State Public Service Commission are appointed by the Governor of the State.",
+    "exp_bn": "সংবিধানের ৩১৬ অনুচ্ছেদ অনুসারে রাজ্য পাবলিক সার্ভিস কমিশনের চেয়ারম্যান ও অন্যান্য সদস্যদের সংশ্লিষ্ট রাজ্যের রাজ্যপাল নিযুক্ত করেন।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-28-7DCE463330",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-28] Which Schedule of the Indian Constitution lists the 29 functional matters of Panchayati Raj institutions related to rural development?",
+    "q_bn": "ভারতের সংবিধানের কোন তফসিলে গ্রামীণ উন্নয়ন সম্পর্কিত পঞ্চায়েতি রাজ প্রতিষ্ঠানগুলির ২৯টি কার্যকরী বিষয়ের উল্লেখ রয়েছে?",
+    "options": [
+      "Ninth Schedule",
+      "Tenth Schedule",
+      "Eleventh Schedule",
+      "Twelfth Schedule"
+    ],
+    "options_bn": [
+      "নবম তফসিল",
+      "দশম তফসিল",
+      "একাদশ তফসিল",
+      "দ্বাদশ তফসিল"
+    ],
+    "ans": 2,
+    "exp": "The Eleventh Schedule, added by the 73rd Constitutional Amendment Act of 1992, contains 29 functional subjects placed within the purview of Panchayats.",
+    "exp_bn": "১৯৯২ সালের ৭৩তম সংবিধান সংশোধন আইনের মাধ্যমে যুক্ত একাদশ তফসিলে পঞ্চায়েতের দায়িত্বভুক্ত ২৯টি কার্যকরী বিষয়ের তালিকা রয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
     "id": "AI-2026-12-27-D5000002E7",
     "subject": "Polity",
     "q": "[Daily Update 2026-12-27] Which landmark Supreme Court judgment laid down specific guidelines to be followed by police during arrest and detention to prevent custodial violence?",
