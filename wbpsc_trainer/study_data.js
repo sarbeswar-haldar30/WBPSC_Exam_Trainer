@@ -506,58 +506,190 @@ window.WBPSC_STUDY = {
     // ==================== 6. ARITHMETIC ====================
     {
       id: "Arithmetic",
-      title: "Arithmetic Shortcuts & Worked Examples",
-      title_bn: "পাটিগণিতের শর্টকাট ও সমাধান কৌশল",
-      examTag: "Food SI (50 Marks) • Clerkship (30) • Misc (50)",
+      title: "Arithmetic: Concepts, Shortcuts & Worked Examples",
+      title_bn: "পাটিগণিত: ধারণা, শর্টকাট ও সমাধানসহ উদাহরণ",
+      examTag: "Food SI (50 Marks) • Clerkship (30) • Misc (50) • IDO",
       sections: [
         {
-          heading: "1. Number System, HCF/LCM, Ratio & Mixture",
-          heading_bn: "১. সংখ্যা তত্ত্ব, ল.সা.গু/গ.সা.গু, অনুপাত ও মিশ্রণ",
+          heading: "1. Number System, Divisibility & Unit Digit",
+          heading_bn: "১. সংখ্যা তত্ত্ব, বিভাজ্যতা ও একক স্থানের অঙ্ক",
           body: `<ul>
-            <li><strong>HCF × LCM Rule:</strong> Product of two numbers = HCF × LCM. Greatest number dividing $a,b,c$ leaving same remainder $r$ = $\\text{HCF}(a-r, b-r, c-r)$.</li>
-            <li><strong>Divisibility of 11:</strong> Difference between sum of odd-place and even-place digits = 0 or multiple of 11.</li>
-            <li><strong>Mixture Replacement:</strong> After $n$ replacements of $x$ litres from total $V$, remaining pure liquid = $V\\left(1 - \\frac{x}{V}\\right)^n$.</li>
-            <li><strong>Alligation Rule:</strong> $\\frac{\\text{Cheaper}}{\\text{Dearer}} = \\frac{\\text{Dearer Price} - \\text{Mean}}{\\text{Mean} - \\text{Cheaper Price}}$.</li>
+            <li><strong>Core Types:</strong> Natural ($1,2,3\\dots$), Whole ($0,1,2\\dots$), Prime (only 2 factors; smallest prime = <strong>2</strong>, only even prime), Composite (≥3 factors; <strong>1</strong> is neither prime nor composite).</li>
+            <li><strong>Divisibility Rules:</strong> <strong>3 / 9</strong> → sum of digits divisible by 3 / 9. <strong>4 / 8</strong> → last 2 / 3 digits divisible by 4 / 8. <strong>6</strong> → divisible by both 2 and 3. <strong>11</strong> → $|(\\text{sum of odd-place digits}) - (\\text{sum of even-place digits})| = 0$ or multiple of 11.</li>
+            <li><strong>Useful Sum Formulas:</strong> First $n$ natural numbers $= \\frac{n(n+1)}{2}$ | First $n$ odd numbers $= n^2$ | First $n$ even numbers $= n(n+1)$ | Division rule: $\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}$.</li>
+            <li><strong>Worked Example 1 (Divisibility of 11):</strong> Find the smallest digit $x$ so that $7x25$ is divisible by 11.<br>
+              <em>Step 1:</em> Odd-place sum $= 7 + 2 = 9$; Even-place sum $= x + 5$.<br>
+              <em>Step 2:</em> Difference $= (x + 5) - 9 = x - 4$. For it to be $0$, <strong>$x = 4$</strong> (check: $7425 \\div 11 = 675$).</li>
+            <li><strong>Worked Example 2 (Unit Digit):</strong> Find the unit digit of $7^{53}$.<br>
+              <em>Step 1:</em> Cyclicity of 7 is <strong>4</strong> ($7^1\\to7, 7^2\\to9, 7^3\\to3, 7^4\\to1$).<br>
+              <em>Step 2:</em> $53 \\div 4$ leaves remainder <strong>1</strong> → unit digit is $7^1 =$ <strong>7</strong>.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>ল.সা.গু × গ.সা.গু:</strong> দুটি সংখ্যার গুণফল = গ.সা.গু × ল.সা.গু। একই ভাগশেষ r রাখতে বৃহত্তম ভাজক = HCF(a-r, b-r, c-r)।</li>
-            <li><strong>১১ দ্বারা বিভাজ্যতা:</strong> বিজোড় ও জোড় স্থানের অঙ্কগুলোর যোগফলের পার্থক্য ০ বা ১১-এর গুণিতক।</li>
-            <li><strong>মিশ্রণ প্রতিস্থাপন:</strong> V লিটার থেকে n বার x লিটার তুলে জল ঢাললে অবশিষ্ট খাঁটি তরল = V × (1 - x/V)ⁿ।</li>
-            <li><strong>অ্যালিগেশন সূত্র:</strong> সস্তা ও দামি উপাদানের অনুপাত = (দামি − গড়) : (গড় − সস্তা)।</li>
+            <li><strong>মৌলিক ধারণা:</strong> স্বাভাবিক সংখ্যা ($1,2,3\\dots$), পূর্ণসংখ্যা ($0,1,2\\dots$), মৌলিক সংখ্যা (সবচেয়ে ছোট ও একমাত্র জোড় মৌলিক সংখ্যা = <strong>২</strong>; <strong>১</strong> মৌলিক বা যৌগিক কোনোটিই নয়)।</li>
+            <li><strong>বিভাজ্যতার নিয়ম:</strong> <strong>৩ ও ৯</strong> → অঙ্কগুলোর যোগফল ৩/৯ দ্বারা বিভাজ্য। <strong>৪ ও ৮</strong> → শেষ ২/৩ অঙ্ক ৪/৮ দ্বারা বিভাজ্য। <strong>১১</strong> → বিজোড় ও জোড় স্থানের অঙ্কের যোগফলের পার্থক্য ০ বা ১১-এর গুণিতক।</li>
+            <li><strong>যোগফল সূত্র:</strong> প্রথম $n$ স্বাভাবিক সংখ্যা $= \\frac{n(n+1)}{2}$ | প্রথম $n$ বিজোড় সংখ্যা $= n^2$ | প্রথম $n$ জোড় সংখ্যা $= n(n+1)$।</li>
+            <li><strong>সমাধান ১ (১১ দ্বারা বিভাজ্যতা):</strong> $7x25$ সংখ্যাটি ১১ দ্বারা বিভাজ্য হলে $x$-এর ক্ষুদ্রতম মান কত?<br>
+              বিজোড় স্থানের যোগফল $= 7+2=9$; জোড় স্থানের যোগফল $= x+5$। পার্থক্য $(x+5)-9 = x-4 = 0 \\implies$ <strong>$x = 4$</strong> (যাচাই: $7425 \\div 11 = 675$)।</li>
+            <li><strong>সমাধান ২ (একক অঙ্ক):</strong> $7^{53}$-এর একক স্থানের অঙ্ক কত?<br>
+              ৭-এর চক্রাকার পর্যায় ৪ ($7, 9, 3, 1$)। $53 \\div 4$-এ ভাগশেষ <strong>১</strong> → একক অঙ্ক $7^1 =$ <strong>৭</strong>।</li>
           </ul>`
         },
         {
-          heading: "2. Percentage, Profit & Loss, SI & CI Shortcuts",
-          heading_bn: "২. শতকরা, লাভ-ক্ষতি, সরল ও চক্রবৃদ্ধি সুদের শর্টকাট",
+          heading: "2. HCF, LCM & Fractions",
+          heading_bn: "২. গ.সা.গু, ল.সা.গু ও ভগ্নাংশ",
           body: `<ul>
-            <li><strong>Fraction Equivalents:</strong> $50\\%=\\frac{1}{2}$, $33\\frac{1}{3}\\%=\\frac{1}{3}$, $25\\%=\\frac{1}{4}$, $20\\%=\\frac{1}{5}$, $16\\frac{2}{3}\\%=\\frac{1}{6}$, $14\\frac{2}{7}\\%=\\frac{1}{7}$, $12\\frac{1}{2}\\%=\\frac{1}{8}$, $11\\frac{1}{9}\\%=\\frac{1}{9}$.</li>
-            <li><strong>Price vs Consumption:</strong> Price +$R\\%$ → reduce consumption by $\\frac{R}{100+R}\\times 100\\%$.</li>
-            <li><strong>Same SP Trick:</strong> +$x\\%$ profit &amp; -$x\\%$ loss at same SP → ALWAYS net loss of $(x/10)^2\\%$.</li>
-            <li><strong>Dishonest Dealer:</strong> Profit% = $\\frac{\\text{Error}}{\\text{True} - \\text{Error}}\\times 100$. (e.g., 900g for 1kg → $\\frac{100}{900}\\times 100 = 11\\frac{1}{9}\\%$).</li>
-            <li><strong>SI Multiples:</strong> $\\frac{T_1}{T_2} = \\frac{n_1-1}{n_2-1}$. <strong>CI − SI (2 yrs):</strong> $P\\left(\\frac{R}{100}\\right)^2$.</li>
+            <li><strong>Product Rule:</strong> For two numbers $a$ and $b$, $a \\times b = \\text{HCF} \\times \\text{LCM}$.</li>
+            <li><strong>Fractions:</strong> $\\text{HCF of fractions} = \\frac{\\text{HCF of numerators}}{\\text{LCM of denominators}}$; $\\text{LCM of fractions} = \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}$.</li>
+            <li><strong>Remainder Rules:</strong> Greatest number dividing $a, b, c$ leaving <em>same remainder $r$</em> $= \\text{HCF}(a-r, b-r, c-r)$. Smallest number divisible by $a, b, c$ leaving remainder $r$ $= \\text{LCM}(a, b, c) + r$.</li>
+            <li><strong>Worked Example 1 (HCF × LCM):</strong> The HCF and LCM of two numbers are 12 and 240. If one number is 48, find the other.<br>
+              <em>Solution:</em> Other number $= \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{12 \\times 240}{48} =$ <strong>60</strong>.</li>
+            <li><strong>Worked Example 2 (Bell / LCM):</strong> Three bells ring at intervals of 6, 8, and 12 minutes. If they ring together at 9:00 AM, when will they ring together next?<br>
+              <em>Solution:</em> $\\text{LCM}(6, 8, 12) = 24$ minutes → they ring together again at <strong>9:24 AM</strong>.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>ভগ্নাংশের মান:</strong> ৫০%=১/২, ৩৩⅓%=১/৩, ২৫%=১/৪, ২০%=১/৫, ১৬⅔%=১/৬, ১২½%=১/৮, ১১⅑%=১/৯।</li>
-            <li><strong>দাম ও ব্যবহার:</strong> দাম R% বাড়লে ব্যবহার কমান = [R/(100+R)]×100%।</li>
-            <li><strong>একই বিক্রয়মূল্য:</strong> x% লাভ ও x% ক্ষতি হলে সর্বদা (x/10)²% ক্ষতি।</li>
-            <li><strong>অসাধু ব্যবসায়ী:</strong> ১ কেজির বদলে ৯০০ গ্রাম দিলে লাভ = (১০০/৯০০)×১০০ = ১১⅑%।</li>
-            <li><strong>সুদকষা:</strong> সরল সুদে T₁/T₂ = (n₁-1)/(n₂-1)। ২ বছরের CI − SI = P(R/100)²।</li>
+            <li><strong>গুণফল সূত্র:</strong> দুটি সংখ্যার গুণফল = গ.সা.গু × ল.সা.গু।</li>
+            <li><strong>ভগ্নাংশ:</strong> গ.সা.গু $= \\frac{\\text{লবের গ.সা.গু}}{\\text{হরের ল.সা.গু}}$; ল.সা.গু $= \\frac{\\text{লবের ল.সা.গু}}{\\text{হরের গ.সা.গু}}$।</li>
+            <li><strong>ভাগশেষ সূত্র:</strong> একই ভাগশেষ $r$ রাখতে বৃহত্তম ভাজক $= \\text{HCF}(a-r, b-r, c-r)$। ক্ষুদ্রতম সংখ্যা $= \\text{LCM}(a, b, c) + r$।</li>
+            <li><strong>সমাধান ১:</strong> দুটি সংখ্যার গ.সা.গু ১২ ও ল.সা.গু ২৪০। একটি সংখ্যা ৪৮ হলে অপরটি কত?<br>
+              অপর সংখ্যা $= \\frac{12 \\times 240}{48} =$ <strong>৬০</strong>।</li>
+            <li><strong>সমাধান ২ (ঘণ্টা):</strong> তিনটি ঘণ্টা যথাক্রমে ৬, ৮ ও ১২ মিনিট অন্তর বাজে। সকাল ৯টায় একসাথে বাজলে আবার কখন একসাথে বাজবে?<br>
+              ৬, ৮ ও ১২-এর ল.সা.গু = ২৪ মিনিট → <strong>সকাল ৯:২৪টায়</strong>।</li>
           </ul>`
         },
         {
-          heading: "3. Time & Work, Trains, Boats & Clock",
-          heading_bn: "৩. সময়-কার্য, ট্রেন, নৌকা-স্রোত ও ঘড়ি",
+          heading: "3. Percentage, Ratio, Proportion & Partnership",
+          heading_bn: "৩. শতকরা, অনুপাত, সমানুপাত ও অংশীদারি কারবার",
           body: `<ul>
-            <li><strong>LCM Method (Time &amp; Work):</strong> Total Work = LCM of individual days. Efficiency = Work / Days. Together = $\\frac{ab}{a+b}$.</li>
-            <li><strong>Trains &amp; Speed:</strong> km/h $\\times \\frac{5}{18} =$ m/s. Average speed (equal distances) = $\\frac{2xy}{x+y}$.</li>
-            <li><strong>Boats &amp; Streams:</strong> Boat speed $u = \\frac{D+U}{2}$; Stream speed $v = \\frac{D-U}{2}$.</li>
-            <li><strong>Watch Hands Together:</strong> Between $H$ and $H+1$ o'clock, hands coincide at $\\frac{60}{11} \\times H$ min past $H$ (e.g., 9–10 o'clock → $49\\frac{1}{11}$ min past 9).</li>
+            <li><strong>Must-Know Fraction Table:</strong> $50\\%=\\frac{1}{2}$, $33\\frac{1}{3}\\%=\\frac{1}{3}$, $25\\%=\\frac{1}{4}$, $20\\%=\\frac{1}{5}$, $16\\frac{2}{3}\\%=\\frac{1}{6}$, $14\\frac{2}{7}\\%=\\frac{1}{7}$, $12\\frac{1}{2}\\%=\\frac{1}{8}$, $11\\frac{1}{9}\\%=\\frac{1}{9}$, $10\\%=\\frac{1}{10}$.</li>
+            <li><strong>Key Shortcuts:</strong> If price rises by $R\\%$, reduce consumption by $\\frac{R}{100+R}\\times 100\\%$ to keep expenditure constant. Net % change for successive changes $a\\%$ and $b\\%$: $a + b + \\frac{ab}{100}$.</li>
+            <li><strong>Ratio &amp; Partnership:</strong> Profit share $\\propto (\\text{Capital} \\times \\text{Time})$. If $A:B = 2:3$ and $B:C = 4:5$, then $A:B:C = 8:12:15$.</li>
+            <li><strong>Worked Example 1 (Price vs Consumption):</strong> Sugar price increases by 25%. By what % must a family reduce consumption so expenditure stays the same?<br>
+              <em>Solution:</em> $\\frac{25}{100 + 25} \\times 100 = \\frac{25}{125} \\times 100 =$ <strong>20%</strong>.</li>
+            <li><strong>Worked Example 2 (Partnership):</strong> A invests ₹10,000 for 12 months and B invests ₹15,000 for 8 months. Share a profit of ₹6,000.<br>
+              <em>Solution:</em> Ratio $= (10000 \\times 12) : (15000 \\times 8) = 120000 : 120000 = 1:1$ → Each gets <strong>₹3,000</strong>.</li>
           </ul>`,
           body_bn: `<ul>
-            <li><strong>সময় ও কার্য:</strong> মোট কাজ = দিনগুলোর ল.সা.গু। দুজনে একসাথে = (a×b)/(a+b) দিন।</li>
-            <li><strong>ট্রেন ও বেগ:</strong> কিমি/ঘণ্টা × ৫/১৮ = মি/সে। সমান দূরত্বের গড় বেগ = 2xy/(x+y)।</li>
-            <li><strong>নৌকা ও স্রোত:</strong> নৌকার বেগ = (D+U)/2; স্রোতের বেগ = (D−U)/2।</li>
-            <li><strong>ঘড়ির কাঁটা একসাথে:</strong> H ও H+1 টার মধ্যে একসাথে হয় (60/11)×H মিনিটে।</li>
+            <li><strong>গুরুত্বপূর্ণ ভগ্নাংশ:</strong> $50\\%=\\frac{1}{2}$, $33\\frac{1}{3}\\%=\\frac{1}{3}$, $25\\%=\\frac{1}{4}$, $20\\%=\\frac{1}{5}$, $16\\frac{2}{3}\\%=\\frac{1}{6}$, $12\\frac{1}{2}\\%=\\frac{1}{8}$, $11\\frac{1}{9}\\%=\\frac{1}{9}$।</li>
+            <li><strong>দাম ও ব্যবহার:</strong> দাম $R\\%$ বাড়লে খরচ একই রাখতে ব্যবহার কমান $= \\frac{R}{100+R}\\times 100\\%$। পরপর $a\\%$ ও $b\\%$ পরিবর্তনে মোট পরিবর্তন $= a + b + \\frac{ab}{100}$।</li>
+            <li><strong>অংশীদারি কারবার:</strong> লভ্যাংশের অনুপাত $= (\\text{মূলধন} \\times \\text{সময়})$।</li>
+            <li><strong>সমাধান ১:</strong> চিনির দাম ২৫% বাড়লে খরচ অপরিবর্তিত রাখতে ব্যবহার কত% কমাতে হবে?<br>
+              $\\frac{25}{100+25}\\times 100 =$ <strong>২০%</strong>।</li>
+            <li><strong>সমাধান ২:</strong> A ১০,০০০ টাকা ১২ মাসের জন্য ও B ১৫,০০০ টাকা ৮ মাসের জন্য বিনিয়োগ করল। ৬,০০০ টাকা লাভে কে কত পাবে?<br>
+              অনুপাত $= 120000 : 120000 = 1:1$ → প্রত্যেকে <strong>৩,০০০ টাকা</strong>।</li>
+          </ul>`
+        },
+        {
+          heading: "4. Profit, Loss & Discount",
+          heading_bn: "৪. লাভ, ক্ষতি ও ছাড় (Discount)",
+          body: `<ul>
+            <li><strong>Core Rules:</strong> Profit% / Loss% is ALWAYS calculated on <strong>Cost Price (CP)</strong>. Discount% is ALWAYS calculated on <strong>Marked Price (MP)</strong>.</li>
+            <li><strong>Same SP Trick:</strong> Selling two items at the same SP, one at $+x\\%$ profit and the other at $-x\\%$ loss → ALWAYS net <strong>loss</strong> of $\\left(\\frac{x}{10}\\right)^2\\%$.</li>
+            <li><strong>Dishonest Dealer:</strong> $\\text{Profit}\\% = \\frac{\\text{Error}}{\\text{True} - \\text{Error}} \\times 100$.</li>
+            <li><strong>Successive Discount:</strong> Equivalent single discount of $d_1\\%$ and $d_2\\% = d_1 + d_2 - \\frac{d_1 d_2}{100}$.</li>
+            <li><strong>Worked Example 1 (Same SP):</strong> Two bikes are sold at ₹50,000 each, one at 20% gain and one at 20% loss. Find net result.<br>
+              <em>Solution:</em> Net loss $= (20/10)^2 = 2^2 =$ <strong>4% loss</strong>.</li>
+            <li><strong>Worked Example 2 (Successive Discount):</strong> Find the single equivalent discount for 20% and 10%.<br>
+              <em>Solution:</em> $20 + 10 - \\frac{20 \\times 10}{100} = 30 - 2 =$ <strong>28%</strong>.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>মূল নিয়ম:</strong> লাভ বা ক্ষতি সর্বদা <strong>ক্রয়মূল্যের (CP)</strong> ওপর এবং ছাড় সর্বদা <strong>ধার্যমূল্যের (MP)</strong> ওপর হিসাব করা হয়।</li>
+            <li><strong>একই বিক্রয়মূল্য:</strong> $x\\%$ লাভ ও $x\\%$ ক্ষতিতে বিক্রি করলে সর্বদা $\\left(\\frac{x}{10}\\right)^2\\%$ <strong>ক্ষতি</strong> হয়।</li>
+            <li><strong>অসাধু ব্যবসায়ী:</strong> ১ কেজির বদলে ৯০০ গ্রাম দিলে লাভ $= \\frac{100}{900}\\times 100 = 11\\frac{1}{9}\\%$।</li>
+            <li><strong>পরপর ছাড়:</strong> $d_1\\%$ ও $d_2\\%$ ছাড়ের সমতুল্য একক ছাড় $= d_1 + d_2 - \\frac{d_1 d_2}{100}$।</li>
+            <li><strong>সমাধান ১:</strong> দুটি বাইক ৫০,০০০ টাকায় বিক্রি করে একটিতে ২০% লাভ ও অন্যটিতে ২০% ক্ষতি হলে মোটের ওপর কী হবে?<br>
+              $(20/10)^2 =$ <strong>৪% ক্ষতি</strong>।</li>
+            <li><strong>সমাধান ২:</strong> ২০% ও ১০% পরপর ছাড়ের সমতুল্য একক ছাড় কত?<br>
+              $20 + 10 - \\frac{20\\times 10}{100} =$ <strong>২৮%</strong>।</li>
+          </ul>`
+        },
+        {
+          heading: "5. Simple Interest (SI) & Compound Interest (CI)",
+          heading_bn: "৫. সরল সুদ (SI) ও চক্রবৃদ্ধি সুদ (CI)",
+          body: `<ul>
+            <li><strong>Core Formulas:</strong> $SI = \\frac{P \\times R \\times T}{100}$ | $A_{CI} = P\\left(1 + \\frac{R}{100}\\right)^T$ | $CI = A_{CI} - P$.</li>
+            <li><strong>SI Multiples Trick:</strong> If a sum becomes $n_1$ times in $T_1$ years and $n_2$ times in $T_2$ years, then $\\frac{T_1}{T_2} = \\frac{n_1 - 1}{n_2 - 1}$.</li>
+            <li><strong>CI − SI Difference (2 Years):</strong> $\\text{Diff} = P\\left(\\frac{R}{100}\\right)^2$. <strong>3 Years:</strong> $P\\left(\\frac{R}{100}\\right)^2\\left(3 + \\frac{R}{100}\\right)$.</li>
+            <li><strong>Worked Example 1 (SI Multiples):</strong> A sum doubles in 8 years at simple interest. In how many years will it triple?<br>
+              <em>Solution:</em> $\\frac{8}{T_2} = \\frac{2 - 1}{3 - 1} = \\frac{1}{2} \\implies T_2 =$ <strong>16 years</strong>.</li>
+            <li><strong>Worked Example 2 (CI − SI, 2 yrs):</strong> Find the difference between CI and SI on ₹5,000 at 10% p.a. for 2 years.<br>
+              <em>Solution:</em> $5000 \\times \\left(\\frac{10}{100}\\right)^2 = 5000 \\times \\frac{1}{100} =$ <strong>₹50</strong>.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>মূল সূত্র:</strong> $SI = \\frac{P\\times R\\times T}{100}$ | $A_{CI} = P\\left(1+\\frac{R}{100}\\right)^T$।</li>
+            <li><strong>গুণিতক শর্টকাট (SI):</strong> $\\frac{T_1}{T_2} = \\frac{n_1-1}{n_2-1}$।</li>
+            <li><strong>CI − SI পার্থক্য (২ বছর):</strong> $P\\left(\\frac{R}{100}\\right)^2$।</li>
+            <li><strong>সমাধান ১:</strong> কোনো আসল সরল সুদে ৮ বছরে দ্বিগুণ হয়। কত বছরে তিনগুণ হবে?<br>
+              $\\frac{8}{T_2} = \\frac{2-1}{3-1} \\implies T_2 =$ <strong>১৬ বছর</strong>।</li>
+            <li><strong>সমাধান ২:</strong> ৫,০০০ টাকার ১০% হারে ২ বছরের চক্রবৃদ্ধি ও সরল সুদের পার্থক্য কত?<br>
+              $5000 \\times (10/100)^2 =$ <strong>৫০ টাকা</strong>।</li>
+          </ul>`
+        },
+        {
+          heading: "6. Average, Mixture & Alligation",
+          heading_bn: "৬. গড়, মিশ্রণ ও অ্যালিগেশন",
+          body: `<ul>
+            <li><strong>Average Rule:</strong> $\\text{Average} = \\frac{\\text{Sum of observations}}{\\text{Number of observations}}$. Average of first $n$ natural numbers $= \\frac{n+1}{2}$.</li>
+            <li><strong>Alligation Rule:</strong> $\\frac{\\text{Qty. of Cheaper}}{\\text{Qty. of Dearer}} = \\frac{\\text{Dearer Price} - \\text{Mean}}{\\text{Mean} - \\text{Cheaper Price}}$.</li>
+            <li><strong>Mixture Replacement:</strong> After $n$ replacements of $x$ litres from total $V$, remaining pure liquid $= V\\left(1 - \\frac{x}{V}\\right)^n$.</li>
+            <li><strong>Worked Example 1 (Alligation):</strong> In what ratio must rice at ₹40/kg and ₹60/kg be mixed to get a mixture worth ₹48/kg?<br>
+              <em>Solution:</em> $\\frac{\\text{Cheaper}}{\\text{Dearer}} = \\frac{60 - 48}{48 - 40} = \\frac{12}{8} =$ <strong>3 : 2</strong>.</li>
+            <li><strong>Worked Example 2 (Replacement):</strong> A vessel has 40 L pure milk. 4 L is removed and replaced with water twice. Find remaining milk.<br>
+              <em>Solution:</em> $40\\left(1 - \\frac{4}{40}\\right)^2 = 40 \\times (0.9)^2 = 40 \\times 0.81 =$ <strong>32.4 L</strong>.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>গড়:</strong> $\\text{গড়} = \\frac{\\text{মোট যোগফল}}{\\text{সংখ্যা}}$। প্রথম $n$ স্বাভাবিক সংখ্যার গড় $= \\frac{n+1}{2}$।</li>
+            <li><strong>অ্যালিগেশন:</strong> সস্তা ও দামি উপাদানের অনুপাত $= (\\text{দামি} - \\text{গড়}) : (\\text{গড়} - \\text{সস্তা})$।</li>
+            <li><strong>মিশ্রণ প্রতিস্থাপন:</strong> $V$ লিটার থেকে $n$ বার $x$ লিটার তুলে জল ঢাললে অবশিষ্ট খাঁটি তরল $= V\\left(1 - \\frac{x}{V}\\right)^n$।</li>
+            <li><strong>সমাধান ১:</strong> ৪০ টাকা/কেজি ও ৬০ টাকা/কেজি চাল কী অনুপাতে মেশালে গড় দাম ৪৮ টাকা/কেজি হবে?<br>
+              $(60-48) : (48-40) = 12 : 8 =$ <strong>৩ : ২</strong>।</li>
+            <li><strong>সমাধান ২:</strong> ৪০ লিটার খাঁটি দুধ থেকে ৪ লিটার তুলে সমপরিমাণ জল ঢালা হলো। এটি ২ বার করলে কত লিটার দুধ থাকবে?<br>
+              $40\\times (0.9)^2 = 40\\times 0.81 =$ <strong>৩২.৪ লিটার</strong>।</li>
+          </ul>`
+        },
+        {
+          heading: "7. Time & Work, Pipes & Cisterns",
+          heading_bn: "৭. সময়-কার্য এবং নল ও চৌবাচ্চা",
+          body: `<ul>
+            <li><strong>LCM Efficiency Method:</strong> Take Total Work = LCM of days. Efficiency $= \\frac{\\text{Total Work}}{\\text{Days}}$. Together (two workers): $\\frac{ab}{a+b}$ days.</li>
+            <li><strong>MDH Formula:</strong> $\\frac{M_1 D_1 H_1}{W_1} = \\frac{M_2 D_2 H_2}{W_2}$ (Men × Days × Hours / Work).</li>
+            <li><strong>Pipes &amp; Cisterns:</strong> Inlet efficiency is <strong>positive (+)</strong>; Outlet/leak efficiency is <strong>negative (−)</strong>.</li>
+            <li><strong>Worked Example 1 (Together):</strong> A can do a job in 12 days and B in 18 days. How long will they take together?<br>
+              <em>Solution:</em> LCM(12, 18) = 36 units. A = 3 units/day, B = 2 units/day. Together $= \\frac{36}{3+2} = \\frac{36}{5} =$ <strong>7.2 days ($7\\frac{1}{5}$ days)</strong>.</li>
+            <li><strong>Worked Example 2 (MDH):</strong> If 12 men finish a wall in 10 days, how many days will 15 men take?<br>
+              <em>Solution:</em> $12 \\times 10 = 15 \\times D_2 \\implies D_2 = \\frac{120}{15} =$ <strong>8 days</strong>.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>ল.সা.গু পদ্ধতি:</strong> মোট কাজ = দিনগুলোর ল.সা.গু। দুজনে একসাথে $= \\frac{ab}{a+b}$ দিন।</li>
+            <li><strong>MDH সূত্র:</strong> $\\frac{M_1 D_1 H_1}{W_1} = \\frac{M_2 D_2 H_2}{W_2}$।</li>
+            <li><strong>নল ও চৌবাচ্চা:</strong> জল ভরার নল <strong>(+)</strong>, জল খালি করার নল <strong>(−)</strong>।</li>
+            <li><strong>সমাধান ১:</strong> A একটি কাজ ১২ দিনে ও B ১৮ দিনে করে। একসাথে কত দিনে করবে?<br>
+              মোট কাজ = ল.সা.গু(১২, ১৮) = ৩৬ ইউনিট। একসাথে $= \\frac{36}{3+2} =$ <strong>৭.২ দিন</strong>।</li>
+            <li><strong>সমাধান ২:</strong> ১২ জন লোক একটি কাজ ১০ দিনে করলে ১৫ জন লোক কত দিনে করবে?<br>
+              $12\\times 10 = 15\\times D_2 \\implies D_2 =$ <strong>৮ দিন</strong>।</li>
+          </ul>`
+        },
+        {
+          heading: "8. Time, Speed, Distance, Trains, Boats & Mensuration",
+          heading_bn: "৮. সময়-দূরত্ব-বেগ, ট্রেন, নৌকা-স্রোত ও পরিমিতি",
+          body: `<ul>
+            <li><strong>Unit Conversion:</strong> $\\text{km/h} \\times \\frac{5}{18} = \\text{m/s}$ | $\\text{m/s} \\times \\frac{18}{5} = \\text{km/h}$. Equal-distance average speed $= \\frac{2xy}{x+y}$.</li>
+            <li><strong>Trains &amp; Relative Speed:</strong> Same direction: $S_1 - S_2$; Opposite direction: $S_1 + S_2$. Crossing a platform = Train length + Platform length.</li>
+            <li><strong>Boats &amp; Streams:</strong> Boat speed $u = \\frac{D + U}{2}$; Stream speed $v = \\frac{D - U}{2}$ (where $D =$ downstream, $U =$ upstream).</li>
+            <li><strong>Key Mensuration Formulas:</strong> Circle Area $= \\pi r^2$, Circumference $= 2\\pi r$ | Rectangle Area $= lb$ | Cube Vol $= a^3$ | Cylinder Vol $= \\pi r^2 h$ | Cone Vol $= \\frac{1}{3}\\pi r^2 h$.</li>
+            <li><strong>Worked Example 1 (Train):</strong> A 150 m train travels at 54 km/h. How long does it take to cross a pole?<br>
+              <em>Solution:</em> Speed $= 54 \\times \\frac{5}{18} = 15$ m/s. Time $= \\frac{150}{15} =$ <strong>10 seconds</strong>.</li>
+            <li><strong>Worked Example 2 (Boat &amp; Stream):</strong> A boat goes downstream at 14 km/h and upstream at 8 km/h. Find boat speed and stream speed.<br>
+              <em>Solution:</em> Boat speed $= \\frac{14+8}{2} =$ <strong>11 km/h</strong>; Stream speed $= \\frac{14-8}{2} =$ <strong>3 km/h</strong>.</li>
+          </ul>`,
+          body_bn: `<ul>
+            <li><strong>একক রূপান্তর:</strong> $\\text{km/h} \\times \\frac{5}{18} = \\text{m/s}$। সমান দূরত্বে গড় বেগ $= \\frac{2xy}{x+y}$।</li>
+            <li><strong>ট্রেন ও আপেক্ষিক বেগ:</strong> একই দিকে গেলে $(S_1 - S_2)$; বিপরীত দিকে গেলে $(S_1 + S_2)$।</li>
+            <li><strong>নৌকা ও স্রোত:</strong> নৌকার বেগ $= \\frac{D+U}{2}$; স্রোতের বেগ $= \\frac{D-U}{2}$।</li>
+            <li><strong>পরিমিতি সূত্র:</strong> বৃত্তের ক্ষেত্রফল $= \\pi r^2$, পরিধি $= 2\\pi r$ | ঘনকের আয়তন $= a^3$ | চোঙের আয়তন $= \\pi r^2 h$ | শঙ্কুর আয়তন $= \\frac{1}{3}\\pi r^2 h$।</li>
+            <li><strong>সমাধান ১ (ট্রেন):</strong> ১৫০ মিটার লম্বা একটি ট্রেন ৫৪ কিমি/ঘণ্টা বেগে গেলে একটি খুঁটি অতিক্রম করতে কত সময় নেবে?<br>
+              বেগ $= 54 \\times \\frac{5}{18} = 15$ মি/সে। সময় $= \\frac{150}{15} =$ <strong>১০ সেকেন্ড</strong>।</li>
+            <li><strong>সমাধান ২ (নৌকা):</strong> অনুকূলে বেগ ১৪ কিমি/ঘণ্টা ও প্রতিকূলে ৮ কিমি/ঘণ্টা হলে নৌকা ও স্রোতের বেগ কত?<br>
+              নৌকা $= \\frac{14+8}{2} =$ <strong>১১ কিমি/ঘণ্টা</strong>; স্রোত $= \\frac{14-8}{2} =$ <strong>৩ কিমি/ঘণ্টা</strong>।</li>
           </ul>`
         }
       ]
