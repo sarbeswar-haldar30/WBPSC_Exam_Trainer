@@ -16,6 +16,7 @@ NODE_DUMP = r"""
 global.window = {};
 require('./data.js');
 require('./pyq_data.js');
+require('./solved_papers_data.js');
 require('./study_data.js');
 require('./study_updates.js');
 require('./current_affairs.js');
@@ -193,6 +194,17 @@ def main():
                 ") on conflict (id) do update set subject=excluded.subject, q=excluded.q, q_bn=excluded.q_bn, options=excluded.options, options_bn=excluded.options_bn, ans=excluded.ans, exp=excluded.exp, exp_bn=excluded.exp_bn, source_type='pyq', exam_key=excluded.exam_key;"
             )
 
+    solved = (data.get("WBPSC_SOLVED_PAPERS") or {}).get("questions") or {}
+    for exam_key, qlist in solved.items():
+        for q in qlist:
+            lines.append(
+                "insert into public.questions (id, subject, q, q_bn, options, options_bn, ans, exp, exp_bn, source_type, exam_key) values ("
+                f"{sql_str(q['id'])}, {sql_str(q['subject'])}, {sql_str(q['q'])}, {sql_str(q.get('q_bn', ''))}, "
+                f"{sql_json(q['options'])}, {sql_json(q.get('options_bn'))}, {int(q['ans'])}, "
+                f"{sql_str(q.get('exp', ''))}, {sql_str(q.get('exp_bn', ''))}, 'solved', {sql_str(exam_key)}"
+                ") on conflict (id) do update set subject=excluded.subject, q=excluded.q, q_bn=excluded.q_bn, options=excluded.options, options_bn=excluded.options_bn, ans=excluded.ans, exp=excluded.exp, exp_bn=excluded.exp_bn, source_type='solved', exam_key=excluded.exam_key;"
+            )
+
     lines.append("")
     for fc in data["WBPSC_DATA"]["flashcards"]:
         lines.append(
@@ -229,7 +241,7 @@ def main():
         f"Generated {OUT_SQL}:\n"
         f"  exam_patterns:  {len(exams)}\n"
         f"  study_chapters: {len(chapters)}\n"
-        f"  questions:      {len(data['WBPSC_DATA']['questions']) + sum(len(v) for v in data['WBPSC_PYQS'].values())}\n"
+        f"  questions:      {len(data['WBPSC_DATA']['questions']) + sum(len(v) for v in data['WBPSC_PYQS'].values()) + sum(len(v) for v in solved.values())}\n"
         f"  flashcards:     {len(data['WBPSC_DATA']['flashcards'])}\n"
         f"  current_affairs:{len(data['WBPSC_CA'])}\n"
         f"  study_updates:  {len(data['WBPSC_STUDY_UPDATES'])}"

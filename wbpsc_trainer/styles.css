@@ -1056,3 +1056,61 @@ input[type="text"], input[type="date"], textarea {
   overflow-y: auto;
 }
 
+.linkish-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--primary);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.linkish-btn:hover { opacity: 0.85; }
+
+.solved-paper-reader { margin-top: 18px; }
+.solved-reader-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: min(70vh, 720px);
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.solved-q-item {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: var(--bg);
+}
+.solved-q-item h4 { margin: 0 0 8px; font-size: 0.95rem; }
+.solved-subject-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--primary);
+  background: rgba(37, 99, 235, 0.1);
+  padding: 2px 6px;
+  border-radius: 5px;
+  vertical-align: middle;
+}
+.solved-q-text { margin: 0 0 8px; line-height: 1.45; }
+.solved-opt-list {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.solved-opt {
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 0.88rem;
+}
+.solved-opt.correct {
+  border-color: rgba(34, 197, 94, 0.45);
+  background: rgba(34, 197, 94, 0.12);
+  font-weight: 600;
+}
+.solved-exp { margin: 0; font-size: 0.78rem; }
+

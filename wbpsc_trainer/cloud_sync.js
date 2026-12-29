@@ -515,11 +515,19 @@
         Object.entries(pyqs).forEach(([k, list]) => {
           pyqByKey[k] = new Map((list || []).map(q => [q.id, q]));
         });
+        window.WBPSC_SOLVED_PAPERS = window.WBPSC_SOLVED_PAPERS || { catalog: [], questions: {} };
+        const solvedQs = { ...(window.WBPSC_SOLVED_PAPERS.questions || {}) };
+        const solvedByKey = {};
+        Object.entries(solvedQs).forEach(([k, list]) => {
+          solvedByKey[k] = new Map((list || []).map(q => [q.id, q]));
+        });
 
         qRes.data.forEach(r => {
-          const existing = (r.source_type === "pyq" && r.exam_key)
-            ? pyqByKey[r.exam_key]?.get(r.id)
-            : bankById.get(r.id);
+          const existing = (r.source_type === "solved" && r.exam_key)
+            ? solvedByKey[r.exam_key]?.get(r.id)
+            : (r.source_type === "pyq" && r.exam_key)
+              ? pyqByKey[r.exam_key]?.get(r.id)
+              : bankById.get(r.id);
           const obj = {
             ...(existing || {}),
             id: r.id, subject: r.subject, q: r.q,
@@ -530,7 +538,10 @@
             exp: r.exp || existing?.exp || "",
             exp_bn: r.exp_bn || existing?.exp_bn || undefined
           };
-          if (r.source_type === "pyq" && r.exam_key) {
+          if (r.source_type === "solved" && r.exam_key) {
+            solvedByKey[r.exam_key] = solvedByKey[r.exam_key] || new Map();
+            solvedByKey[r.exam_key].set(r.id, obj);
+          } else if (r.source_type === "pyq" && r.exam_key) {
             pyqByKey[r.exam_key] = pyqByKey[r.exam_key] || new Map();
             pyqByKey[r.exam_key].set(r.id, obj);
           } else {
@@ -543,6 +554,10 @@
           pyqs[k] = Array.from(map.values());
         });
         window.WBPSC_PYQS = pyqs;
+        Object.entries(solvedByKey).forEach(([k, map]) => {
+          solvedQs[k] = Array.from(map.values());
+        });
+        window.WBPSC_SOLVED_PAPERS.questions = solvedQs;
       }
 
       if (fcRes.data && fcRes.data.length) {
@@ -574,6 +589,7 @@
       }
       if (typeof loadFlashcards === "function") loadFlashcards();
       if (typeof renderExamTracker === "function") renderExamTracker();
+      if (typeof renderSolvedPapersCatalog === "function") renderSolvedPapersCatalog();
     } catch (err) {
       // Tables not created yet or offline — continue smoothly
     }

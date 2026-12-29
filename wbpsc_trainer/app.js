@@ -124,6 +124,7 @@ function switchView(name) {
   if (name === "ca") renderCAFeed();
   if (name === "history") renderHistory();
   if (name === "smart" && window.wbpscSmartLearning) window.wbpscSmartLearning.render();
+  if (name === "solved") renderSolvedPapersCatalog();
 }
 
 document.querySelectorAll(".nav-btn").forEach(btn => {
@@ -1439,6 +1440,184 @@ function updatePyqBestBadges() {
 }
 updatePyqBestBadges();
 
+// ================= SOLVED QUESTION PAPERS =================
+const solvedPaperState = { year: "all", session: "all", set: "all", activePaperId: null };
+
+function getSolvedPapersRoot() {
+  return window.WBPSC_SOLVED_PAPERS || { catalog: [], questions: {} };
+}
+
+function getSolvedPaperQuestions(examKey) {
+  const root = getSolvedPapersRoot();
+  return (root.questions && root.questions[examKey]) || [];
+}
+
+function renderSolvedPapersCatalog() {
+  const grid = document.getElementById("solved-papers-grid");
+  if (!grid) return;
+  const catalog = [...(getSolvedPapersRoot().catalog || [])];
+  if (!catalog.length) {
+    grid.innerHTML = `<p class="muted">No solved papers loaded yet. Run <code>import_solved_papers_2026.py</code> or sync from cloud.</p>`;
+    return;
+  }
+
+  const years = ["all", ...new Set(catalog.map(c => String(c.year)))].sort((a, b) => (a === "all" ? -1 : b === "all" ? 1 : Number(b) - Number(a)));
+  const sessions = ["all", ...new Set(catalog.map(c => String(c.session)))].sort((a, b) => (a === "all" ? -1 : Number(a) - Number(b)));
+  const sets = ["all", ...new Set(catalog.map(c => c.set))].sort();
+
+  const yearEl = document.getElementById("solved-year-filters");
+  const sessEl = document.getElementById("solved-session-filters");
+  const setEl = document.getElementById("solved-set-filters");
+  if (yearEl && !yearEl.dataset.wired) {
+    yearEl.dataset.wired = "1";
+    yearEl.addEventListener("click", e => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      solvedPaperState.year = pill.dataset.solvedYear;
+      yearEl.querySelectorAll(".pill").forEach(p => p.classList.toggle("active", p === pill));
+      renderSolvedPapersCatalog();
+    });
+  }
+  if (sessEl && !sessEl.dataset.wired) {
+    sessEl.dataset.wired = "1";
+    sessEl.addEventListener("click", e => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      solvedPaperState.session = pill.dataset.solvedSession;
+      sessEl.querySelectorAll(".pill").forEach(p => p.classList.toggle("active", p === pill));
+      renderSolvedPapersCatalog();
+    });
+  }
+  if (setEl && !setEl.dataset.wired) {
+    setEl.dataset.wired = "1";
+    setEl.addEventListener("click", e => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      solvedPaperState.set = pill.dataset.solvedSet;
+      setEl.querySelectorAll(".pill").forEach(p => p.classList.toggle("active", p === pill));
+      renderSolvedPapersCatalog();
+    });
+  }
+
+  if (yearEl) {
+    yearEl.innerHTML = years.map(y => `<button type="button" class="pill${solvedPaperState.year === y ? " active" : ""}" data-solved-year="${y}">${y === "all" ? "All years" : y}</button>`).join("");
+  }
+  if (sessEl) {
+    sessEl.innerHTML = sessions.map(s => `<button type="button" class="pill${solvedPaperState.session === s ? " active" : ""}" data-solved-session="${s}">${s === "all" ? "All sessions" : `Session ${s}`}</button>`).join("");
+  }
+  if (setEl) {
+    setEl.innerHTML = sets.map(s => `<button type="button" class="pill${solvedPaperState.set === s ? " active" : ""}" data-solved-set="${s}">${s === "all" ? "All sets" : `Set ${s}`}</button>`).join("");
+  }
+
+  const filtered = catalog.filter(c => {
+    if (solvedPaperState.year !== "all" && String(c.year) !== solvedPaperState.year) return false;
+    if (solvedPaperState.session !== "all" && String(c.session) !== solvedPaperState.session) return false;
+    if (solvedPaperState.set !== "all" && c.set !== solvedPaperState.set) return false;
+    return true;
+  });
+
+  grid.innerHTML = filtered.map(p => {
+    const m = p.marking || { pos: 1, neg: 0.25 };
+    return `
+      <div class="mode-card solved-paper-card" data-paper-id="${p.id}">
+        <div class="mode-tag">${p.exam} ${p.year} • Session ${p.session}</div>
+        <h4>Set ${p.set} — ${p.exam_date}</h4>
+        <p>${p.sections || "MCQ paper"} • <strong>${p.question_count}</strong> Q extracted • <strong>+${m.pos} / -${m.neg}</strong></p>
+        <button type="button" class="btn primary small solved-view-btn" data-paper-id="${p.id}">View solved paper</button>
+        <button type="button" class="btn outline small solved-practice-btn" data-exam-key="${p.exam_key}">Practice test</button>
+      </div>`;
+  }).join("") || `<p class="muted">No papers match these filters.</p>`;
+
+  grid.querySelectorAll(".solved-view-btn").forEach(btn => {
+    btn.addEventListener("click", () => openSolvedPaperReader(btn.dataset.paperId));
+  });
+  grid.querySelectorAll(".solved-practice-btn").forEach(btn => {
+    btn.addEventListener("click", () => startSolvedPaperPractice(btn.dataset.examKey));
+  });
+
+  const reader = document.getElementById("solved-paper-reader");
+  if (reader && solvedPaperState.activePaperId) {
+    reader.classList.remove("hidden");
+  } else if (reader) {
+    reader.classList.add("hidden");
+  }
+}
+
+function startSolvedPaperPractice(examKey) {
+  const meta = (getSolvedPapersRoot().catalog || []).find(c => c.exam_key === examKey);
+  const qs = [...getSolvedPaperQuestions(examKey)].sort((a, b) => (a.paper_q || 0) - (b.paper_q || 0));
+  if (!qs.length) return;
+  const m = meta?.marking || { pos: 1, neg: 0.25 };
+  startQuiz({
+    title: meta?.title || `Solved paper ${examKey}`,
+    subject: "ALL",
+    count: qs.length,
+    pos: m.pos,
+    neg: m.neg,
+    mins: meta?.duration_mins || 90,
+    instant: true,
+    customQuestions: qs
+  });
+}
+
+function openSolvedPaperReader(paperId) {
+  const meta = (getSolvedPapersRoot().catalog || []).find(c => c.id === paperId);
+  if (!meta) return;
+  const qs = [...getSolvedPaperQuestions(meta.exam_key)].sort((a, b) => (a.paper_q || 0) - (b.paper_q || 0));
+  solvedPaperState.activePaperId = paperId;
+  const reader = document.getElementById("solved-paper-reader");
+  const list = document.getElementById("solved-reader-list");
+  if (!reader || !list) return;
+  reader.classList.remove("hidden");
+  document.getElementById("solved-reader-crumb").textContent = `${meta.exam} • ${meta.year} • Session ${meta.session} • Set ${meta.set}`;
+  document.getElementById("solved-reader-title").textContent = meta.title;
+  document.getElementById("solved-reader-meta").textContent =
+    `${meta.sections || "MCQ"} • Advt ${meta.advt_no || ""} • ${qs.length} questions with official answers`;
+  list.innerHTML = qs.map(q => {
+    const opts = (q.options || []).map((opt, i) => {
+      const letter = String.fromCharCode(65 + i);
+      const cls = i === q.ans ? "solved-opt correct" : "solved-opt";
+      return `<li class="${cls}"><strong>${letter}.</strong> ${escapeHtml(opt)}</li>`;
+    }).join("");
+    const pq = q.paper_q != null ? q.paper_q : "";
+    return `
+      <article class="solved-q-item">
+        <h4>Q${pq}. <span class="solved-subject-tag">${escapeHtml(q.subject || "")}</span></h4>
+        <p class="solved-q-text">${escapeHtml((q.q || "").replace(/^\[[^\]]+\]\s*/, ""))}</p>
+        <ol class="solved-opt-list">${opts}</ol>
+        <p class="muted solved-exp">${escapeHtml(q.exp || "")}</p>
+      </article>`;
+  }).join("");
+  reader.dataset.examKey = meta.exam_key;
+  reader.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+const solvedReaderPractice = document.getElementById("solved-reader-practice");
+if (solvedReaderPractice) {
+  solvedReaderPractice.addEventListener("click", () => {
+    const key = document.getElementById("solved-paper-reader")?.dataset.examKey;
+    if (key) startSolvedPaperPractice(key);
+  });
+}
+const solvedReaderClose = document.getElementById("solved-reader-close");
+if (solvedReaderClose) {
+  solvedReaderClose.addEventListener("click", () => {
+    solvedPaperState.activePaperId = null;
+    document.getElementById("solved-paper-reader")?.classList.add("hidden");
+    document.getElementById("solved-papers-grid")?.scrollIntoView({ behavior: "smooth" });
+  });
+}
+
+renderSolvedPapersCatalog();
+
 document.querySelectorAll("#pyq-filters .pill").forEach(pill => {
   pill.addEventListener("click", () => {
     document.querySelectorAll("#pyq-filters .pill").forEach(p => p.classList.remove("active"));
@@ -1754,7 +1933,8 @@ function renderQuestionBankHealth() {
   if (!el) return;
   const bank = window.WBPSC_DATA?.questions || [];
   const pyqList = Object.values(window.WBPSC_PYQS || {}).flat();
-  const all = [...bank, ...pyqList];
+  const solvedList = Object.values((window.WBPSC_SOLVED_PAPERS?.questions) || {}).flat();
+  const all = [...bank, ...pyqList, ...solvedList];
 
   const bySubBank = {};
   const seenIds = new Set();
@@ -1829,7 +2009,7 @@ function renderQuestionBankHealth() {
 
   el.innerHTML = `
     <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px;font-size:0.88rem;">
-      <span><strong>Total:</strong> ${all.length} (${bank.length} bank + ${pyqList.length} PYQ)</span>
+      <span><strong>Total:</strong> ${all.length} (${bank.length} bank + ${pyqList.length} PYQ + ${solvedList.length} solved)</span>
       <span><strong>Original Practice:</strong> ${originalPractice}</span>
       <span><strong>Needs Manual Review:</strong> ${needsReviewBn}</span>
       <span><strong>Duplicate IDs:</strong> ${dupIds}</span>

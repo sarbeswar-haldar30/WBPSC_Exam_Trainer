@@ -38,7 +38,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="logo.svg" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=20261226a" />
+  <link rel="stylesheet" href="styles.css?v=20261229a" />
   <script>
     window.MathJax = {
       tex: {
@@ -69,6 +69,7 @@
       <button class="nav-btn active" data-view="home" id="nav-home">Dashboard</button>
       <button class="nav-btn" data-view="study" id="nav-study">Study Guide</button>
       <button class="nav-btn" data-view="ca" id="nav-ca">Daily CA</button>
+      <button class="nav-btn" data-view="solved" id="nav-solved">Solved Papers</button>
       <button class="nav-btn" data-view="quiz" id="nav-quiz">Mock &amp; Drills</button>
       <button class="nav-btn" data-view="flashcards" id="nav-flashcards">Flashcards</button>
       <button class="nav-btn" data-view="smart" id="nav-smart">Smart Learning</button>
@@ -292,7 +293,7 @@
           <button class="btn primary start-pyq" data-pyq="clerkship2006_s1_gs">Practice 2006 S1</button>
         </div>
       </div>
-      <p class="muted" style="font-size:0.8rem;margin:8px 0 18px;">* Clerkship 2024 Session II originally had 40 GS questions; 1 flawed source item (first publication year of <em>Times of India</em>, 1838) is omitted from the quiz because none of the printed options was correct. PYQs are compiled from publicly shared question papers for practice only.</p>
+      <p class="muted" style="font-size:0.8rem;margin:8px 0 18px;">* Clerkship 2024 Session II originally had 40 GS questions; 1 flawed source item (first publication year of <em>Times of India</em>, 1838) is omitted from the quiz because none of the printed options was correct. PYQs are compiled from publicly shared question papers for practice only. For full official 2026 Clerkship booklets with answer keys, open <button type="button" class="linkish-btn" onclick="switchView('solved')">Solved Question Papers</button>.</p>
 
       <h3 class="section-title">Custom Topic Drill</h3>
       <div class="custom-builder card">
@@ -332,6 +333,33 @@
           </label>
         </div>
         <button class="btn primary" id="start-custom-btn">Launch Custom Drill</button>
+      </div>
+    </section>
+
+    <!-- SOLVED QUESTION PAPERS -->
+    <section id="view-solved" class="view">
+      <div class="card" style="margin-bottom:16px;">
+        <h2 style="margin:0 0 6px;">Solved Question Papers</h2>
+        <p class="muted" style="margin:0;font-size:0.9rem;">Full question text and official answer keys loaded from commission PDFs into this app&apos;s database — browse by year, session, and booklet set. PDFs are not shown here.</p>
+      </div>
+
+      <div class="filter-pills" id="solved-year-filters" role="group" aria-label="Filter by year" style="margin-bottom:10px;"></div>
+      <div class="filter-pills" id="solved-session-filters" role="group" aria-label="Filter by session" style="margin-bottom:10px;"></div>
+      <div class="filter-pills" id="solved-set-filters" role="group" aria-label="Filter by booklet set" style="margin-bottom:14px;"></div>
+
+      <div class="grid-cards" id="solved-papers-grid"></div>
+
+      <div id="solved-paper-reader" class="card solved-paper-reader hidden" aria-live="polite">
+        <div class="solved-reader-header">
+          <p id="solved-reader-crumb" class="muted" style="margin:0;font-size:0.82rem;"></p>
+          <h3 id="solved-reader-title" style="margin:6px 0 4px;"></h3>
+          <p id="solved-reader-meta" class="muted" style="margin:0 0 10px;font-size:0.84rem;"></p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+            <button type="button" class="btn primary small" id="solved-reader-practice">▶ Practice this paper</button>
+            <button type="button" class="btn outline small" id="solved-reader-close">← Back to list</button>
+          </div>
+        </div>
+        <div id="solved-reader-list" class="solved-reader-list"></div>
       </div>
     </section>
 
@@ -750,11 +778,12 @@
 
   <script src="data.js?v=20261224c"></script>
   <script src="pyq_data.js?v=20261224c"></script>
+  <script src="solved_papers_data.js?v=20261229a"></script>
   <script src="study_data.js?v=20261224c"></script>
   <script src="study_updates.js?v=20261224c"></script>
   <script src="current_affairs.js?v=20261224c"></script>
   <script src="supabase_config.js?v=20261224c"></script>
-  <script src="app.js?v=20261225e"></script>
+  <script src="app.js?v=20261229a"></script>
   <script src="smart_learning.js?v=20261225e"></script>
   <script src="verification.js?v=20261224f"></script>
   <script src="cloud_sync.js?v=20261226a"></script>
