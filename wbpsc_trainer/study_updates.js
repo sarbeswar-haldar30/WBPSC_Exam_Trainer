@@ -3,11 +3,39 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "INTEL-137B317622",
+    "date": "2026-12-28",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Parliament approves 3 GST amendment bills",
+    "summary": "Parliament approves 3 GST amendment bills The New Indian Express"
+  },
+  {
+    "id": "INTEL-5148FE7871",
+    "date": "2026-12-28",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "3 Bills to amend laws on designs, trademarks, GIs introduced in Rajya Sabha",
+    "summary": "3 Bills to amend laws on designs, trademarks, GIs introduced in Rajya Sabha Business Standard"
+  },
+  {
     "id": "SU-2026-12-28-71846",
     "date": "2026-12-28",
     "topicGroup": "WBPSC Exams & Notifications",
     "title": "WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly",
     "summary": "WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly Jagran Josh"
+  },
+  {
+    "id": "INTEL-EDA039A015",
+    "date": "2026-12-27",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Bengal CM Suvendu Adhikari says government aims to pass Uniform Civil Code Bill by February 28",
+    "summary": "Bengal CM Suvendu Adhikari says government aims to pass Uniform Civil Code Bill by February 28 Goa Chronicle"
+  },
+  {
+    "id": "SU-2026-12-27-19139",
+    "date": "2026-12-27",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "General and Financial Awareness Questions Asked in IBPS Clerk Mains 27 December 2026 Exam",
+    "summary": "General and Financial Awareness Questions Asked in IBPS Clerk Mains 27 December 2026 Exam Career Power"
   },
   {
     "id": "INTEL-271823B312",
@@ -59,6 +87,13 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper PDF Adda247"
   },
   {
+    "id": "SU-2026-12-25-72554",
+    "date": "2026-12-25",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge",
+    "summary": "Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge The Hindu"
+  },
+  {
     "id": "SU-2026-12-25-59854",
     "date": "2026-12-25",
     "topicGroup": "WB Schemes & Governance",
@@ -78,6 +113,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "WB Schemes & High-Yield GK",
     "title": "Her Progress, India’s Progress",
     "summary": "Her Progress, India’s Progress Press Information Bureau"
+  },
+  {
+    "id": "SU-2026-12-24-94361",
+    "date": "2026-12-24",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "SCO Review 2026: Constitution Bench Decisions",
+    "summary": "SCO Review 2026: Constitution Bench Decisions Supreme Court Observer"
   },
   {
     "id": "SU-2026-12-24-31518",
@@ -332,6 +374,13 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Cards From December 14 AglaSem News"
   },
   {
+    "id": "INTEL-FF1468488A",
+    "date": "2026-12-10",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "title": "WBPSC Clerkship merit list 2026 released at psc.wb.gov.in, check result PDF and download steps",
+    "summary": "WBPSC Clerkship merit list 2026 released at psc.wb.gov.in, check result PDF and download steps The Times of India"
+  },
+  {
     "id": "INTEL-A41FE071EE",
     "date": "2026-12-10",
     "topicGroup": "Syllabus & Exam Pattern",
@@ -386,5 +435,40 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "Syllabus & Exam Pattern",
     "title": "Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam",
     "summary": "Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam YouTube"
+  },
+  {
+    "id": "INTEL-5DFF1464D8",
+    "date": "2023-12-17",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "title": "WBCS Prelims Question Paper with Answer 2023 PDF",
+    "summary": "WBCS Prelims Question Paper with Answer 2023 PDF Kolom"
+  },
+  {
+    "id": "INTEL-AE5E63725D",
+    "date": "2021-08-28",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "title": "WBCS Preliminary Question Paper 2021 PDF",
+    "summary": "WBCS Preliminary Question Paper 2021 PDF Kolom"
+  },
+  {
+    "id": "INTEL-E80A6942B7",
+    "date": "2019-08-03",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "title": "WBCS Main 2019 Answers Key PDF - Compulsory Papers",
+    "summary": "WBCS Main 2019 Answers Key PDF - Compulsory Papers Kolom"
+  },
+  {
+    "id": "INTEL-140551E5B1",
+    "date": "2019-03-11",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "title": "RRB NTPC (2006-2016) Previous Year Questions Papers PDF with Answers Key",
+    "summary": "RRB NTPC (2006-2016) Previous Year Questions Papers PDF with Answers Key Kolom"
+  },
+  {
+    "id": "INTEL-A628D0D651",
+    "date": "2019-01-19",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "title": "Kolom | কখনো থেমে থাকে না",
+    "summary": "Kolom | কখনো থেমে থাকে না Kolom"
   }
 ];

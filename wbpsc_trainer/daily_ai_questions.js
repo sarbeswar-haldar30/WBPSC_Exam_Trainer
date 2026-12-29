@@ -3,6 +3,121 @@
 
 window.WBPSC_DAILY_AI_QS = [
   {
+    "id": "AI-2026-12-29-4AB04F266C",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-29] Under which Article of the Constitution of India is the provision for a Uniform Civil Code (UCC) mentioned?",
+    "q_bn": "ভারতের সংবিধানের কোন অনুচ্ছেদে অভিন্ন দেওয়ানি বিধি (Uniform Civil Code)-র বিধান উল্লেখ করা হয়েছে?",
+    "options": [
+      "Article 40",
+      "Article 44",
+      "Article 48",
+      "Article 50"
+    ],
+    "options_bn": [
+      "অনুচ্ছেদ ৪০",
+      "অনুচ্ছেদ ৪৪",
+      "অনুচ্ছেদ ৪৮",
+      "অনুচ্ছেদ ৫০"
+    ],
+    "ans": 1,
+    "exp": "Article 44 of the Directive Principles of State Policy directs the State to secure a Uniform Civil Code for all citizens throughout India.",
+    "exp_bn": "রাষ্ট্র পরিচালনার নির্দেশমূলক নীতির ৪৪ নম্বর অনুচ্ছেদে সমগ্র ভারতে নাগরিকদের জন্য একটি অভিন্ন দেওয়ানি বিধি প্রণয়নের নির্দেশ দেওয়া হয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-29-12FFAC2459",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-29] Under which Article of the Indian Constitution was the Goods and Services Tax (GST) Council constituted?",
+    "q_bn": "ভারতীয় সংবিধানের কোন অনুচ্ছেদের অধীনে পণ্য ও পরিষেবা কর (GST) কাউন্সিল গঠিত হয়েছে?",
+    "options": [
+      "Article 246A",
+      "Article 269A",
+      "Article 279A",
+      "Article 280"
+    ],
+    "options_bn": [
+      "অনুচ্ছেদ ২৪৬A",
+      "অনুচ্ছেদ ২৬৯A",
+      "অনুচ্ছেদ ২৭৯A",
+      "অনুচ্ছেদ ২৮০"
+    ],
+    "ans": 2,
+    "exp": "Article 279A was inserted by the 101st Constitutional Amendment Act, 2016, empowering the President to constitute the GST Council.",
+    "exp_bn": "১০১তম সংবিধান সংশোধনী আইন, ২০১৬ দ্বারা সংবিধানে ২৭৯A অনুচ্ছেদ যুক্ত করে রাষ্ট্রপতিকে জিএসটি কাউন্সিল গঠনের ক্ষমতা দেওয়া হয়।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-29-8ABA00C338",
+    "subject": "WB_GK",
+    "q": "[Daily Update 2026-12-29] Which product from West Bengal became the first item in India to receive a Geographical Indication (GI) tag in 2004?",
+    "q_bn": "পশ্চিমবঙ্গের কোন পণ্যটি ২০০৪ সালে ভারতের প্রথম ভৌগোলিক নির্দেশক (GI) তকমা লাভ করে?",
+    "options": [
+      "Fazli Mango",
+      "Darjeeling Tea",
+      "Nakshi Kantha",
+      "Bardhaman Mihidana"
+    ],
+    "options_bn": [
+      "ফজলি আম",
+      "দার্জিলিং চা",
+      "নকশিকাঁথা",
+      "বর্ধমান মিহিদানা"
+    ],
+    "ans": 1,
+    "exp": "Darjeeling Tea was the first product in India to be awarded the Geographical Indication (GI) tag in 2004-05.",
+    "exp_bn": "দার্জিলিং চা ২০০৪-০৫ সালে ভারতের সর্বপ্রথম পণ্য হিসেবে ভৌগোলিক নির্দেশক (GI) স্বীকৃতি লাভ করে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-29-4B80E111F8",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-29] Who appoints the Chairman and other members of a State Public Service Commission (such as WBPSC) in India?",
+    "q_bn": "ভারতে রাজ্য পাবলিক সার্ভিস কমিশনের (যেমন WBPSC) চেয়ারম্যান ও অন্যান্য সদস্যদের কে নিয়োগ করেন?",
+    "options": [
+      "President of India",
+      "Governor of the State",
+      "Chief Minister of the State",
+      "Chief Justice of the High Court"
+    ],
+    "options_bn": [
+      "ভারতের রাষ্ট্রপতি",
+      "রাজ্যের রাজ্যপাল",
+      "রাজ্যের মুখ্যমন্ত্রী",
+      "হাইকোর্টের প্রধান বিচারপতি"
+    ],
+    "ans": 1,
+    "exp": "Under Article 316 of the Indian Constitution, the Chairman and members of a State Public Service Commission are appointed by the Governor of the State.",
+    "exp_bn": "ভারতীয় সংবিধানের ৩১৬ অনুচ্ছেদ অনুসারে রাজ্য পাবলিক সার্ভিস কমিশনের চেয়ারম্যান ও সদস্যদের সংশ্লিষ্ট রাজ্যের রাজ্যপাল নিয়োগ করেন।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-29-25C0A5BDBA",
+    "subject": "Current_Affairs",
+    "q": "[Daily Update 2026-12-29] Where is the head office of the Geographical Indications Registry in India located?",
+    "q_bn": "ভারতে ভৌগোলিক নির্দেশক রেজিস্ট্রি (GI Registry)-র প্রধান কার্যালয় কোথায় অবস্থিত?",
+    "options": [
+      "New Delhi",
+      "Kolkata",
+      "Mumbai",
+      "Chennai"
+    ],
+    "options_bn": [
+      "নয়াদিল্লি",
+      "কলকাতা",
+      "মুম্বাই",
+      "চেন্নাই"
+    ],
+    "ans": 3,
+    "exp": "The Geographical Indications Registry of India functions under the Ministry of Commerce and Industry and is headquartered in Chennai.",
+    "exp_bn": "ভারতের বাণিজ্য ও শিল্প মন্ত্রকের অধীনে থাকা ভৌগোলিক নির্দেশক রেজিস্ট্রির প্রধান কার্যালয় চেন্নাইতে অবস্থিত।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
     "id": "AI-2026-12-28-CBD18A9A4B",
     "subject": "Polity",
     "q": "[Daily Update 2026-12-28] Under which Article of the Constitution of India is a Public Service Commission established for the Union and for each State?",

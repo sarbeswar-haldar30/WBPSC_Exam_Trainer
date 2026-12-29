@@ -3,6 +3,30 @@
 
 window.WBPSC_EXAM_INTEL = [
   {
+    "id": "INTEL-137B317622",
+    "date": "2026-12-28",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Parliament approves 3 GST amendment bills",
+    "summary": "Parliament approves 3 GST amendment bills The New Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNWwxNkp3R000Y19UalVzWnJiMUd1UzdMcFFJdnpSdnllcGlNM05QYmgtTG1IbjIzc1J5YWMxODVTa0RKMFFDM0RDMVNyaXM4ZnVpNEd1SXBCcTAxOHNsaGFOTVZKR2lVQmhJSFgyWmJoY1RIYV9BUjRNZS1BVWtnU1duVW9kTkI5MVp6VFJBM1pBSjNwSUR5WDN30gGnAUFVX3lxTFBBd2tFaE5ISjdncy1YaGhYZ2Y0b1U5ZC16S2VLUHYxNzNnSkN2SWJlNlZRTGRHeTJGMlhrbFVaRVVON1Mxdk9rVFN4WVNuNkxiZ2g5Sjk3eFliMG81eEZ1Z1BQamNydFgwbzhwZF9HaTJ3V0VnLU5PYU5QM05vQkdrSVhHVy0wR29MVzhWXzZKU0RUYmdDNVpyVUlnVldKRmdmR1lZNHJ3?oc=5"
+  },
+  {
+    "id": "INTEL-5148FE7871",
+    "date": "2026-12-28",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "3 Bills to amend laws on designs, trademarks, GIs introduced in Rajya Sabha",
+    "summary": "3 Bills to amend laws on designs, trademarks, GIs introduced in Rajya Sabha Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUHJHME05U0ZGYTFDZ0lxbER5OWhrYjZlcGxwdjNvUkNEQ0VOcjBtRnBQSWpTNE04N2pmWmZ0ejl4TWE2dnFjYy04ckxrcENqRmdGTXdjWmZDdVFRbG5hcS05Y3R0LXRGTWJ3MjRYREdwYkk2MXJRajBzOHp4d1pzTGNLWFJSRHl6WFpWR3JuUlJSQ2M5U1lfNGNKNkJIN2tpYUp2WW1xaWdVcGZsUkI2alg1VHk5aE9xeTIxUDl6YlJwY2FKUzNudnRLdE9lOU9COWRnTdIB2gFBVV95cUxQY0FtUHJLbld6QW5kOWtUbkJlRDA2Qmx1Z0ZuTHFzUWg4VVBjT0FkclpCc2FfUVNfZGwtZ0dQbzFXU3JGWC1xN2NlZVN2UWJKQUJQNEN5Zk9oeU9Idko0bmxvRk1PcXZqQnM3ZkJGWkpuQmVwREpqT2djZHo2ZUpUV0hycm5IdEpGNDI3dDVGNkN5ZzBLWXlJYVVMWmE5Wnd3OG11MC1qQ0g1MUIwQkRVUFdnOWJzU3Zob1hpeW1rdlFEWUo0cG9QbGFheWJDVU5CTF8yLVNKWVlQZw?oc=5"
+  },
+  {
     "id": "INTEL-BDB11F41F4",
     "date": "2026-12-28",
     "category": "pyq_paper",
@@ -13,6 +37,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly",
     "summary": "WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly Jagran Josh",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORkc2Ukx5YW0xV000UkQ1TGVadFIzVU0zcVBSUGdaVDhabXZ5ZWg0TWFSRkFpMDQ0UEJHUlRXYkdfMWNIeEJTalFpUS1UbzdYQUR5UTg3OEhLdHBKdnEzV1ZZUWEzdlhOOXVfMmFsbnRiVEY0ckJDUk5sNzFvTUkyc0ZJQjFndy1WWVhUU09nZVEzU0Q0NHZqZ2gzZldZWkQ4T0VnWnhaemstQm1FVHhWWWw3eUVxcEp6U0c4TVE0aUZIeE81THZJ0gHOAUFVX3lxTE9TR1FyT09QeTJ4WnotSTRVWFg5aGFTOWRJam1BVi1mQkdzbi1XOUpQVjk3d2N0cERrVTJZZXBHaG9KSS0wNGUwZG9WeGNUMFV5TXEwU3h2RVY5SldjTFdDcEc4c0xnNndTZG1XdVczY2llTGxzcEdGa3RkaGkwMUxPUG9MWGs5RGV0Qmt2SG9pRGZJN0pGVzNDVTJQa2hxdC13cjhjRTFGNkJwaWZVeXVNOVhrMnFlYnJqSUMwU2JGZ1BucEwtcFZOX0Njd3RR?oc=5"
+  },
+  {
+    "id": "INTEL-EDA039A015",
+    "date": "2026-12-27",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Bengal CM Suvendu Adhikari says government aims to pass Uniform Civil Code Bill by February 28",
+    "summary": "Bengal CM Suvendu Adhikari says government aims to pass Uniform Civil Code Bill by February 28 Goa Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDAzcEpONWJ3Rm05SS1XS1hETS1rX0p4STNtSzBVR2ZxTFEzTUZzYW9HZTZUSGNkMUx3TFJrcmJtM1Ayd2VhTjJpSE9UU3JHMXc2TkJTM0lVTGtMajN2NTF3R2dBOTh5RlZTM0hFWGJuN0VELUNNd1JDS1RCaEY4b0xtR0FuMzNVQXlBQXUtRTFUUnBBajZlNS1GMXB2bzlha2hxMlJkN2NJdjRMRFY4aHcyemxGMmpLSVpvNg?oc=5"
   },
   {
     "id": "INTEL-271823B312",
@@ -339,6 +375,18 @@ window.WBPSC_EXAM_INTEL = [
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wNl9UYjlVTWtLWW52VmhJdDBtZzlVQlUyWGdqQVhIWGhUOHNXWkNYblBhVGc1OEdHMjJRZFphbjhVbEdVQlhUUkNNaHp4VWdfdjl0c0sxVGN6QjI0aklXLUFoQlZUNmpU?oc=5"
   },
   {
+    "id": "INTEL-FF1468488A",
+    "date": "2026-12-10",
+    "category": "pyq_paper",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship merit list 2026 released at psc.wb.gov.in, check result PDF and download steps",
+    "summary": "WBPSC Clerkship merit list 2026 released at psc.wb.gov.in, check result PDF and download steps The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeEJRRHJycEQ4cEpHcHVxd0hZNkcwSk9laE1ZM0hjbGhXeFZOWVNKSlFjYlo0RWo3ajhzNFJoSFVvRDdPWWctdV9WOVFpSWdnSmc3YjFiNTFyYVpITHZhOWcxQnBrSlZUUzdCdVdVR0hLaTB4NmxXZUFITEVfYjhGRFVwbG14YWRhdVN6eklaSEdzZmExZTNZWXJ6WUllQWVJUXpFZ1pkdGN6UU1sRENzRVdQdXB5Q0FteDR3N2tmOVgyRVRVQmpnNXZidDNiTEpOZ0c1akpBTnRNYjBxY2tHWFpfbFBMX19NSzlDNUtMUmxaZFRrVmRVZFhnYVJsY2fSAYQCQVVfeXFMTkp1Q0JZQnZnbTB6VUp6Tk92YTRiUXZJZEtBS0REbWtzZlBjRm9KSXdhYjBZNWkzTnBSSFV2N2ZtYmM5SnJZTjN1Z2hsZlk2VzV0UHEtampVRW5GTTIwZ3pfRkEweFRra3hJZnpVUDZNYnpfWjRCTmFfd2VORm11ZXYzTkRNRVE3a19MdnRtX2I3QXFjSF9kOXh1cm1SNHJDYU12bnYyOHZmaEhEM29EMW1MV1NOai1wVkM0dGhUdkt6SzVwQ3dIdTkxajlTblhmVF9GcWpjLUlJQnBGNUlGRDd4UmlwNmxpUGtyTVZPaHJHNl9mbXRHaDdqVUptcmVmR3BVbUk?oc=5"
+  },
+  {
     "id": "INTEL-A41FE071EE",
     "date": "2026-12-10",
     "category": "syllabus_pattern",
@@ -433,5 +481,65 @@ window.WBPSC_EXAM_INTEL = [
     "title": "Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam",
     "summary": "Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam YouTube",
     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41Y2JzSVJrSmJKR1ZCSzdDcExrRXh0Wk5remNuWXJhelF0eGRxUHdmVkNXMzJQUkNfYkRDRjJuRmREdw?oc=5"
+  },
+  {
+    "id": "INTEL-5DFF1464D8",
+    "date": "2023-12-17",
+    "category": "kolom_source",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "exams": [
+      "wbcs"
+    ],
+    "title": "WBCS Prelims Question Paper with Answer 2023 PDF",
+    "summary": "WBCS Prelims Question Paper with Answer 2023 PDF Kolom",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03QWpKVEc2NXZETDJkOGVKYVVvRzc1dlctcVpXLTFWUTJLTDExQzE0YXhjYWNqWV9fSXZneXJvMDdPaFlVUVFhZjZHQkp6ZEZfRHNJalJzcVpIQzg5aEhxTEVsWTNySjJFeTY5WE1aa0VGdG5SQWNmT0FmeVRpZw?oc=5"
+  },
+  {
+    "id": "INTEL-AE5E63725D",
+    "date": "2021-08-28",
+    "category": "kolom_source",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "exams": [
+      "wbcs"
+    ],
+    "title": "WBCS Preliminary Question Paper 2021 PDF",
+    "summary": "WBCS Preliminary Question Paper 2021 PDF Kolom",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ydzhyd0NyWEtQajZpVElKbHdXNVFEeXZjaXBjaXV6bjZzM21Ib1A5S21Nck8yM2RjTjZNOEwtOHNLZ0lDejdUVER3VWFOc0w4OV82ek5IT3FDcW5HQW1nOXh6RFhsMGFXV3h1OU9Gd0VWb3FaR1VYcTUwRVhOVUk?oc=5"
+  },
+  {
+    "id": "INTEL-E80A6942B7",
+    "date": "2019-08-03",
+    "category": "kolom_source",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "exams": [
+      "wbcs"
+    ],
+    "title": "WBCS Main 2019 Answers Key PDF - Compulsory Papers",
+    "summary": "WBCS Main 2019 Answers Key PDF - Compulsory Papers Kolom",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNkR3U1RraElHTllfM3gxRjdvSEFwOUZ2aUdkVElqc1NLWVQxZk9MQmgtSFdqcHAybjAxTUFuSExSZmVfYjRPcEhBVEtRc3F5bGk2akNZcGg1Y084dm5EdmktSGt1eEV6OG9DcU1Qa3p4S3M1VWt3a1hIb0ZhRG1MNkdsVTBwTHpxWkE?oc=5"
+  },
+  {
+    "id": "INTEL-140551E5B1",
+    "date": "2019-03-11",
+    "category": "kolom_source",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "exams": [
+      "general"
+    ],
+    "title": "RRB NTPC (2006-2016) Previous Year Questions Papers PDF with Answers Key",
+    "summary": "RRB NTPC (2006-2016) Previous Year Questions Papers PDF with Answers Key Kolom",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3FRQlIxSFZaZHRNMFM1eExValVoRkxzMVF1dkhTQmFXLUxwUDJzdzB2V3lrQy1FQkFmMHBCd2VteVNlS09EdlVUQ2FjX2dIeTA5QzhqWlpyeUlIZFZfMXdVWUJDdGVmcEFSd0NTcXNFMWtQNUVZYnZ5dTRQMzNwVWdKWEMzd0xOcDEwc3Y0Wm8?oc=5"
+  },
+  {
+    "id": "INTEL-A628D0D651",
+    "date": "2019-01-19",
+    "category": "kolom_source",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "exams": [
+      "general"
+    ],
+    "title": "Kolom | কখনো থেমে থাকে না",
+    "summary": "Kolom | কখনো থেমে থাকে না Kolom",
+    "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTFBPRkdORU9wMWJxOV9mYkFpVHJ6REtOWVdxckVHcWZYRVB3UjRjbHJKOGdBLV9uVll1?oc=5"
   }
 ];

@@ -3,6 +3,193 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-29-1159",
+    "date": "2026-12-29",
+    "category": "West Bengal",
+    "title": "Clashes erupt at CITU transport strike called to protest encounter of truck driver",
+    "title_bn": "",
+    "summary": "Clashes erupt at CITU transport strike called to protest encounter of truck driver The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-59263",
+    "date": "2026-12-29",
+    "category": "West Bengal",
+    "title": "Bengal strike against trucker’s ‘encounter’ killing partial amid CM’s warning",
+    "title_bn": "",
+    "summary": "Bengal strike against trucker’s ‘encounter’ killing partial amid CM’s warning The Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-40030",
+    "date": "2026-12-29",
+    "category": "West Bengal",
+    "title": "561 km India-Bangladesh border in West Bengal remains unfenced: MHA in Parliament",
+    "title_bn": "",
+    "summary": "561 km India-Bangladesh border in West Bengal remains unfenced: MHA in Parliament ANI News",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-52791",
+    "date": "2026-12-29",
+    "category": "National",
+    "title": "2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law",
+    "title_bn": "",
+    "summary": "2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law The Bar Bulletin",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-15818",
+    "date": "2026-12-29",
+    "category": "National",
+    "title": "India tightens animal import rules under CITES, but questions over past acquisitions remain",
+    "title_bn": "",
+    "summary": "India tightens animal import rules under CITES, but questions over past acquisitions remain Mongabay India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-51491",
+    "date": "2026-12-29",
+    "category": "National",
+    "title": "Supreme Court rejects six-year-old cheque-bounce complaint, says pursuing futile cases cannot extend limitation",
+    "title_bn": "",
+    "summary": "Supreme Court rejects six-year-old cheque-bounce complaint, says pursuing futile cases cannot extend limitation Deccan Herald",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-56907",
+    "date": "2026-12-29",
+    "category": "International",
+    "title": "Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh",
+    "title_bn": "",
+    "summary": "Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh BBC Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand The Hindu Sheikh Hasina's failed return puts India-Bangladesh reset at risk Telegraph India Video: Mob Threw Stones, Waved Swords At Hasina As She Tried To Cross Border NDTV Fact-Check: Video of Sheikh Hasina Leaving Kolkata Airport Is AI-Generated The Quint",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-54836",
+    "date": "2026-12-29",
+    "category": "International",
+    "title": "Indian seafarer killed in drone attack on vessel off UAE coast; 16 others on board | India News",
+    "title_bn": "",
+    "summary": "Indian seafarer killed in drone attack on vessel off UAE coast; 16 others on board | India News Hindustan Times Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel The Hindu Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers NDTV ‘Attacks must cease’: India condemns attack on vessel in Strait of Hormuz after seafarer killed Hindustan Times Indian sailor killed in drone attack on ship in West Asia, says govt Firstpost",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-11381",
+    "date": "2026-12-29",
+    "category": "Awards & Sports",
+    "title": "President of India Confers Padma Awards at Civil Investiture Ceremony",
+    "title_bn": "",
+    "summary": "President of India Confers Padma Awards at Civil Investiture Ceremony Press Information Bureau",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-46086",
+    "date": "2026-12-29",
+    "category": "Awards & Sports",
+    "title": "V. Pranav, World Rapid Champion: his journey in pictures",
+    "title_bn": "",
+    "summary": "V. Pranav, World Rapid Champion: his journey in pictures ChessBase India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-70350",
+    "date": "2026-12-29",
+    "category": "Awards & Sports",
+    "title": "AP Aslam Holy Quran Award 2026 Concludes, Marking Indias Highest-Prize Quranic Learning Honour",
+    "title_bn": "",
+    "summary": "AP Aslam Holy Quran Award 2026 Concludes, Marking Indias Highest-Prize Quranic Learning Honour TheWire.in",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-15388",
+    "date": "2026-12-29",
+    "category": "West Bengal",
+    "title": "প্রাথমিক স্কুলে বড় বদল! প্রথম থেকে পঞ্চম শ্রেণির দায়িত্বে একজনই শিক্ষক, নয়া নির্দেশিকা জারি রাজ্যের",
+    "title_bn": "প্রাথমিক স্কুলে বড় বদল! প্রথম থেকে পঞ্চম শ্রেণির দায়িত্বে একজনই শিক্ষক, নয়া নির্দেশিকা জারি রাজ্যের",
+    "summary": "প্রাথমিক স্কুলে বড় বদল! প্রথম থেকে পঞ্চম শ্রেণির দায়িত্বে একজনই শিক্ষক, নয়া নির্দেশিকা জারি রাজ্যের News18 Bengali",
+    "summary_bn": "প্রাথমিক স্কুলে বড় বদল! প্রথম থেকে পঞ্চম শ্রেণির দায়িত্বে একজনই শিক্ষক, নয়া নির্দেশিকা জারি রাজ্যের News18 Bengali",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-12610",
+    "date": "2026-12-29",
+    "category": "National",
+    "title": "Sheikh Hasina | হাসিনা ফিরতে পারলেন না, বল তারেক সরকারের কোর্টে, চাইলে ফেরানো যেত না? ভারতের অবস্থান কী? Ja Bolbo Satyi Bolbo | Zee 24 Ghanta | Pew Roy | Bangla News #jabolbosatyibolbo #PewRoy #JBSBWithPewRoy #JBSB #Politics #PrimeTime #Zee24Ghanta #Zee24GhantaLive #Zee24GhantaDigital #bengalinews",
+    "title_bn": "Sheikh Hasina | হাসিনা ফিরতে পারলেন না, বল তারেক সরকারের কোর্টে, চাইলে ফেরানো যেত না? ভারতের অবস্থান কী? Ja Bolbo Satyi Bolbo | Zee 24 Ghanta | Pew Roy | Bangla News #jabolbosatyibolbo #PewRoy #JBSBWithPewRoy #JBSB #Politics #PrimeTime #Zee24Ghanta #Zee24GhantaLive #Zee24GhantaDigital #bengalinews",
+    "summary": "Sheikh Hasina | হাসিনা ফিরতে পারলেন না, বল তারেক সরকারের কোর্টে, চাইলে ফেরানো যেত না? ভারতের অবস্থান কী? Ja Bolbo Satyi Bolbo | Zee 24 Ghanta | Pew Roy | Bangla News #jabolbosatyibolbo #PewRoy #JBSBWithPewRoy #JBSB #Politics #PrimeTime #Zee24Ghanta #Zee24GhantaLive #Zee24GhantaDigital #bengalinews Facebook",
+    "summary_bn": "Sheikh Hasina | হাসিনা ফিরতে পারলেন না, বল তারেক সরকারের কোর্টে, চাইলে ফেরানো যেত না? ভারতের অবস্থান কী? Ja Bolbo Satyi Bolbo | Zee 24 Ghanta | Pew Roy | Bangla News #jabolbosatyibolbo #PewRoy #JBSBWithPewRoy #JBSB #Politics #PrimeTime #Zee24Ghanta #Zee24GhantaLive #Zee24GhantaDigital #bengalinews Facebook",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-58391",
+    "date": "2026-12-29",
+    "category": "National",
+    "title": "হাসিনা: ঢাকার সুর সংযমী, রাজনীতি তীব্র",
+    "title_bn": "হাসিনা: ঢাকার সুর সংযমী, রাজনীতি তীব্র",
+    "summary": "হাসিনা: ঢাকার সুর সংযমী, রাজনীতি তীব্র Anandabazar Patrika",
+    "summary_bn": "হাসিনা: ঢাকার সুর সংযমী, রাজনীতি তীব্র Anandabazar Patrika",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-6506",
+    "date": "2026-12-29",
+    "category": "National",
+    "title": "হাসিনার ফেরা-না ফেরা, মেগা ইভেন্ট, কূটনৈতিক চালে সফল ভারত!",
+    "title_bn": "হাসিনার ফেরা-না ফেরা, মেগা ইভেন্ট, কূটনৈতিক চালে সফল ভারত!",
+    "summary": "হাসিনার ফেরা-না ফেরা, মেগা ইভেন্ট, কূটনৈতিক চালে সফল ভারত! Sangbad Pratidin",
+    "summary_bn": "হাসিনার ফেরা-না ফেরা, মেগা ইভেন্ট, কূটনৈতিক চালে সফল ভারত! Sangbad Pratidin",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-5115",
+    "date": "2026-12-28",
+    "category": "International",
+    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+    "title_bn": "",
+    "summary": "Thousands of Cubans march in Havana to oppose U.S. attack The Hindu Trump said Cuba's drones and weapons were a threat - what do analysts believe? BBC Cuba strikes signal Trump's push for US dominance across Western Hemisphere Telegraph India US strikes Cuba live: Havana slams imperial aggression, vows no concessions Al Jazeera Cubans: tell us what is the impact of the US military action The Guardian",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-28-29650",
+    "date": "2026-12-28",
+    "category": "West Bengal",
+    "title": "সুমিতকে হেফাজতে চায় রাজ্য! হাইকোর্টের নির্দেশ চ্যালেঞ্জ করে সুপ্রিম কোর্টে পশ্চিমবঙ্গ সরকার",
+    "title_bn": "সুমিতকে হেফাজতে চায় রাজ্য! হাইকোর্টের নির্দেশ চ্যালেঞ্জ করে সুপ্রিম কোর্টে পশ্চিমবঙ্গ সরকার",
+    "summary": "সুমিতকে হেফাজতে চায় রাজ্য! হাইকোর্টের নির্দেশ চ্যালেঞ্জ করে সুপ্রিম কোর্টে পশ্চিমবঙ্গ সরকার KOLKATA TV",
+    "summary_bn": "সুমিতকে হেফাজতে চায় রাজ্য! হাইকোর্টের নির্দেশ চ্যালেঞ্জ করে সুপ্রিম কোর্টে পশ্চিমবঙ্গ সরকার KOLKATA TV",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-28-62301",
     "date": "2026-12-28",
     "category": "West Bengal",

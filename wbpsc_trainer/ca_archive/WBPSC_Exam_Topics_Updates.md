@@ -6,6 +6,18 @@ WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF L
 
 ---
 
+## [2026-12-27] (WBPSC Exams & Notifications) General and Financial Awareness Questions Asked in IBPS Clerk Mains 27 December 2026 Exam
+
+General and Financial Awareness Questions Asked in IBPS Clerk Mains 27 December 2026 Exam Career Power
+
+---
+
+## [2026-12-27] (WB Schemes & High-Yield GK) Shivraj Singh Chouhan releases Rs 25,863 crore first instalment to states for rollout of VB-G-RAM-G
+
+Shivraj Singh Chouhan releases Rs 25,863 crore first instalment to states for rollout of VB-G-RAM-G DD News
+
+---
+
 ## [2026-12-26] (WB Schemes & High-Yield GK) Police encounter deaths and custodial accountability in West Bengal | Current Affairs
 
 Police encounter deaths and custodial accountability in West Bengal | Current Affairs Vision IAS
@@ -42,6 +54,12 @@ WBPSC Clerkship Question Paper 2026 Out Today, Download Shift-Wise Part 1 Paper 
 
 ---
 
+## [2026-12-25] (Polity, Economy & Science) Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge
+
+Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge The Hindu
+
+---
+
 ## [2026-12-25] (WB Schemes & Governance) To boost West Bengal manufacturing, ADB calls for $21-billion policy push
 
 To boost West Bengal manufacturing, ADB calls for $21-billion policy push The Indian Express
@@ -57,6 +75,12 @@ From SIR to euthanasia: Supreme Court rulings that shaped India in 2026 Business
 ## [2026-12-25] (WB Schemes & High-Yield GK) Her Progress, India’s Progress
 
 Her Progress, India’s Progress Press Information Bureau
+
+---
+
+## [2026-12-24] (Polity, Economy & Science) SCO Review 2026: Constitution Bench Decisions
+
+SCO Review 2026: Constitution Bench Decisions Supreme Court Observer
 
 ---
 
