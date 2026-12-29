@@ -59,13 +59,36 @@ def parse_answer_key(path: str) -> dict[int, dict[str, str]]:
     return answers
 
 
-def normalize_option_markers(body: str) -> str:
-    body = re.sub(r"[\(（]\s*A\s*[\)）]", "\n@@OPT_A@@", body, flags=re.I)
-    body = re.sub(r"(?<![A-Za-z])[a@®]3?\s*[\)）]", "\n@@OPT_B@@", body)
-    body = re.sub(r"[\(（]\s*C\s*[\)）]", "\n@@OPT_C@@", body, flags=re.I)
-    body = re.sub(r"(?<![A-Za-z])0\s*[\)）]", "\n@@OPT_D@@", body)
-    body = re.sub(r"[\(（]\s*D\s*[\)）]", "\n@@OPT_D@@", body, flags=re.I)
-    return body
+OPTION_MARKER = re.compile(
+    r"(?:"
+    r"[\(（]\s*[A-Da-d]\s*[\)）]"
+    r"|(?<![A-Za-z])[a@®]3?\s*[\)）]"
+    r"|(?<![A-Za-z])0\s*[\)）]"
+    r")",
+    re.M,
+)
+
+
+def clean_option_text(txt: str) -> str:
+    txt = re.sub(r"\s+", " ", txt.strip())
+    txt = re.split(r"www\.kolom|E\]|CIDEC|cmEc|Please Thro", txt, flags=re.I)[0].strip()
+    txt = re.sub(r"^[\)\.,;\s]+", "", txt)
+    return txt
+
+
+def split_stem_and_options(body: str) -> tuple[str, list[str]]:
+    """WBPSC scans often label B and D both as ``a)`` — assign A,B,C,D by marker order."""
+    markers = list(OPTION_MARKER.finditer(body))
+    if len(markers) < 4:
+        return re.sub(r"\s+", " ", body.strip()), []
+    first = markers[0].start()
+    stem = re.sub(r"\s+", " ", body[:first].strip())
+    opts: list[str] = []
+    for i, m in enumerate(markers[:4]):
+        start = m.end()
+        end = markers[i + 1].start() if i + 1 < 4 else markers[4].start() if len(markers) > 4 else len(body)
+        opts.append(clean_option_text(body[start:end]))
+    return stem, opts
 
 
 def extract_questions(text: str) -> dict[int, dict]:
@@ -75,17 +98,8 @@ def extract_questions(text: str) -> dict[int, dict]:
         num = int(m.group(1))
         if num < 1 or num > 100:
             continue
-        body = normalize_option_markers(m.group(2).strip())
-        parts = re.split(r"@@OPT_([ABCD])@@", body)
-        stem = re.sub(r"\s+", " ", parts[0].strip())
-        opts_map = {"A": "", "B": "", "C": "", "D": ""}
-        for j in range(1, len(parts) - 1, 2):
-            letter = parts[j]
-            txt = re.sub(r"\s+", " ", parts[j + 1].strip())
-            txt = re.split(r"www\.kolom|E\]|CIDEC|cmEc", txt, flags=re.I)[0].strip()
-            opts_map[letter] = txt
-        opts = [opts_map[x] for x in "ABCD"]
-        if len(stem) < 5 or sum(1 for o in opts if len(o) > 1) < 2:
+        stem, opts = split_stem_and_options(m.group(2).strip())
+        if len(stem) < 5 or len(opts) != 4 or sum(1 for o in opts if len(o) > 1) < 2:
             continue
         score = len(stem) + sum(len(o) for o in opts)
         if num not in by or score > by[num]["_score"]:

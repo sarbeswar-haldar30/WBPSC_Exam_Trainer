@@ -1577,7 +1577,10 @@ function openSolvedPaperReader(paperId) {
     const opts = (q.options || []).map((opt, i) => {
       const letter = String.fromCharCode(65 + i);
       const cls = i === q.ans ? "solved-opt correct" : "solved-opt";
-      return `<li class="${cls}"><strong>${letter}.</strong> ${escapeHtml(opt)}</li>`;
+      const label = (opt && String(opt).trim())
+        ? escapeHtml(opt)
+        : `<span class="muted">(text missing in PDF scan — official key: ${letter})</span>`;
+      return `<li class="${cls}"><strong>${letter}.</strong> ${label}</li>`;
     }).join("");
     const pq = q.paper_q != null ? q.paper_q : "";
     return `
