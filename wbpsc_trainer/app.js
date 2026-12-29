@@ -124,7 +124,10 @@ function switchView(name) {
   if (name === "ca") renderCAFeed();
   if (name === "history") renderHistory();
   if (name === "smart" && window.wbpscSmartLearning) window.wbpscSmartLearning.render();
-  if (name === "solved") renderSolvedPapersCatalog();
+  if (name === "solved") {
+    renderSolvedPapersCatalog();
+    renderSolvedVerifySummary();
+  }
 }
 
 document.querySelectorAll(".nav-btn").forEach(btn => {
@@ -1441,7 +1444,73 @@ function updatePyqBestBadges() {
 updatePyqBestBadges();
 
 // ================= SOLVED QUESTION PAPERS =================
-const solvedPaperState = { year: "all", session: "all", set: "all", activePaperId: null };
+const solvedPaperState = { year: "all", session: "all", set: "all", activePaperId: null, verifyFilter: "all" };
+
+function getSolvedVerify() {
+  return window.WBPSC_SOLVED_VERIFY || { summary: null, byId: {} };
+}
+
+function fmtVerifyOption(letter, text) {
+  const t = (text && String(text).trim()) ? String(text).trim() : "(text missing)";
+  const short = t.length > 72 ? `${t.slice(0, 72)}…` : t;
+  return `${letter}: ${short}`;
+}
+
+function renderDualAnswerHtml(q) {
+  const v = getSolvedVerify().byId[q.id];
+  const keyLetter = String.fromCharCode(65 + (q.ans ?? 0));
+  const keyText = (q.options || [])[q.ans] || "";
+  if (!v) {
+    return `<div class="dual-answer-row">
+      <div class="dual-answer-pill"><strong>Answer key:</strong> ${escapeHtml(fmtVerifyOption(keyLetter, keyText))}</div>
+      <div class="dual-answer-pill unverified"><strong>Calculated:</strong> not verified yet (run verify_solved_dual_answers.py)</div>
+    </div>`;
+  }
+  const compLetter = v.computed_letter || "—";
+  const compText = v.computed_text || "";
+  const status = v.status || "unverified";
+  const statusCls = status === "match" ? "match-key" : status === "mismatch" ? "mismatch" : "unverified";
+  const icon = status === "match" ? "✓" : status === "mismatch" ? "✗ differs" : "—";
+  return `<div class="dual-answer-row">
+    <div class="dual-answer-pill"><strong>Answer key:</strong> ${escapeHtml(fmtVerifyOption(v.key_letter || keyLetter, v.key_text || keyText))}</div>
+    <div class="dual-answer-pill ${statusCls}"><strong>Calculated:</strong> ${compLetter === "—" ? "could not solve" : escapeHtml(fmtVerifyOption(compLetter, compText))} <em>${icon}</em></div>
+  </div>`;
+}
+
+function renderSolvedVerifySummary() {
+  const el = document.getElementById("solved-verify-summary");
+  if (!el) return;
+  const s = getSolvedVerify().summary;
+  if (!s || !s.total) {
+    el.innerHTML = `<p class="muted" style="margin:0;">Answer-key vs calculated comparison not loaded. Generate <code>solved_papers_verification.js</code> with <code>verify_solved_dual_answers.py</code>.</p>`;
+    return;
+  }
+  const verified = s.match + s.mismatch;
+  el.innerHTML = `
+    <h3 style="margin:0 0 8px;font-size:1rem;">Answer key vs calculated answers</h3>
+    <p style="margin:0 0 8px;">Independent solves compared to official PSC keys for <strong>${s.total}</strong> stored questions.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px 16px;font-size:0.86rem;">
+      <span><strong>Match:</strong> ${s.match} (${s.match_pct}%)</span>
+      <span><strong>Mismatch:</strong> ${s.mismatch} (${s.mismatch_pct}%)</span>
+      <span><strong>Not solved:</strong> ${s.unverified} (${s.unverified_pct}%)</span>
+      <span><strong>Agreement when both known:</strong> ${s.agreement_among_verified_pct != null ? `${s.agreement_among_verified_pct}%` : "—"} (${verified} questions)</span>
+    </div>
+    <p class="muted" style="margin:8px 0 0;font-size:0.78rem;">Mismatches may be OCR errors, ambiguous options, or key disputes — open a paper and filter &quot;Mismatch only&quot; to review.</p>`;
+}
+
+function paperVerifyStats(questionIds) {
+  const byId = getSolvedVerify().byId || {};
+  const st = { match: 0, mismatch: 0, unverified: 0, total: 0 };
+  questionIds.forEach(id => {
+    const v = byId[id];
+    if (!v) { st.unverified++; st.total++; return; }
+    st.total++;
+    if (v.status === "match") st.match++;
+    else if (v.status === "mismatch") st.mismatch++;
+    else st.unverified++;
+  });
+  return st;
+}
 
 function getSolvedPapersRoot() {
   return window.WBPSC_SOLVED_PAPERS || { catalog: [], questions: {} };
@@ -1541,6 +1610,7 @@ function renderSolvedPapersCatalog() {
   } else if (reader) {
     reader.classList.add("hidden");
   }
+  renderSolvedVerifySummary();
 }
 
 function startSolvedPaperPractice(examKey) {
@@ -1573,24 +1643,66 @@ function openSolvedPaperReader(paperId) {
   document.getElementById("solved-reader-title").textContent = meta.title;
   document.getElementById("solved-reader-meta").textContent =
     `${meta.sections || "MCQ"} • Advt ${meta.advt_no || ""} • ${qs.length} questions with official answers`;
-  list.innerHTML = qs.map(q => {
+
+  const pv = paperVerifyStats(qs.map(q => q.id));
+  const verifyStatsEl = document.getElementById("solved-reader-verify-stats");
+  if (verifyStatsEl) {
+    verifyStatsEl.textContent = pv.total
+      ? `This paper: ${pv.match} match, ${pv.mismatch} mismatch, ${pv.unverified} not solved — vs answer key.`
+      : "";
+  }
+
+  const vf = document.getElementById("solved-verify-filters");
+  if (vf) {
+    const modes = [
+      ["all", "All questions"],
+      ["match", "Match only"],
+      ["mismatch", "Mismatch only"],
+      ["unverified", "Not solved"]
+    ];
+    vf.innerHTML = modes.map(([k, label]) =>
+      `<button type="button" class="pill${solvedPaperState.verifyFilter === k ? " active" : ""}" data-solved-verify="${k}">${label}</button>`
+    ).join("");
+    vf.querySelectorAll(".pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        solvedPaperState.verifyFilter = pill.dataset.solvedVerify;
+        openSolvedPaperReader(paperId);
+      });
+    });
+  }
+
+  const filteredQs = qs.filter(q => {
+    const v = getSolvedVerify().byId[q.id];
+    const st = v?.status || "unverified";
+    if (solvedPaperState.verifyFilter === "all") return true;
+    if (solvedPaperState.verifyFilter === "match") return st === "match";
+    if (solvedPaperState.verifyFilter === "mismatch") return st === "mismatch";
+    if (solvedPaperState.verifyFilter === "unverified") return st === "unverified" || !v;
+    return true;
+  });
+
+  list.innerHTML = filteredQs.map(q => {
+    const v = getSolvedVerify().byId[q.id];
     const opts = (q.options || []).map((opt, i) => {
       const letter = String.fromCharCode(65 + i);
-      const cls = i === q.ans ? "solved-opt correct" : "solved-opt";
+      let cls = i === q.ans ? "solved-opt correct" : "solved-opt";
+      if (v && v.computed === i && v.status === "mismatch") cls += " solved-opt-computed";
       const label = (opt && String(opt).trim())
         ? escapeHtml(opt)
         : `<span class="muted">(text missing in PDF scan — official key: ${letter})</span>`;
       return `<li class="${cls}"><strong>${letter}.</strong> ${label}</li>`;
     }).join("");
     const pq = q.paper_q != null ? q.paper_q : "";
+    const itemCls = v?.status === "mismatch" ? "solved-q-item solved-q-mismatch" : "solved-q-item";
     return `
-      <article class="solved-q-item">
+      <article class="${itemCls}">
         <h4>Q${pq}. <span class="solved-subject-tag">${escapeHtml(q.subject || "")}</span></h4>
+        ${renderDualAnswerHtml(q)}
         <p class="solved-q-text">${escapeHtml((q.q || "").replace(/^\[[^\]]+\]\s*/, ""))}</p>
         <ol class="solved-opt-list">${opts}</ol>
         <p class="muted solved-exp">${escapeHtml(q.exp || "")}</p>
       </article>`;
-  }).join("");
+  }).join("") || `<p class="muted">No questions in this filter.</p>`;
   reader.dataset.examKey = meta.exam_key;
   reader.scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -1620,6 +1732,7 @@ if (solvedReaderClose) {
 }
 
 renderSolvedPapersCatalog();
+renderSolvedVerifySummary();
 
 document.querySelectorAll("#pyq-filters .pill").forEach(pill => {
   pill.addEventListener("click", () => {

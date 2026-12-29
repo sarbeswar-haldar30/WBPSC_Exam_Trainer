@@ -342,6 +342,7 @@
         <h2 style="margin:0 0 6px;">Solved Question Papers</h2>
         <p class="muted" style="margin:0;font-size:0.9rem;">Full question text and official answer keys loaded from commission PDFs into this app&apos;s database — browse by year, session, and booklet set. PDFs are not shown here.</p>
       </div>
+      <div id="solved-verify-summary" class="card solved-verify-summary" style="margin-bottom:16px;"></div>
 
       <div class="filter-pills" id="solved-year-filters" role="group" aria-label="Filter by year" style="margin-bottom:10px;"></div>
       <div class="filter-pills" id="solved-session-filters" role="group" aria-label="Filter by session" style="margin-bottom:10px;"></div>
@@ -353,7 +354,9 @@
         <div class="solved-reader-header">
           <p id="solved-reader-crumb" class="muted" style="margin:0;font-size:0.82rem;"></p>
           <h3 id="solved-reader-title" style="margin:6px 0 4px;"></h3>
-          <p id="solved-reader-meta" class="muted" style="margin:0 0 10px;font-size:0.84rem;"></p>
+          <p id="solved-reader-meta" class="muted" style="margin:0 0 6px;font-size:0.84rem;"></p>
+          <p id="solved-reader-verify-stats" class="muted" style="margin:0 0 8px;font-size:0.82rem;"></p>
+          <div class="filter-pills" id="solved-verify-filters" style="margin-bottom:10px;"></div>
           <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
             <button type="button" class="btn primary small" id="solved-reader-practice">▶ Practice this paper</button>
             <button type="button" class="btn outline small" id="solved-reader-close">← Back to list</button>
@@ -779,11 +782,12 @@
   <script src="data.js?v=20261224c"></script>
   <script src="pyq_data.js?v=20261224c"></script>
   <script src="solved_papers_data.js?v=20261229b"></script>
+  <script src="solved_papers_verification.js?v=20261229c"></script>
   <script src="study_data.js?v=20261224c"></script>
   <script src="study_updates.js?v=20261224c"></script>
   <script src="current_affairs.js?v=20261224c"></script>
   <script src="supabase_config.js?v=20261224c"></script>
-  <script src="app.js?v=20261229b"></script>
+  <script src="app.js?v=20261229c"></script>
   <script src="smart_learning.js?v=20261225e"></script>
   <script src="verification.js?v=20261224f"></script>
   <script src="cloud_sync.js?v=20261226a"></script>
