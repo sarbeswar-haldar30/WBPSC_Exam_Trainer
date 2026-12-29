@@ -71,6 +71,16 @@ SEARCH_FEEDS = [
         "WB Schemes & High-Yield GK",
         "https://news.google.com/rss/search?q=(%22West+Bengal%22+scheme+OR+GI+tag+OR+budget+OR+bill)+OR+(India+ISRO+OR+RBI+OR+%22Supreme+Court%22+OR+Amendment)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
     ),
+    (
+        "kolom_source",
+        "Kolom.in WBPSC Updates & Practice Sets",
+        "https://news.google.com/rss/search?q=(site:kolom.in+OR+site:kalikolom.com+OR+site:koloms.in)+WBPSC+OR+WBCS+OR+Clerkship+OR+%22Food+SI%22+OR+Miscellaneous+OR+IDO&hl=en-IN&gl=IN&ceid=IN:en",
+    ),
+    (
+        "rgm_source",
+        "RGM Education WBPSC Classes & Updates",
+        "https://news.google.com/rss/search?q=%22RGM+Education%22+(WBPSC+OR+WBCS+OR+Clerkship+OR+%22Food+SI%22+OR+Miscellaneous+OR+IDO+OR+English)&hl=en-IN&gl=IN&ceid=IN:en",
+    ),
 ]
 
 
