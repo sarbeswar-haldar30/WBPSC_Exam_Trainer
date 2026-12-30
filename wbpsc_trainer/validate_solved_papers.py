@@ -203,6 +203,31 @@ def main() -> None:
         print(f"  {qid} ans={q.get('ans')} | {stem}...")
 
     # Export JSON summary for tooling
+    # Garbled OCR heuristic (see scan_garbled_questions.py)
+
+    def _strip_prefix(q: str) -> str:
+        return re.sub(r"^\[[^\]]+\]\s*", "", q or "")
+
+    def _garble_score(stem: str) -> int:
+        score = 0
+        if re.search(r"[`©®¢£±\\]", stem):
+            score += 2
+        for w in stem.split():
+            if len(w) > 4 and re.search(r"[a-zA-Z]", w) and re.search(r"[0-9]", w):
+                score += 1
+        alpha = re.findall(r"[a-zA-Z]", stem)
+        if alpha:
+            vr = len(re.findall(r"[aeiouAEIOU]", stem)) / len(alpha)
+            if vr < 0.18 and len(stem) > 35:
+                score += 5
+        return score
+
+    garbled_ids = [
+        q["id"]
+        for q in all_q
+        if _garble_score(_strip_prefix(q.get("q") or "")) >= 4
+    ]
+
     summary_path = os.path.join(os.path.dirname(__file__), "solved_papers_validation_report.json")
     with open(summary_path, "w", encoding="utf-8") as f:
         json.dump(
@@ -212,6 +237,8 @@ def main() -> None:
                 "ans_mismatch_count": len(ans_mismatch),
                 "severe_count": len(severe_ids),
                 "severe_ids": sorted(severe_ids),
+                "garbled_count": len(garbled_ids),
+                "garbled_ids": sorted(garbled_ids),
                 "paper_stats": paper_stats,
                 "issue_counts": {k: len(v) for k, v in by_issue.items()},
             },

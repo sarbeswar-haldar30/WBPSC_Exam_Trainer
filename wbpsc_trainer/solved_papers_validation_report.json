@@ -1,0 +1,111 @@
+{
+  "total": 1028,
+  "missing_total": 172,
+  "ans_mismatch_count": 0,
+  "severe_count": 4,
+  "severe_ids": [
+    "SQ26-S1-D-022",
+    "SQ26-S2-A-036",
+    "SQ26-S2-B-091",
+    "SQ26-S2-C-081"
+  ],
+  "garbled_count": 5,
+  "garbled_ids": [
+    "SQ26-S2-A-035",
+    "SQ26-S2-A-038",
+    "SQ26-S2-C-051",
+    "SQ26-S2-D-088",
+    "SQ26-S3-B-062"
+  ],
+  "paper_stats": [
+    {
+      "paper": "S1 Set A",
+      "exam_key": "clerkship2026_s1_a",
+      "stored": 85,
+      "missing_vs_key": 15,
+      "severe": 0
+    },
+    {
+      "paper": "S1 Set B",
+      "exam_key": "clerkship2026_s1_b",
+      "stored": 86,
+      "missing_vs_key": 14,
+      "severe": 0
+    },
+    {
+      "paper": "S1 Set C",
+      "exam_key": "clerkship2026_s1_c",
+      "stored": 91,
+      "missing_vs_key": 9,
+      "severe": 0
+    },
+    {
+      "paper": "S1 Set D",
+      "exam_key": "clerkship2026_s1_d",
+      "stored": 88,
+      "missing_vs_key": 12,
+      "severe": 1
+    },
+    {
+      "paper": "S2 Set A",
+      "exam_key": "clerkship2026_s2_a",
+      "stored": 80,
+      "missing_vs_key": 20,
+      "severe": 1
+    },
+    {
+      "paper": "S2 Set B",
+      "exam_key": "clerkship2026_s2_b",
+      "stored": 82,
+      "missing_vs_key": 18,
+      "severe": 1
+    },
+    {
+      "paper": "S2 Set C",
+      "exam_key": "clerkship2026_s2_c",
+      "stored": 84,
+      "missing_vs_key": 16,
+      "severe": 1
+    },
+    {
+      "paper": "S2 Set D",
+      "exam_key": "clerkship2026_s2_d",
+      "stored": 80,
+      "missing_vs_key": 20,
+      "severe": 0
+    },
+    {
+      "paper": "S3 Set A",
+      "exam_key": "clerkship2026_s3_a",
+      "stored": 87,
+      "missing_vs_key": 13,
+      "severe": 0
+    },
+    {
+      "paper": "S3 Set B",
+      "exam_key": "clerkship2026_s3_b",
+      "stored": 86,
+      "missing_vs_key": 14,
+      "severe": 0
+    },
+    {
+      "paper": "S3 Set C",
+      "exam_key": "clerkship2026_s3_c",
+      "stored": 89,
+      "missing_vs_key": 11,
+      "severe": 0
+    },
+    {
+      "paper": "S3 Set D",
+      "exam_key": "clerkship2026_s3_d",
+      "stored": 90,
+      "missing_vs_key": 10,
+      "severe": 0
+    }
+  ],
+  "issue_counts": {
+    "too_few_valid_options": 14,
+    "very_short_stem": 21,
+    "empty_correct_option": 4
+  }
+}

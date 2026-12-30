@@ -20,6 +20,13 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(BASE_DIR)
 PDF_DIR = os.path.join(REPO_ROOT, "08_Reference_PDFs", "WBPSC_Clerkship_2026_Q&A")
 OUT_JS = os.path.join(BASE_DIR, "solved_papers_data.js")
+OVERRIDES_JSON = os.path.join(BASE_DIR, "solved_papers_overrides.json")
+
+INSTRUCTION_PAT = re.compile(
+    r"multiplechoice|multiplegenchoice|darken the circle|OMR Sheet|Ball Point|"
+    r"booklet consists|answer-type|probable answers|All questions are",
+    re.I,
+)
 
 LETTER_TO_IDX = {"A": 0, "B": 1, "C": 2, "D": 3}
 
@@ -63,7 +70,10 @@ OPTION_MARKER = re.compile(
     r"(?:"
     r"[\(（]\s*[A-Da-d]\s*[\)）]"
     r"|(?<![A-Za-z])[a@®]3?\s*[\)）]"
+    r"|(?<![A-Za-z])q\s*3\s*[\)）]"  # scan OCR: (B) → q3)
+    r"|(?<![A-Za-z])[Gg]\s*[\)）]"  # scan OCR: (B) → G)
     r"|(?<![A-Za-z])0\s*[\)）]"
+    r"|(?<![A-Za-z])[aA]\s*\)\s*\)"  # a)) misprint
     r")",
     re.M,
 )
@@ -73,7 +83,106 @@ def clean_option_text(txt: str) -> str:
     txt = re.sub(r"\s+", " ", txt.strip())
     txt = re.split(r"www\.kolom|E\]|CIDEC|cmEc|Please Thro", txt, flags=re.I)[0].strip()
     txt = re.sub(r"^[\)\.,;\s]+", "", txt)
-    return txt
+    txt = re.sub(r"^[\{=¥€@®]+\s*", "", txt)
+    txt = re.sub(r"\s+[a@®]\s*$", "", txt)
+    txt = re.sub(r",(\d)", r",\1", txt)  # keep thousands sep
+    txt = re.sub(r"(\d),(\d{3})\b", r"\1,\2", txt)
+    txt = re.sub(r"OcO", "000", txt, flags=re.I)
+    txt = re.sub(r"(\d)\s*cO\b", r"\g<1>00", txt, flags=re.I)
+    if re.match(r"^\d", txt) and not txt.lower().startswith("rs"):
+        txt = "Rs " + txt
+    return txt.strip()
+
+
+def soften_glued_english(s: str) -> str:
+    """PDF text often omits spaces before capitals / currency (e.g. profitOf¥60,000)."""
+    s = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", s)
+    s = re.sub(r"(?<=[A-Za-z])(?=[₹€¥])", " ", s)
+    s = re.sub(r"(?<=[0-9])(?=[A-Za-z])", " ", s)
+    s = re.sub(r"(?<=[A-Za-z])(?=[0-9])", " ", s)
+    s = re.sub(r"\bwiu\b", "will", s, flags=re.I)
+    s = re.sub(r"(\d)%\s*Of\b", r"\1% of", s)
+    s = re.sub(r"\bprofit\s+Of\b", "profit of", s, flags=re.I)
+    s = re.sub(r"\binayear\b", "in a year", s, flags=re.I)
+    s = re.sub(
+        r"Thebusinessmakesaprofit of",
+        "The business makes a profit of",
+        s,
+        flags=re.I,
+    )
+    s = re.sub(
+        r"Theydeeidetodisdibutetheprofitremainingafter",
+        "They decide to distribute the profit remaining after",
+        s,
+        flags=re.I,
+    )
+    s = re.sub(
+        r"Theydecidetodistributetheprofitremainingafter",
+        "They decide to distribute the profit remaining after",
+        s,
+        flags=re.I,
+    )
+    s = re.sub(r"makesaprofitof", "makes a profit of", s, flags=re.I)
+    s = re.sub(r"(?<=[\s^])\{(\d)", r"Rs \1", s)
+    s = re.sub(r"Howmuchwill\s+(\w+)\s*get", r"How much will \1 get?", s, flags=re.I)
+    s = re.sub(r"Howmuchwiu\s*(\w+)\s*get", r"How much will \1 get?", s, flags=re.I)
+    s = re.sub(r"(\d)%Oftheprofit", r"\1% of the profit", s, flags=re.I)
+    s = re.sub(r"[₹€¥]", "Rs ", s)
+    s = re.sub(r"\.([A-Z])", r". \1", s)
+    s = re.sub(r"\?+", "?", s)
+    s = re.sub(r"\benterinto\b", "enter into", s, flags=re.I)
+    s = re.sub(r"\baparthership\b", "a partnership", s, flags=re.I)
+    s = re.sub(r"\baparfuership\b", "a partnership", s, flags=re.I)
+    s = re.sub(r"\baparbership\b", "a partnership", s, flags=re.I)
+    s = re.sub(r"withcapitals", "with capitals", s, flags=re.I)
+    s = re.sub(r"receives i ", "receives Rs ", s, flags=re.I)
+    s = re.sub(r"more than 8 from", "more than B from", s, flags=re.I)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def garble_score(stem: str) -> int:
+    if len(stem) < 15:
+        return 0
+    score = 0
+    if re.search(r"[`©®¢£±\\«»#]", stem):
+        score += 2
+    stem_wo = re.sub(r"`[^`]+`", "", stem)
+    for w in stem_wo.split():
+        if len(w) > 4 and re.search(r"[a-zA-Z]", w) and re.search(r"[0-9]", w):
+            if not re.match(r"^\(?[ivx]+\)?$", w, re.I):
+                score += 1
+    alpha = re.findall(r"[a-zA-Z]", stem_wo)
+    if alpha:
+        vowels = len(re.findall(r"[aeiouAEIOU]", stem_wo))
+        if vowels / len(alpha) < 0.2 and len(stem_wo) > 35:
+            score += 5
+    return score
+
+
+def readability_score(stem: str, opts: list[str]) -> float:
+    """Higher = more likely readable English (official booklet often has EN + BN duplicate)."""
+    garble = 0.0
+    if re.search(r"[`©®¢£±\\«»]", stem):
+        garble += 12
+    alpha = re.findall(r"[a-zA-Z]", stem)
+    if alpha:
+        vowel_ratio = len(re.findall(r"[aeiouAEIOU]", stem)) / len(alpha)
+        if vowel_ratio < 0.22 and len(stem) > 30:
+            garble += 10
+    eng_kw = (
+        " the ", " and ", " which ", " choose ", " following ", " ratio ", " profit ",
+        " partnership ", " fill ", " blank ", " invest ", " business ", " correct ",
+        " sentence ", " means ", " synonym ", " antonym ",
+    )
+    low = f" {stem.lower()} "
+    eng_bonus = sum(3 for w in eng_kw if w in low)
+    for w in stem.split():
+        if len(w) > 4 and re.search(r"[a-zA-Z]", w) and re.search(r"[0-9]", w):
+            garble += 2.5
+        if len(w) > 5 and re.search(r"[qQ][0-9]", w):
+            garble += 3
+    opt_bonus = sum(1 for o in opts if re.search(r"[A-Za-z]{4,}", o)) * 0.5
+    return eng_bonus + opt_bonus + min(len(stem), 220) / 45.0 - garble
 
 
 def split_stem_and_options(body: str) -> tuple[str, list[str]]:
@@ -82,13 +191,27 @@ def split_stem_and_options(body: str) -> tuple[str, list[str]]:
     if len(markers) < 4:
         return re.sub(r"\s+", " ", body.strip()), []
     first = markers[0].start()
-    stem = re.sub(r"\s+", " ", body[:first].strip())
+    stem = soften_glued_english(re.sub(r"\s+", " ", body[:first].strip()))
     opts: list[str] = []
     for i, m in enumerate(markers[:4]):
         start = m.end()
         end = markers[i + 1].start() if i + 1 < 4 else markers[4].start() if len(markers) > 4 else len(body)
         opts.append(clean_option_text(body[start:end]))
     return stem, opts
+
+
+def raw_stem_candidates(text: str, num: int) -> list[str]:
+    stems: list[str] = []
+    for m in re.finditer(rf"(?<!\d){num}\.\s+", text):
+        rest = text[m.end() : m.end() + 2500]
+        am = OPTION_MARKER.search(rest)
+        if not am:
+            continue
+        block = rest[: am.start()]
+        stem = soften_glued_english(re.sub(r"\s+", " ", block.strip()))
+        if len(stem) >= 20 and stem not in stems:
+            stems.append(stem)
+    return stems
 
 
 def extract_questions(text: str) -> dict[int, dict]:
@@ -101,9 +224,18 @@ def extract_questions(text: str) -> dict[int, dict]:
         stem, opts = split_stem_and_options(m.group(2).strip())
         if len(stem) < 5 or len(opts) != 4 or sum(1 for o in opts if len(o) > 1) < 2:
             continue
-        score = len(stem) + sum(len(o) for o in opts)
-        if num not in by or score > by[num]["_score"]:
-            by[num] = {"n": num, "q": stem, "options": opts, "_score": score}
+        score = readability_score(stem, opts)
+        if num not in by or score > by[num]["_read"]:
+            by[num] = {"n": num, "q": stem, "options": opts, "_read": score}
+
+    for num, row in list(by.items()):
+        for raw in raw_stem_candidates(text, num):
+            if garble_score(raw) + 1 >= garble_score(row["q"]):
+                continue
+            raw_read = readability_score(raw, row["options"])
+            if raw_read > row["_read"]:
+                row["q"] = raw
+                row["_read"] = raw_read
     return by
 
 
@@ -143,6 +275,43 @@ def js_escape(s: str) -> str:
     return json.dumps(s, ensure_ascii=False)
 
 
+def should_skip_question(stem: str, opts: list[str]) -> bool:
+    if INSTRUCTION_PAT.search(stem):
+        return True
+    if re.match(r"^All questions are", stem, re.I):
+        return True
+    for o in opts:
+        if o and re.search(r"Find out which of the four", str(o)):
+            return True
+    return False
+
+
+def apply_overrides(questions: dict[str, list[dict]]) -> int:
+    if not os.path.isfile(OVERRIDES_JSON):
+        return 0
+    with open(OVERRIDES_JSON, encoding="utf-8") as f:
+        overrides: dict = json.load(f)
+    n = 0
+    for lst in questions.values():
+        for q in lst:
+            patch = overrides.get(q["id"])
+            if not patch:
+                continue
+            prefix = re.match(r"^(\[[^\]]+\]\s*)", q["q"])
+            label = prefix.group(1) if prefix else ""
+            if patch.get("q"):
+                body = patch["q"]
+                q["q"] = body if body.startswith("[") else f"{label}{body}"
+            if patch.get("options"):
+                q["options"] = patch["options"]
+            if patch.get("subject"):
+                q["subject"] = patch["subject"]
+            if patch.get("exp"):
+                q["exp"] = patch["exp"]
+            n += 1
+    return n
+
+
 def build_papers() -> tuple[list[dict], dict[str, list[dict]]]:
     catalog: list[dict] = []
     questions: dict[str, list[dict]] = {}
@@ -180,6 +349,8 @@ def build_papers() -> tuple[list[dict], dict[str, list[dict]]]:
                     continue
                 letter = answer_key[n][series]
                 item = parsed[n]
+                if should_skip_question(item["q"], item["options"]):
+                    continue
                 prefix_label = f"[Clerkship 2026 S{session_num} Set {series} Q{n}]"
                 qs_out.append(
                     {
@@ -247,13 +418,17 @@ def main() -> None:
     if not os.path.isdir(PDF_DIR):
         raise SystemExit(f"PDF folder not found: {PDF_DIR}")
     catalog, questions = build_papers()
+    patched = apply_overrides(questions)
+    for c in catalog:
+        c["question_count"] = len(questions.get(c["exam_key"], []))
     write_js(catalog, questions)
     total = sum(len(v) for v in questions.values())
     print(
         f"Wrote {OUT_JS}\n"
         f"  papers: {len(catalog)}\n"
         f"  questions: {total}\n"
-        f"  counts per paper: {[c['question_count'] for c in catalog]}"
+        f"  counts per paper: {[c['question_count'] for c in catalog]}\n"
+        f"  overrides applied: {patched}"
     )
 
 
