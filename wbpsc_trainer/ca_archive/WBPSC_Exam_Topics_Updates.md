@@ -1,5 +1,23 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2026-12-30] (Exam Dates & Notifications) WBPSC Clerkship Result 2026, Part 1 Merit List PDF & Cut Off Marks
+
+WBPSC Clerkship Result 2026, Part 1 Merit List PDF & Cut Off Marks Career Power
+
+---
+
+## [2026-12-30] (Previous Year Papers & Answer Keys) WBPSC Clerkship Answer Key Out: Object by January 1
+
+WBPSC Clerkship Answer Key Out: Object by January 1 AglaSem News
+
+---
+
+## [2026-12-30] (WB Schemes & High-Yield GK) GI Amendment Bill 2026 – Taking India’s Heritage to the Global Marketplace
+
+GI Amendment Bill 2026 – Taking India’s Heritage to the Global Marketplace Vajiram & Ravi
+
+---
+
 ## [2026-12-30] (WBPSC Exams & Notifications) WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1 Official Key PDF
 
 WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1 Official Key PDF Career Power
@@ -15,6 +33,18 @@ WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Off
 ## [2026-12-30] (Polity, Economy & Science) A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go
 
 A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go Newslaundry
+
+---
+
+## [2026-12-29] (WB Schemes & High-Yield GK) Rajya Sabha clears Bill on protecting GI products against imitation
+
+Rajya Sabha clears Bill on protecting GI products against imitation The Hindu
+
+---
+
+## [2026-12-29] (Kolom.in WBPSC Updates & Practice Sets) WBPSC Clerkship Answer Key 2026 PDF | Official
+
+WBPSC Clerkship Answer Key 2026 PDF | Official Kolom
 
 ---
 
@@ -327,35 +357,5 @@ WBPSC Miscellaneous Final Result 2026 Out, Edit Window Open For OBC Candidates T
 ## [2026-12-16] (Study Materials & Practice Sets) WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates
 
 WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates Adda247
-
----
-
-## [2026-12-15] (Exam Dates & Notifications) WBPSC Clerkship Exam Day Guidelines 2026, Admit Card
-
-WBPSC Clerkship Exam Day Guidelines 2026, Admit Card PW
-
----
-
-## [2026-12-14] (Exam Dates & Notifications) WBPSC Clerkship Admit Card 2026 Out at psc.wb.gov.in: Download Hall Ticket PDF Link Active Here
-
-WBPSC Clerkship Admit Card 2026 Out at psc.wb.gov.in: Download Hall Ticket PDF Link Active Here Jagran Josh
-
----
-
-## [2026-12-14] (Exam Dates & Notifications) WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Cards From December 14
-
-WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Cards From December 14 AglaSem News
-
----
-
-## [2026-12-10] (Previous Year Papers & Answer Keys) WBPSC Clerkship merit list 2026 released at psc.wb.gov.in, check result PDF and download steps
-
-WBPSC Clerkship merit list 2026 released at psc.wb.gov.in, check result PDF and download steps The Times of India
-
----
-
-## [2026-12-10] (Syllabus & Exam Pattern) WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks
-
-WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power
 
 ---

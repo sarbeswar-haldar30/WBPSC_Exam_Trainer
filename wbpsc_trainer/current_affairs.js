@@ -3,6 +3,50 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-30-75619",
+    "date": "2026-12-30",
+    "category": "National",
+    "title": "Supreme Court Collegium: How Seniority Shapes the CJI Line",
+    "title_bn": "",
+    "summary": "Supreme Court Collegium: How Seniority Shapes the CJI Line Frontline Magazine",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-85541",
+    "date": "2026-12-30",
+    "category": "National",
+    "title": "Forest Rights Act at 20: Supreme Court order on implementation in Tamil Nadu could have nationwide implications",
+    "title_bn": "",
+    "summary": "Forest Rights Act at 20: Supreme Court order on implementation in Tamil Nadu could have nationwide implications Down To Earth",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-85197",
+    "date": "2026-12-30",
+    "category": "International",
+    "title": "Parliament Winter Session Day 7 updates: Parliament adjourned sine die, ending the shortest Winter Session",
+    "title_bn": "",
+    "summary": "Parliament Winter Session Day 7 updates: Parliament adjourned sine die, ending the shortest Winter Session The Hindu TMC MPs walk out of Rajya Sabha after Chairman declines to consider Rule 267 notice ThePrint Parliament Winter Session 2026 Highlights: Lok Sabha, Rajya Sabha Adjourned Sine Die, Winter Session Records 141% Productivity NDTV Parliament's Winter Session set to conclude today cfo.economictimes.indiatimes.com Parliament Winter Session concludes as both houses adjourned sine die The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-51573",
+    "date": "2026-12-30",
+    "category": "West Bengal",
+    "title": "এসআইআর-এ শুরু, শিল্পের সূর্যোদয়ে শেষ- বিজেপি সরকারের আগমনেই আবর্তিত হল পশ্চিমবঙ্গের রাজনীতির ২০২৬!",
+    "title_bn": "এসআইআর-এ শুরু, শিল্পের সূর্যোদয়ে শেষ- বিজেপি সরকারের আগমনেই আবর্তিত হল পশ্চিমবঙ্গের রাজনীতির ২০২৬!",
+    "summary": "এসআইআর-এ শুরু, শিল্পের সূর্যোদয়ে শেষ- বিজেপি সরকারের আগমনেই আবর্তিত হল পশ্চিমবঙ্গের রাজনীতির ২০২৬! Aajkaal",
+    "summary_bn": "এসআইআর-এ শুরু, শিল্পের সূর্যোদয়ে শেষ- বিজেপি সরকারের আগমনেই আবর্তিত হল পশ্চিমবঙ্গের রাজনীতির ২০২৬! Aajkaal",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-30-32480",
     "date": "2026-12-30",
     "category": "West Bengal",
