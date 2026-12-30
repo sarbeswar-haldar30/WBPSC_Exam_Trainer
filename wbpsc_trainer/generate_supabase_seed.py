@@ -7,10 +7,27 @@ and emits a complete, idempotent Supabase Postgres schema + seed SQL file:
 
 import json
 import os
+import re
 import subprocess
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 OUT_SQL = os.path.join(BASE_DIR, "supabase_schema_and_seed.sql")
+MANIFEST_JS = os.path.join(BASE_DIR, "study_md_manifest.js")
+
+
+def load_study_md_manifest():
+    if not os.path.isfile(MANIFEST_JS):
+        return []
+    with open(MANIFEST_JS, encoding="utf-8") as f:
+        text = f.read()
+    m = re.search(r"window\.WBPSC_STUDY_MD\s*=\s*(\{.*\})\s*;", text, re.S)
+    if not m:
+        return []
+    try:
+        payload = json.loads(m.group(1))
+    except json.JSONDecodeError:
+        return []
+    return payload.get("documents") or []
 
 NODE_DUMP = r"""
 global.window = {};
@@ -49,8 +66,9 @@ def main():
     lines = [
         "-- =============================================================================",
         "-- WBPSC Exam Trainer — Complete Supabase Schema & Seed Data",
-        "-- Run this once in Supabase Dashboard -> SQL Editor -> New query -> Run.",
-        "-- Safe & idempotent: uses IF NOT EXISTS and ON CONFLICT DO UPDATE.",
+        "-- WARNING: This file is ~4MB — too large for Supabase SQL Editor.",
+        "-- Use: python3 wbpsc_trainer/push_supabase_seed.py --only all",
+        "-- Or run only: wbpsc_trainer/supabase_sql/01_study_documents_only.sql in SQL Editor.",
         "-- =============================================================================",
         "",
         "-- 1. Exam Patterns Table",
@@ -145,6 +163,21 @@ def main():
         "drop policy if exists \"Public read study_updates\" on public.study_updates;",
         "create policy \"Public read study_updates\" on public.study_updates for select using (true);",
         "",
+        "-- 7. Study markdown index (body text lives in repo .md files, not in DB)",
+        """create table if not exists public.study_documents (
+  id text primary key,
+  title text not null,
+  topic_group text default '',
+  chapter_id text default '',
+  md_path text not null,
+  bytes integer default 0,
+  sort_order integer default 0,
+  updated_at timestamptz default now()
+);""",
+        "alter table public.study_documents enable row level security;",
+        "drop policy if exists \"Public read study_documents\" on public.study_documents;",
+        "create policy \"Public read study_documents\" on public.study_documents for select using (true);",
+        "",
         "-- =============================================================================",
         "-- SEED DATA",
         "-- =============================================================================",
@@ -234,6 +267,16 @@ def main():
             ") on conflict (id) do update set date=excluded.date, topic_group=excluded.topic_group, title=excluded.title, summary=excluded.summary;"
         )
 
+    md_docs = load_study_md_manifest()
+    lines.append("")
+    for i, doc in enumerate(md_docs):
+        lines.append(
+            "insert into public.study_documents (id, title, topic_group, chapter_id, md_path, bytes, sort_order) values ("
+            f"{sql_str(doc['id'])}, {sql_str(doc.get('title', ''))}, {sql_str(doc.get('topic_group', ''))}, "
+            f"{sql_str(doc.get('chapter_id', ''))}, {sql_str(doc.get('path', ''))}, {int(doc.get('bytes') or 0)}, {i}"
+            ") on conflict (id) do update set title=excluded.title, topic_group=excluded.topic_group, chapter_id=excluded.chapter_id, md_path=excluded.md_path, bytes=excluded.bytes, sort_order=excluded.sort_order, updated_at=now();"
+        )
+
     with open(OUT_SQL, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 
@@ -244,7 +287,8 @@ def main():
         f"  questions:      {len(data['WBPSC_DATA']['questions']) + sum(len(v) for v in data['WBPSC_PYQS'].values()) + sum(len(v) for v in solved.values())}\n"
         f"  flashcards:     {len(data['WBPSC_DATA']['flashcards'])}\n"
         f"  current_affairs:{len(data['WBPSC_CA'])}\n"
-        f"  study_updates:  {len(data['WBPSC_STUDY_UPDATES'])}"
+        f"  study_updates:  {len(data['WBPSC_STUDY_UPDATES'])}\n"
+        f"  study_documents:{len(md_docs)} (metadata only)"
     )
 
 

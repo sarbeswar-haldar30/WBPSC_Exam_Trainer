@@ -1139,3 +1139,28 @@ input[type="text"], input[type="date"], textarea {
 .dual-answer-pill.unverified { color: var(--muted); }
 .solved-q-item.solved-q-mismatch { border-color: rgba(202, 138, 4, 0.45); }
 
+.md-prose-wrap { max-height: 70vh; overflow: auto; }
+.md-prose { line-height: 1.6; font-size: 0.95rem; }
+.md-prose h1 { font-size: 1.35rem; margin: 0 0 12px; }
+.md-prose h2 { font-size: 1.15rem; margin: 18px 0 8px; }
+.md-prose h3 { font-size: 1.05rem; margin: 14px 0 6px; }
+.md-prose h4, .md-prose h5, .md-prose h6 { margin: 12px 0 6px; }
+.md-prose p { margin: 0 0 10px; }
+.md-prose ul, .md-prose ol { margin: 0 0 12px; padding-left: 1.25rem; }
+.md-prose li { margin: 4px 0; }
+.md-prose pre {
+  overflow-x: auto;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.06);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+}
+.md-prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.88em;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: rgba(37, 99, 235, 0.08);
+}
+

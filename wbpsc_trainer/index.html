@@ -340,7 +340,7 @@
     <section id="view-solved" class="view">
       <div class="card" style="margin-bottom:16px;">
         <h2 style="margin:0 0 6px;">Solved Question Papers</h2>
-        <p class="muted" style="margin:0;font-size:0.9rem;">Full question text and official answer keys loaded from commission PDFs into this app&apos;s database — browse by year, session, and booklet set. PDFs are not shown here.</p>
+        <p class="muted" style="margin:0;font-size:0.9rem;">Full question text and official answer keys imported into this app — browse by year, session, and booklet set.</p>
       </div>
       <div id="solved-verify-summary" class="card solved-verify-summary" style="margin-bottom:16px;"></div>
 
@@ -371,11 +371,12 @@
       <div class="card study-topbar">
         <div>
           <h2 style="margin:0;">WBPSC Structured Study Guide</h2>
-          <p class="muted" style="margin:4px 0 0;">Separate exam patterns with distinctive subject materials &amp; explanations.</p>
+          <p class="muted" style="margin:4px 0 0;">Exam patterns, short bilingual chapters in-app, long notes as markdown files, then mock tests.</p>
         </div>
         <div class="filter-pills" id="study-subtabs">
           <button class="pill active" data-study="patterns">Exam Patterns</button>
           <button class="pill" data-study="materials">Subject Materials</button>
+          <button class="pill" data-study="mdlibrary">Reading Library (MD)</button>
           <button class="pill" data-study="updates">Latest Exam Topics</button>
         </div>
       </div>
@@ -397,6 +398,10 @@
           </aside>
           <div id="chapter-content" class="card study-content"></div>
         </div>
+      </div>
+
+      <div id="study-mdlibrary-panel" class="hidden">
+        <div id="study-md-library-root"></div>
       </div>
 
       <div id="study-updates-panel" class="hidden">
@@ -786,8 +791,10 @@
   <script src="study_data.js?v=20261224c"></script>
   <script src="study_updates.js?v=20261224c"></script>
   <script src="current_affairs.js?v=20261224c"></script>
+  <script src="study_md_manifest.js?v=20261230b"></script>
+  <script src="md_reader.js?v=20261230b"></script>
   <script src="supabase_config.js?v=20261224c"></script>
-  <script src="app.js?v=20261229c"></script>
+  <script src="app.js?v=20261230d"></script>
   <script src="smart_learning.js?v=20261225e"></script>
   <script src="verification.js?v=20261224f"></script>
   <script src="cloud_sync.js?v=20261226a"></script>

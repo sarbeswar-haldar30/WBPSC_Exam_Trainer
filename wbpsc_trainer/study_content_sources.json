@@ -1,0 +1,25 @@
+{
+  "exclude_name_substrings": ["AUDIT", "PHASE", "REPORT", "PLAN"],
+  "copy_roots": [
+    { "dir": "01_Syllabus_and_Exam_Patterns.md", "topic_group": "Syllabus", "chapter_id": "" },
+    { "dir": "02_General_Studies", "topic_group": "General Studies" },
+    { "dir": "03_Arithmetic_and_Reasoning", "topic_group": "Arithmetic & Reasoning", "chapter_id": "Arithmetic" },
+    { "dir": "04_English_and_Bengali", "topic_group": "English & Bengali" },
+    { "dir": "05_Mock_Tests", "topic_group": "Mock Tests" },
+    { "dir": "06_Suggestive_QA_Sets", "topic_group": "Practice Sets" },
+    { "dir": "07_Previous_Year_Papers", "topic_group": "Previous Year Papers", "exclude_name_substrings": ["AUDIT", "PHASE", "REPORT", "PLAN", "QUESTION_BANK"] }
+  ],
+  "filename_chapter_map": {
+    "Indian_History": "History",
+    "Geography_India": "Geography",
+    "Geography": "Geography",
+    "Indian_Polity": "Polity",
+    "Polity": "Polity",
+    "General_Science": "Science",
+    "West_Bengal_Static": "WB_GK",
+    "Arithmetic": "Arithmetic",
+    "English_Grammar": "English",
+    "Descriptive": "Bengali",
+    "Reasoning": "Reasoning"
+  }
+}

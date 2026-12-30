@@ -1,4 +1,4 @@
-const CACHE_NAME = "wbpsc-trainer-v17";
+const CACHE_NAME = "wbpsc-trainer-v18";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -13,6 +13,8 @@ const CORE_ASSETS = [
   "./study_data.js",
   "./study_updates.js",
   "./current_affairs.js",
+  "./study_md_manifest.js",
+  "./md_reader.js",
   "./supabase_config.js",
   "./cloud_sync.js",
   "./logo.svg",

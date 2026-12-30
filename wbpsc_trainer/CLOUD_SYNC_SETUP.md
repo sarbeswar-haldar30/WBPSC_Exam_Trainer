@@ -62,6 +62,16 @@ create policy "Users can update own progress"
 > **Is it safe to commit the `anon` key?**
 > Yes. The Supabase `anon` key is designed for public browser apps. Row-Level Security (RLS) above guarantees each student can only read and modify their own row. **Never** commit the `service_role` key.
 
+## Step 3b: Database content — use GitHub Actions (not the big SQL file)
+
+If **`SUPABASE_URL`** and **`SUPABASE_SECRET_KEY`** are already in GitHub Actions secrets, you **do not need manual data queries**. Each daily run (or **Run workflow**) executes `daily_web_crawler.py`, which upserts questions, chapters, CA, `study_documents`, etc. in batches.
+
+Do **not** paste `supabase_schema_and_seed.sql` into the SQL Editor (~4MB → “Query is too large”).
+
+**One-time exception:** if tables do not exist yet, run only `wbpsc_trainer/supabase_sql/00_schema_tables_only.sql` once (creates empty tables + RLS). Data fills on the next workflow run.
+
+---
+
 ## Step 4: How You (Owner) View Every Student's Progress
 - Open your Supabase dashboard → **Table Editor** → **`user_progress`**.
 - You will see every signed-in student's `email`, `student_name`, `history` (all mock scores & accuracy), `mastered` flashcards, and `updated_at` timestamp in one place.

@@ -676,9 +676,31 @@ def main():
             except Exception as exc:
                 print(f"[WARN] Could not sync study_data/flashcards via node: {exc}", file=sys.stderr)
 
+            n_md = 0
+            try:
+                from generate_supabase_seed import load_study_md_manifest
+
+                md_rows = [
+                    {
+                        "id": d["id"],
+                        "title": d.get("title", ""),
+                        "topic_group": d.get("topic_group", ""),
+                        "chapter_id": d.get("chapter_id", ""),
+                        "md_path": d.get("path", ""),
+                        "bytes": int(d.get("bytes") or 0),
+                        "sort_order": i,
+                    }
+                    for i, d in enumerate(load_study_md_manifest())
+                ]
+                if md_rows:
+                    n_md = supabase_upsert(sb_url, sb_secret, "study_documents", md_rows, batch_size=50)
+            except Exception as exc:
+                print(f"[WARN] Could not sync study_documents: {exc}", file=sys.stderr)
+
             print(
                 f"[SUPABASE] Synced live DB: exam_patterns={n_ex}, study_chapters={n_ch}, "
-                f"flashcards={n_fc}, current_affairs={n_ca}, study_updates={n_su}, questions={n_q}"
+                f"flashcards={n_fc}, current_affairs={n_ca}, study_updates={n_su}, questions={n_q}, "
+                f"study_documents={n_md}"
             )
 
             if gemini_key:

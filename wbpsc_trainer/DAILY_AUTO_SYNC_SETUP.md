@@ -13,16 +13,27 @@ To let the daily crawler **push fresh updates directly into your Supabase databa
 | `SUPABASE_SECRET_KEY` | Yes (for live DB sync) | Supabase Dashboard → **Connect / Project Settings → API Keys → Secret Key (`sb_secret_...`)** |
 | `GEMINI_API_KEY` | Optional (for daily AI MCQs) | Google AI Studio (`aistudio.google.com`) → **Get API key** (free tier available) |
 
+**You do not need to run `supabase_schema_and_seed.sql` in the SQL Editor** (it is ~4MB and will fail). With the two Supabase secrets above, **`daily_web_crawler.py` upserts all content in batches** every time this workflow runs.
+
+To sync **now** without waiting for 08:00 IST: GitHub → **Actions** → *Daily WBPSC Current Affairs & Study Topics Update* → **Run workflow**.
+
+*(One-time only, if tables are missing: run `wbpsc_trainer/supabase_sql/00_schema_tables_only.sql` in SQL Editor — empty tables only. Skip if you already have `questions` / `current_affairs` populated.)*
+
 ### What Updates Automatically Every Day
+
+- **Reading library markdown** (`study_content/*.md`, `study_md_manifest.js`) via `build_study_md_manifest.py` — long notes stay in files; Supabase gets small `study_documents` rows via the same crawler step.
+- **Question bank, PYQs, solved papers, exam patterns, study chapters, flashcards** (batched upsert when secrets are set)
 - **Current Affairs** (`current_affairs.js` + `ca_archive/YYYY-MM.md` + Supabase `current_affairs`)
 - **Exam Dates, Syllabus/Pattern Alerts, PYQ Releases & Study Materials** (`exam_intel.js` + `study_updates.js` + `ca_archive/WBPSC_Daily_Intel_Report.md` + Supabase `study_updates`)
 - **Daily Practice MCQs** (`daily_ai_questions.js` + Supabase `questions`, whenever `GEMINI_API_KEY` is configured)
-- **Full SQL Seed Backup** (`wbpsc_trainer/supabase_schema_and_seed.sql`)
+- **SQL backup file** (`supabase_schema_and_seed.sql`) — generated for archival only, not for pasting into Supabase.
 
 ### Run Manually on Your Computer (Optional)
+Only if you want to test without GitHub Actions — same as the workflow:
+
 ```bash
 export SUPABASE_URL="https://ritmhfzclhymnrkblmfe.supabase.co"
 export SUPABASE_SECRET_KEY="sb_secret_..."
-# optional: export GEMINI_API_KEY="..."
+python3 wbpsc_trainer/build_study_md_manifest.py
 python3 wbpsc_trainer/daily_web_crawler.py
 ```

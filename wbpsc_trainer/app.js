@@ -30,6 +30,9 @@ let state = {
   fcIdx: 0,
   activeExam: "clerkship",
   materialsExam: "clerkship", // "ALL" or exam id
+  studyMdTopic: "ALL",
+  studyMdDocId: "",
+  studyMdLoading: false,
   activeChapter: "History",
   caFilter: "ALL",
   caMonth: "ALL",
@@ -120,7 +123,12 @@ function switchView(name) {
   document.getElementById(`view-${name}`).classList.add("active");
   document.getElementById(`nav-${name}`).classList.add("active");
   if (name === "home") updateDashboardStats();
-  if (name === "study") { renderExamPatterns(); renderStudyChapters(); renderStudyUpdates(); }
+  if (name === "study") {
+    renderExamPatterns();
+    renderStudyChapters();
+    renderStudyUpdates();
+    renderStudyMdLibrary();
+  }
   if (name === "ca") renderCAFeed();
   if (name === "history") renderHistory();
   if (name === "smart" && window.wbpscSmartLearning) window.wbpscSmartLearning.render();
@@ -846,10 +854,131 @@ document.querySelectorAll("#study-subtabs .pill").forEach(btn => {
     const tab = btn.dataset.study;
     document.getElementById("study-patterns-panel").classList.toggle("hidden", tab !== "patterns");
     document.getElementById("study-materials-panel").classList.toggle("hidden", tab !== "materials");
+    document.getElementById("study-mdlibrary-panel").classList.toggle("hidden", tab !== "mdlibrary");
     document.getElementById("study-updates-panel").classList.toggle("hidden", tab !== "updates");
     if (tab === "updates") renderStudyUpdates();
+    if (tab === "mdlibrary") renderStudyMdLibrary();
   });
 });
+
+function getStudyMdCatalog() {
+  return (window.WBPSC_STUDY_MD && window.WBPSC_STUDY_MD.documents) || [];
+}
+
+function openStudyMaterialsChapter(chapterId) {
+  if (!chapterId) return;
+  state.activeChapter = chapterId;
+  state.materialsExam = "ALL";
+  document.querySelectorAll("#study-subtabs .pill").forEach(p => {
+    p.classList.toggle("active", p.dataset.study === "materials");
+  });
+  document.getElementById("study-patterns-panel").classList.add("hidden");
+  document.getElementById("study-mdlibrary-panel").classList.add("hidden");
+  document.getElementById("study-updates-panel").classList.add("hidden");
+  document.getElementById("study-materials-panel").classList.remove("hidden");
+  renderStudyChapters();
+}
+
+async function loadStudyMdDoc(docId) {
+  const docs = getStudyMdCatalog();
+  const doc = docs.find(d => d.id === docId);
+  const viewer = document.getElementById("study-md-viewer");
+  if (!doc || !viewer) return;
+  state.studyMdDocId = docId;
+  state.studyMdLoading = true;
+  viewer.innerHTML = `<p class="muted">Loading note…</p>`;
+  try {
+    const res = await fetch(doc.path, { cache: "default" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const md = await res.text();
+    const html = typeof window.wbpscRenderMarkdown === "function"
+      ? window.wbpscRenderMarkdown(md)
+      : `<pre>${md.replace(/</g, "&lt;")}</pre>`;
+    const kb = doc.bytes ? `${(doc.bytes / 1024).toFixed(1)} KB` : "";
+    const chBtn = doc.chapter_id
+      ? `<button type="button" class="btn outline small" data-open-chapter="${doc.chapter_id}">Short ${doc.chapter_id} chapter in app →</button>`
+      : "";
+    viewer.innerHTML = `
+      <div class="review-header" style="margin-bottom:12px;">
+        <div>
+          <span class="badge">${doc.topic_group}</span>
+          ${kb ? `<span class="muted" style="margin-left:8px;font-size:0.82rem;">${kb} markdown</span>` : ""}
+        </div>
+        ${chBtn}
+      </div>
+      <div class="md-prose">${html}</div>`;
+    viewer.querySelectorAll("[data-open-chapter]").forEach(btn => {
+      btn.addEventListener("click", () => openStudyMaterialsChapter(btn.dataset.openChapter));
+    });
+    window.typesetMath(viewer);
+  } catch (err) {
+    viewer.innerHTML = `<p class="muted">Could not load this note (${doc.path}). Re-run <code>build_study_md_manifest.py</code> and refresh.</p>`;
+  } finally {
+    state.studyMdLoading = false;
+    document.querySelectorAll("#study-md-library-root [data-smd-id]").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.smdId === state.studyMdDocId);
+    });
+  }
+}
+
+function renderStudyMdLibrary() {
+  const root = document.getElementById("study-md-library-root");
+  if (!root) return;
+  const meta = window.WBPSC_STUDY_MD || {};
+  const docs = getStudyMdCatalog();
+  const synced = (meta.synced_at || "").slice(0, 10);
+
+  const topics = ["ALL", ...Array.from(new Set(docs.map(d => d.topic_group))).sort()];
+  const topicPills = topics.map(t =>
+    `<button type="button" class="pill ${state.studyMdTopic === t ? "active" : ""}" data-smd-topic="${t}">${t === "ALL" ? "All topics" : t}</button>`
+  ).join("");
+
+  const filtered = docs.filter(d => state.studyMdTopic === "ALL" || d.topic_group === state.studyMdTopic);
+  const listHtml = filtered.length
+    ? filtered.map(d => `
+        <button type="button" class="chapter-item ${state.studyMdDocId === d.id ? "active" : ""}" data-smd-id="${d.id}" style="text-align:left;width:100%;">
+          <strong>${d.title}</strong>
+          <span class="muted" style="display:block;font-size:0.78rem;margin-top:2px;">${d.topic_group}</span>
+        </button>`).join("")
+    : `<p class="muted">No markdown lessons yet. Run <code>python3 wbpsc_trainer/build_study_md_manifest.py</code>.</p>`;
+
+  root.innerHTML = `
+    <div class="card" style="margin-bottom:16px;">
+      <h3 style="margin:0 0 8px;">Reading library</h3>
+      <p class="muted" style="margin:0 0 10px;line-height:1.5;font-size:0.9rem;">
+        Long-form notes are stored as <strong>markdown files</strong> in this project (not heavy rows in Supabase).
+        Use <strong>Subject Materials</strong> for short bilingual summaries, then open full notes here. No PDF links are shown in the app.
+      </p>
+      <p class="muted" style="margin:0;font-size:0.82rem;">Manifest rebuilt: ${synced || "—"} · ${docs.length} documents</p>
+    </div>
+    <div class="filter-pills" style="margin-bottom:14px;">${topicPills}</div>
+    <div class="study-layout">
+      <aside class="card study-sidebar" style="max-height:70vh;overflow:auto;">
+        <h4 style="margin-top:0;">Documents</h4>
+        <div class="chapter-list">${listHtml}</div>
+      </aside>
+      <div id="study-md-viewer" class="card study-content md-prose-wrap">
+        ${state.studyMdDocId ? "" : `<p class="muted">Select a document from the list.</p>`}
+      </div>
+    </div>`;
+
+  root.querySelectorAll("[data-smd-topic]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.studyMdTopic = btn.dataset.smdTopic;
+      renderStudyMdLibrary();
+    });
+  });
+  root.querySelectorAll("[data-smd-id]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (!state.studyMdLoading) loadStudyMdDoc(btn.dataset.smdId);
+    });
+  });
+
+  if (state.studyMdDocId && !state.studyMdLoading) {
+    const viewer = document.getElementById("study-md-viewer");
+    if (viewer && !viewer.querySelector(".md-prose")) loadStudyMdDoc(state.studyMdDocId);
+  }
+}
 
 function renderStudyUpdates() {
   const list = document.getElementById("study-updates-list");
