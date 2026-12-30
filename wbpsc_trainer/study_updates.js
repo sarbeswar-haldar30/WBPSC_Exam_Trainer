@@ -3,6 +3,76 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "INTEL-7729D8D120",
+    "date": "2026-12-30",
+    "topicGroup": "Exam Dates & Notifications",
+    "title": "WBPSC Clerkship Result 2026, Part 1 Merit List PDF & Cut Off Marks",
+    "summary": "WBPSC Clerkship Result 2026, Part 1 Merit List PDF & Cut Off Marks Career Power"
+  },
+  {
+    "id": "INTEL-9D094E1FA1",
+    "date": "2026-12-30",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "title": "WBPSC Clerkship Answer Key Out: Object by January 1",
+    "summary": "WBPSC Clerkship Answer Key Out: Object by January 1 AglaSem News"
+  },
+  {
+    "id": "INTEL-FB75B19E86",
+    "date": "2026-12-30",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "GI Amendment Bill 2026 – Taking India’s Heritage to the Global Marketplace",
+    "summary": "GI Amendment Bill 2026 – Taking India’s Heritage to the Global Marketplace Vajiram & Ravi"
+  },
+  {
+    "id": "SU-2026-12-30-54019",
+    "date": "2026-12-30",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1 Official Key PDF",
+    "summary": "WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1 Official Key PDF Career Power"
+  },
+  {
+    "id": "SU-2026-12-30-29626",
+    "date": "2026-12-30",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF",
+    "summary": "WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF Adda247"
+  },
+  {
+    "id": "SU-2026-12-30-49914",
+    "date": "2026-12-30",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go",
+    "summary": "A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go Newslaundry"
+  },
+  {
+    "id": "INTEL-BB7ABF88D8",
+    "date": "2026-12-29",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Rajya Sabha clears Bill on protecting GI products against imitation",
+    "summary": "Rajya Sabha clears Bill on protecting GI products against imitation The Hindu"
+  },
+  {
+    "id": "INTEL-54C7238A2B",
+    "date": "2026-12-29",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "title": "WBPSC Clerkship Answer Key 2026 PDF | Official",
+    "summary": "WBPSC Clerkship Answer Key 2026 PDF | Official Kolom"
+  },
+  {
+    "id": "SU-2026-12-29-1253",
+    "date": "2026-12-29",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "WB PSC Clerkship Answer Key 2026 OUT at psc.wb.gov.in: Download Response Sheet PDF Link Active",
+    "summary": "WB PSC Clerkship Answer Key 2026 OUT at psc.wb.gov.in: Download Response Sheet PDF Link Active Jagran Josh"
+  },
+  {
+    "id": "SU-2026-12-29-74682",
+    "date": "2026-12-29",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law",
+    "summary": "2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law The Bar Bulletin"
+  },
+  {
     "id": "INTEL-137B317622",
     "date": "2026-12-28",
     "topicGroup": "WB Schemes & High-Yield GK",
@@ -437,11 +507,25 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam YouTube"
   },
   {
+    "id": "INTEL-6B711EA17A",
+    "date": "2024-04-12",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "title": "1000 ইতিহাস প্রশ্ন উত্তর PDF | History Questions and Answers in Bengali PDF",
+    "summary": "1000 ইতিহাস প্রশ্ন উত্তর PDF | History Questions and Answers in Bengali PDF Kolom"
+  },
+  {
     "id": "INTEL-5DFF1464D8",
     "date": "2023-12-17",
     "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
     "title": "WBCS Prelims Question Paper with Answer 2023 PDF",
     "summary": "WBCS Prelims Question Paper with Answer 2023 PDF Kolom"
+  },
+  {
+    "id": "INTEL-34698FC403",
+    "date": "2022-01-08",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "title": "Abgari Constable Main 2022 Solved Question Paper PDF | WBP Excise Constable",
+    "summary": "Abgari Constable Main 2022 Solved Question Paper PDF | WBP Excise Constable Kolom"
   },
   {
     "id": "INTEL-AE5E63725D",

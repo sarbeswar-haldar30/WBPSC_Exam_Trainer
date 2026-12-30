@@ -1,8 +1,56 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2026-12-30] (WBPSC Exams & Notifications) WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1 Official Key PDF
+
+WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1 Official Key PDF Career Power
+
+---
+
+## [2026-12-30] (WBPSC Exams & Notifications) WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF
+
+WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF Adda247
+
+---
+
+## [2026-12-30] (Polity, Economy & Science) A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go
+
+A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go Newslaundry
+
+---
+
+## [2026-12-29] (WBPSC Exams & Notifications) WB PSC Clerkship Answer Key 2026 OUT at psc.wb.gov.in: Download Response Sheet PDF Link Active
+
+WB PSC Clerkship Answer Key 2026 OUT at psc.wb.gov.in: Download Response Sheet PDF Link Active Jagran Josh
+
+---
+
+## [2026-12-29] (Polity, Economy & Science) 2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law
+
+2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law The Bar Bulletin
+
+---
+
+## [2026-12-28] (WB Schemes & High-Yield GK) Parliament approves 3 GST amendment bills
+
+Parliament approves 3 GST amendment bills The New Indian Express
+
+---
+
+## [2026-12-28] (WB Schemes & High-Yield GK) 3 Bills to amend laws on designs, trademarks, GIs introduced in Rajya Sabha
+
+3 Bills to amend laws on designs, trademarks, GIs introduced in Rajya Sabha Business Standard
+
+---
+
 ## [2026-12-28] (WBPSC Exams & Notifications) WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly
 
 WB PSC Clerkship Answer Key 2026 at psc.wb.gov.in: Download Response Sheet PDF Link Shortly Jagran Josh
+
+---
+
+## [2026-12-27] (WB Schemes & High-Yield GK) Bengal CM Suvendu Adhikari says government aims to pass Uniform Civil Code Bill by February 28
+
+Bengal CM Suvendu Adhikari says government aims to pass Uniform Civil Code Bill by February 28 Goa Chronicle
 
 ---
 
@@ -300,50 +348,14 @@ WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Card
 
 ---
 
+## [2026-12-10] (Previous Year Papers & Answer Keys) WBPSC Clerkship merit list 2026 released at psc.wb.gov.in, check result PDF and download steps
+
+WBPSC Clerkship merit list 2026 released at psc.wb.gov.in, check result PDF and download steps The Times of India
+
+---
+
 ## [2026-12-10] (Syllabus & Exam Pattern) WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks
 
 WBPSC Clerkship Result 2026 Out, Part 2 Merit List PDF & Cut Off Marks Career Power
-
----
-
-## [2026-12-09] (Previous Year Papers & Answer Keys) WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in
-
-WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in Jagran Josh
-
----
-
-## [2026-11-30] (Syllabus & Exam Pattern) WBPSC Exam Announcement for 247 IDO Vacancies: Check Details
-
-WBPSC Exam Announcement for 247 IDO Vacancies: Check Details Sakshi Education
-
----
-
-## [2026-11-30] (Syllabus & Exam Pattern) WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online
-
-WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online PW
-
----
-
-## [2026-11-30] (Previous Year Papers & Answer Keys) WBPSC Livestock Development Assistant Previous Year Question Papers, Download PDF
-
-WBPSC Livestock Development Assistant Previous Year Question Papers, Download PDF Adda247
-
----
-
-## [2026-11-30] (Previous Year Papers & Answer Keys) WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here
-
-WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here Jagran Josh
-
----
-
-## [2026-11-28] (Syllabus & Exam Pattern) WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December
-
-WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December Career Power
-
----
-
-## [2026-11-25] (Syllabus & Exam Pattern) Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam
-
-Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam YouTube
 
 ---

@@ -3,6 +3,193 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-30-32480",
+    "date": "2026-12-30",
+    "category": "West Bengal",
+    "title": "BJP eyes Bengal industrial revival with 2026 policy overhaul, puts Singur back in focus",
+    "title_bn": "",
+    "summary": "BJP eyes Bengal industrial revival with 2026 policy overhaul, puts Singur back in focus The New Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-1139",
+    "date": "2026-12-30",
+    "category": "West Bengal",
+    "title": "West Bengal to introduce 'One Class, One Teacher' system in primary schools from next session",
+    "title_bn": "",
+    "summary": "West Bengal to introduce 'One Class, One Teacher' system in primary schools from next session Deccan Herald",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-16683",
+    "date": "2026-12-30",
+    "category": "West Bengal",
+    "title": "JSW Group's Singur project: 510 landowners give consent for 150 acres, says West Bengal CM",
+    "title_bn": "",
+    "summary": "JSW Group's Singur project: 510 landowners give consent for 150 acres, says West Bengal CM ET Auto",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-92822",
+    "date": "2026-12-30",
+    "category": "National",
+    "title": "A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go",
+    "title_bn": "",
+    "summary": "A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go Newslaundry",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-74678",
+    "date": "2026-12-30",
+    "category": "National",
+    "title": "Tamil Nadu moves Supreme Court against Madras High Court order scrapping BC quota for Christian communities, converts",
+    "title_bn": "",
+    "summary": "Tamil Nadu moves Supreme Court against Madras High Court order scrapping BC quota for Christian communities, converts The Hindu",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-39369",
+    "date": "2026-12-30",
+    "category": "National",
+    "title": "Excessive-Looking Award No Ground To Modify Arbitral Award: Supreme Court",
+    "title_bn": "",
+    "summary": "Excessive-Looking Award No Ground To Modify Arbitral Award: Supreme Court Legal 500",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-20739",
+    "date": "2026-12-30",
+    "category": "International",
+    "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+    "title_bn": "",
+    "summary": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba The Hindu US isolated as UN security council members condemn attack on Cuba The Guardian US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders Al Jazeera Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful Just Security Cuba’s Military Was Once Feared. Now It Struggles Just to Get Fuel. The New York Times",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-2274",
+    "date": "2026-12-30",
+    "category": "International",
+    "title": "'Pahalgam crisis hit Beijing's India outreach': Pentagon flags China's backing of Pakistan",
+    "title_bn": "",
+    "summary": "'Pahalgam crisis hit Beijing's India outreach': Pentagon flags China's backing of Pakistan The Times of India China's Dam, Pak Support Soured Thaw In Ties With India: US Defence Report NDTV China sought to mend India ties but support for Pakistan during Op Sindoor hurt efforts: Pentagon Scroll.in Pentagon report says Arunachal is China’s ‘core interest’. Delhi-Beijing thaw means little ThePrint Pentagon Says China’s Military Skills Advance Amid Taiwan Fears Bloomberg.com",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-78762",
+    "date": "2026-12-30",
+    "category": "International",
+    "title": "Mallikarjun Kharge's 'Hinduism Doesn't Respect Women' Remark Triggers Row, BJP Slams",
+    "title_bn": "",
+    "summary": "Mallikarjun Kharge's 'Hinduism Doesn't Respect Women' Remark Triggers Row, BJP Slams NDTV 'Why do you heap such abuse on Hindu Sanatan?' Rijiju asks Kharge; 'Address caste discrimination,' LoP hits back The New Indian Express Opposition flags poor enforcement of tribal land and forest rights laws, displacement in RS Telegraph India Govt hits back after Kharge’s ‘BJP-RSS destroyed Adivasis’ jab as RS sees heated debate on tribal rights ThePrint Proud to be country's first Buddhist Union minister first tribal law minister Rijiju www.theweek.in",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-66548",
+    "date": "2026-12-30",
+    "category": "Awards & Sports",
+    "title": "Triumph, redemption and controversy: For Indian sports, 2026 was a heady mix",
+    "title_bn": "",
+    "summary": "Triumph, redemption and controversy: For Indian sports, 2026 was a heady mix Firstpost",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-94034",
+    "date": "2026-12-30",
+    "category": "Awards & Sports",
+    "title": "Chandigarh University Scripts History, Emerges Overall Champion at All India Inter-University Aquatics Championship 2026 with Record 34 Medals",
+    "title_bn": "",
+    "summary": "Chandigarh University Scripts History, Emerges Overall Champion at All India Inter-University Aquatics Championship 2026 with Record 34 Medals TheWire.in",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-41087",
+    "date": "2026-12-30",
+    "category": "Awards & Sports",
+    "title": "India's best architecture of 2026, including Sanjay Puri's award-winning Indore university",
+    "title_bn": "",
+    "summary": "India's best architecture of 2026, including Sanjay Puri's award-winning Indore university Architectural Digest India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-1690",
+    "date": "2026-12-30",
+    "category": "West Bengal",
+    "title": "দুর্গাপুজো থেকে ভাইফোঁটা পর্যন্ত টানা ছুটি, ২০২৭ সালে প্রাথমিক স্কুলে মোট ৭০ দিন বন্ধ",
+    "title_bn": "দুর্গাপুজো থেকে ভাইফোঁটা পর্যন্ত টানা ছুটি, ২০২৭ সালে প্রাথমিক স্কুলে মোট ৭০ দিন বন্ধ",
+    "summary": "দুর্গাপুজো থেকে ভাইফোঁটা পর্যন্ত টানা ছুটি, ২০২৭ সালে প্রাথমিক স্কুলে মোট ৭০ দিন বন্ধ Puber Kalom",
+    "summary_bn": "দুর্গাপুজো থেকে ভাইফোঁটা পর্যন্ত টানা ছুটি, ২০২৭ সালে প্রাথমিক স্কুলে মোট ৭০ দিন বন্ধ Puber Kalom",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-21470",
+    "date": "2026-12-30",
+    "category": "National",
+    "title": "India-Bangladesh Relations : আশা করি নিয়ন্ত্রণে রাখবে..., হাসিনাকে নিয়ে টানাপোড়েনের আবহে বাংলাদেশকে",
+    "title_bn": "India-Bangladesh Relations : আশা করি নিয়ন্ত্রণে রাখবে..., হাসিনাকে নিয়ে টানাপোড়েনের আবহে বাংলাদেশকে",
+    "summary": "India-Bangladesh Relations : আশা করি নিয়ন্ত্রণে রাখবে..., হাসিনাকে নিয়ে টানাপোড়েনের আবহে বাংলাদেশকে ABP Ananda",
+    "summary_bn": "India-Bangladesh Relations : আশা করি নিয়ন্ত্রণে রাখবে..., হাসিনাকে নিয়ে টানাপোড়েনের আবহে বাংলাদেশকে ABP Ananda",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-93968",
+    "date": "2026-12-30",
+    "category": "National",
+    "title": "ডেভিকে ফেরাতে কোর্টে ধাক্কা, তবু চেষ্টায় দিল্লি",
+    "title_bn": "ডেভিকে ফেরাতে কোর্টে ধাক্কা, তবু চেষ্টায় দিল্লি",
+    "summary": "ডেভিকে ফেরাতে কোর্টে ধাক্কা, তবু চেষ্টায় দিল্লি Anandabazar Patrika",
+    "summary_bn": "ডেভিকে ফেরাতে কোর্টে ধাক্কা, তবু চেষ্টায় দিল্লি Anandabazar Patrika",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-88640",
+    "date": "2026-12-29",
+    "category": "West Bengal",
+    "title": "রুবেলের মৃত্যুর সিবিআই তদন্তের আবেদন, পশ্চিমবঙ্গের সব পুলিশি ‘এনকাউন্টারের’ বিচারবিভাগীয় তদন্তেরও আর্জি সুপ্রিম কোর্টে",
+    "title_bn": "রুবেলের মৃত্যুর সিবিআই তদন্তের আবেদন, পশ্চিমবঙ্গের সব পুলিশি ‘এনকাউন্টারের’ বিচারবিভাগীয় তদন্তেরও আর্জি সুপ্রিম কোর্টে",
+    "summary": "রুবেলের মৃত্যুর সিবিআই তদন্তের আবেদন, পশ্চিমবঙ্গের সব পুলিশি ‘এনকাউন্টারের’ বিচারবিভাগীয় তদন্তেরও আর্জি সুপ্রিম কোর্টে Anandabazar Patrika",
+    "summary_bn": "রুবেলের মৃত্যুর সিবিআই তদন্তের আবেদন, পশ্চিমবঙ্গের সব পুলিশি ‘এনকাউন্টারের’ বিচারবিভাগীয় তদন্তেরও আর্জি সুপ্রিম কোর্টে Anandabazar Patrika",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-42674",
+    "date": "2026-12-29",
+    "category": "National",
+    "title": "চিনের বাজারে রফতানির বাধা কাটাতে বেজিংয়ের সঙ্গে আলোচনায় ভারত সরকার",
+    "title_bn": "চিনের বাজারে রফতানির বাধা কাটাতে বেজিংয়ের সঙ্গে আলোচনায় ভারত সরকার",
+    "summary": "চিনের বাজারে রফতানির বাধা কাটাতে বেজিংয়ের সঙ্গে আলোচনায় ভারত সরকার Aaro Ananda",
+    "summary_bn": "চিনের বাজারে রফতানির বাধা কাটাতে বেজিংয়ের সঙ্গে আলোচনায় ভারত সরকার Aaro Ananda",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-29-1159",
     "date": "2026-12-29",
     "category": "West Bengal",

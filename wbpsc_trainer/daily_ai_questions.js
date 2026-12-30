@@ -3,6 +3,121 @@
 
 window.WBPSC_DAILY_AI_QS = [
   {
+    "id": "AI-2026-12-30-DBFAF6E08B",
+    "subject": "Current_Affairs",
+    "q": "[Daily Update 2026-12-30] The Geographical Indications of Goods (Registration and Protection) Act in India was originally enacted by Parliament in which year?",
+    "q_bn": "ভারতের সংসদে কোন সালে মূল 'ভৌগোলিক নির্দেশক পণ্য (নিবন্ধন ও সুরক্ষা) আইন' প্রণয়ন করা হয়েছিল?",
+    "options": [
+      "1999",
+      "2001",
+      "2003",
+      "1995"
+    ],
+    "options_bn": [
+      "1999",
+      "2001",
+      "2003",
+      "1995"
+    ],
+    "ans": 0,
+    "exp": "The Geographical Indications of Goods (Registration and Protection) Act was enacted in 1999 and came into force in September 2003.",
+    "exp_bn": "ভৌগোলিক নির্দেশক পণ্য (নিবন্ধন ও সুরক্ষা) আইনটি ১৯৯৯ সালে সংসদে পাস হয় এবং ২০০৩ সালের সেপ্টেম্বর মাসে কার্যকর হয়।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-30-0D49AFB169",
+    "subject": "WB_GK",
+    "q": "[Daily Update 2026-12-30] Which product from West Bengal became the very first product in India to receive a Geographical Indication (GI) tag in 2004?",
+    "q_bn": "পশ্চিমবঙ্গের কোন পণ্যটি ২০০৪ সালে ভারতের প্রথম পণ্য হিসেবে ভৌগোলিক নির্দেশক (GI) স্বীকৃতি লাভ করে?",
+    "options": [
+      "Darjeeling Tea",
+      "Nakshi Kantha",
+      "Joynagar Moa",
+      "Tulaipanji Rice"
+    ],
+    "options_bn": [
+      "দার্জিলিং চা",
+      "নকশী কাঁথা",
+      "জয়নগরের মোয়া",
+      "তুলাইপাঞ্জি চাল"
+    ],
+    "ans": 0,
+    "exp": "Darjeeling Tea was the first Indian product to be granted a GI tag in 2004-05.",
+    "exp_bn": "দার্জিলিং চা ছিল ভারতের প্রথম পণ্য যা ২০০৪-০৫ সালে জিআই (GI) ট্যাগ প্রাপ্ত করে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-30-A37C4ABCB8",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-30] Under which Article of the Constitution of India are Public Service Commissions for the Union and for the States (like WBPSC) established?",
+    "q_bn": "ভারতীয় সংবিধানের কোন অনুচ্ছেদের অধীনে কেন্দ্র এবং রাজ্যগুলির জন্য পাবলিক সার্ভিস কমিশন (যেমন WBPSC) গঠিত হয়?",
+    "options": [
+      "Article 312",
+      "Article 315",
+      "Article 324",
+      "Article 338"
+    ],
+    "options_bn": [
+      "ধারা ৩১২",
+      "ধারা ৩১৫",
+      "ধারা ৩২৪",
+      "ধারা ৩৩৮"
+    ],
+    "ans": 1,
+    "exp": "Article 315 of the Indian Constitution provides for the establishment of a Public Service Commission for the Union and for each State.",
+    "exp_bn": "ভারতীয় সংবিধানের ৩১৫ নম্বর ধারায় কেন্দ্র এবং প্রতিটি অঙ্গরাজ্যের জন্য পাবলিক সার্ভিস কমিশন গঠনের বিধান রয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-30-B4A7B69DF6",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-30] Under the Seventh Schedule of the Indian Constitution, 'Duties of excise on alcoholic liquors for human consumption' is placed in which list?",
+    "q_bn": "ভারতীয় সংবিধানের সপ্তম তফসিল অনুসারে, 'মানুষের ব্যবহারের উপযোগী অ্যালকোহলযুক্ত পানীয়ের উপর আবগারি শুল্ক' কোন তালিকার অন্তর্ভুক্ত?",
+    "options": [
+      "Union List",
+      "State List",
+      "Concurrent List",
+      "Residuary Powers"
+    ],
+    "options_bn": [
+      "কেন্দ্রীয় তালিকা",
+      "রাজ্য তালিকা",
+      "যৌথ তালিকা",
+      "অবশিষ্ট ক্ষমতা"
+    ],
+    "ans": 1,
+    "exp": "Duties of excise on alcoholic liquors for human consumption fall under Entry 51 of the State List (List II).",
+    "exp_bn": "মানুষের ব্যবহারের জন্য অ্যালকোহলযুক্ত মদের উপর আবগারি শুল্ক রাজ্য তালিকার (তালিকা ২) ৫১ নম্বর ভুক্তির অন্তর্ভুক্ত।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-30-EBFAD73F22",
+    "subject": "WB_GK",
+    "q": "[Daily Update 2026-12-30] Which famous traditional sweet originating from the South 24 Parganas district of West Bengal received the GI tag in 2014?",
+    "q_bn": "পশ্চিমবঙ্গের দক্ষিণ ২৪ পরগনা জেলার কোন বিখ্যাত ঐতিহ্যবাহী মিষ্টি ২০১৪ সালে জিআই (GI) স্বীকৃতি পায়?",
+    "options": [
+      "Mihidana",
+      "Sitabhog",
+      "Joynagar Moa",
+      "Sarpuria"
+    ],
+    "options_bn": [
+      "মিহিদানা",
+      "সীতাভোগ",
+      "জয়নগরের মোয়া",
+      "সরপুরিয়া"
+    ],
+    "ans": 2,
+    "exp": "Joynagar Moa, made from Kanakchur paddy's khoi and Nolen Gur, received its GI status in 2014.",
+    "exp_bn": "কনকচূড় ধানের খই ও নলেন গুড় দিয়ে তৈরি জয়নগরের মোয়া ২০১৪ সালে ভৌগোলিক নির্দেশক (GI) স্বীকৃতি পায়।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
     "id": "AI-2026-12-29-4AB04F266C",
     "subject": "Polity",
     "q": "[Daily Update 2026-12-29] Under which Article of the Constitution of India is the provision for a Uniform Civil Code (UCC) mentioned?",

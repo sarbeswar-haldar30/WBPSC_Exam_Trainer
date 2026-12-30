@@ -3,6 +3,102 @@
 
 window.WBPSC_EXAM_INTEL = [
   {
+    "id": "INTEL-7729D8D120",
+    "date": "2026-12-30",
+    "category": "exam_date",
+    "topicGroup": "Exam Dates & Notifications",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship Result 2026, Part 1 Merit List PDF & Cut Off Marks",
+    "summary": "WBPSC Clerkship Result 2026, Part 1 Merit List PDF & Cut Off Marks Career Power",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KTGFNZGFRMFZRTDNpeldSODlNRVF3TkZCajFwb0JVOVQ3TDQ0Nnl4TFZvZ1A5blIzZE5Ga0tHOVlGRUk5X0N6SXh3a2dNSVlaQ2xBRXNoSzBmVnVIbjVVUU1DQS0?oc=5"
+  },
+  {
+    "id": "INTEL-675BEABA9F",
+    "date": "2026-12-30",
+    "category": "pyq_paper",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1 Official Key PDF",
+    "summary": "WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1 Official Key PDF Career Power",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlbS1wa3dWcDUzbEJkSUg4Z1YtdjJxMVFENVR0M0pMMEc2Rml1LTBObGpLcVdnaXhSUlE2dm1NX3Zpc2VsM0ZoY0lRaWZHNWdDdzVEQ0FZWUY2b1VXVHZISXVNRlh0anJkMDIxVkgzcE4?oc=5"
+  },
+  {
+    "id": "INTEL-049AEFDADF",
+    "date": "2026-12-30",
+    "category": "pyq_paper",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF",
+    "summary": "WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF Adda247",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01NjVPQnFEd25GNl8zQzR1ajVwUlZtWjNwNml0Y3lFM2plbWZCRnJsUWVTcmRlcDdUeDBvWk1remx4UXhzcldKVHd0dUMxOHNtdWFhbWNIejllVjNYYV9tUUppamwwQkVMUXdPdEpucHJqUnQzdnBHelA3R3B6ZXc?oc=5"
+  },
+  {
+    "id": "INTEL-9D094E1FA1",
+    "date": "2026-12-30",
+    "category": "pyq_paper",
+    "topicGroup": "Previous Year Papers & Answer Keys",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship Answer Key Out: Object by January 1",
+    "summary": "WBPSC Clerkship Answer Key Out: Object by January 1 AglaSem News",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajhMTVpTR25rb0dQbEkycXVGNnlJV1Q3SEZTcE9IV3RIUFBrSjhtdW9FUE1mMVdINzVkODlPOUpobnBvM1NvWUI1djVXaDdReEJURUExMWppZHRoRW1Lb1ZZcjNaNUw4ek01TENTSkVoRTZfQmNQUll0OGgtR3ozYjNMMA?oc=5"
+  },
+  {
+    "id": "INTEL-FB75B19E86",
+    "date": "2026-12-30",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "GI Amendment Bill 2026 – Taking India’s Heritage to the Global Marketplace",
+    "summary": "GI Amendment Bill 2026 – Taking India’s Heritage to the Global Marketplace Vajiram & Ravi",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzlSdFdpa09BVENEZGVNV1l6d0lrMFJmRFJVZHBTbC00dG1ScEszWjNpbVZsRlZCdU81WUh0TkRCamgwMG1BU3RwR20wQ0VHbDJIQWtkUXlIOHI3WTg2VVpJZjM4dFJSbXFfU3ZEMzhyTXdGRkhNdmN6MmNEMVEyVWNGWk1XbXdtTTVLUU5ybWRoYUROZzRfc1d6YTRHcElGZ3NOakI3TEl6a1NQTjZ6UWZZTjZXZw?oc=5"
+  },
+  {
+    "id": "INTEL-DB5B030E0C",
+    "date": "2026-12-29",
+    "category": "exam_date",
+    "topicGroup": "Exam Dates & Notifications",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WB PSC Clerkship Answer Key 2026 OUT at psc.wb.gov.in: Download Response Sheet PDF Link Active",
+    "summary": "WB PSC Clerkship Answer Key 2026 OUT at psc.wb.gov.in: Download Response Sheet PDF Link Active Jagran Josh",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORkc2Ukx5YW0xV000UkQ1TGVadFIzVU0zcVBSUGdaVDhabXZ5ZWg0TWFSRkFpMDQ0UEJHUlRXYkdfMWNIeEJTalFpUS1UbzdYQUR5UTg3OEhLdHBKdnEzV1ZZUWEzdlhOOXVfMmFsbnRiVEY0ckJDUk5sNzFvTUkyc0ZJQjFndy1WWVhUU09nZVEzU0Q0NHZqZ2gzZldZWkQ4T0VnWnhaemstQm1FVHhWWWw3eUVxcEp6U0c4TVE0aUZIeE81THZJ0gHOAUFVX3lxTE9TR1FyT09QeTJ4WnotSTRVWFg5aGFTOWRJam1BVi1mQkdzbi1XOUpQVjk3d2N0cERrVTJZZXBHaG9KSS0wNGUwZG9WeGNUMFV5TXEwU3h2RVY5SldjTFdDcEc4c0xnNndTZG1XdVczY2llTGxzcEdGa3RkaGkwMUxPUG9MWGs5RGV0Qmt2SG9pRGZJN0pGVzNDVTJQa2hxdC13cjhjRTFGNkJwaWZVeXVNOVhrMnFlYnJqSUMwU2JGZ1BucEwtcFZOX0Njd3RR?oc=5"
+  },
+  {
+    "id": "INTEL-BB7ABF88D8",
+    "date": "2026-12-29",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Rajya Sabha clears Bill on protecting GI products against imitation",
+    "summary": "Rajya Sabha clears Bill on protecting GI products against imitation The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUzBuR1ZJZWs4ZVdCTmJyVmFqVjRIdzNWeHprQWNvUWVtM3VtaUFCMS00N1had3NNR0FXZW56UlF1cUFLNzUyeWdFNEtLdl9zajFCUktxWHg2bTktdlUwM3VVM1cxMnFSZ1RISHkzOHlfYlE3RFA4TjA0d2szY1RGeXhiNlVzY0FqcVAtSUpvM0EzeFdnTlF2b1hSN1drMGVScXpBVlJfUTIzUTVlOFk1UDdFUkVPTmZ5cmtJZmZfNUtLOFUw0gHLAUFVX3lxTFBIRXI2VVhDLXF5REZwMHEtbFctZWttZmI0WURBbGVGdTJ2V3dMV0FrWXhsR1c2UDAzSk5vSXZ2czZfUjlOUW9DX3N5N0syaUg0WXMwS2V1VFZHcC1ySGp0OEItcGxGUDVwOEdRXzk0c25VNElOa1ZfM3BwYkhHUGM5Q0ZPbWcwQnZXTDdSZHFHbENDYVlNazlEbWxIRGs2VXdnNi1ROEZ4VlNENXY1SWNtclpXblFCNDdhRDFFVHZ3NFpNSmItLU9kM0VB?oc=5"
+  },
+  {
+    "id": "INTEL-54C7238A2B",
+    "date": "2026-12-29",
+    "category": "kolom_source",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship Answer Key 2026 PDF | Official",
+    "summary": "WBPSC Clerkship Answer Key 2026 PDF | Official Kolom",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wd09tMDdOQVYtcUpiVjljQkd5a0QwaFpGRW54U0hhRm9fZnd3N0dTNlh5dnE5Q0dIUWRFRU1DQWx0V20xa1YxdTBnSkoyWWlrdTdiMmFPa1pDV2Y1dDJhQ0UxbkRxem5SQ2YydGEwTVJaZk1NTDk4bg?oc=5"
+  },
+  {
     "id": "INTEL-137B317622",
     "date": "2026-12-28",
     "category": "topic_deep_dive",
@@ -483,6 +579,18 @@ window.WBPSC_EXAM_INTEL = [
     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41Y2JzSVJrSmJKR1ZCSzdDcExrRXh0Wk5remNuWXJhelF0eGRxUHdmVkNXMzJQUkNfYkRDRjJuRmREdw?oc=5"
   },
   {
+    "id": "INTEL-6B711EA17A",
+    "date": "2024-04-12",
+    "category": "kolom_source",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "exams": [
+      "general"
+    ],
+    "title": "1000 ইতিহাস প্রশ্ন উত্তর PDF | History Questions and Answers in Bengali PDF",
+    "summary": "1000 ইতিহাস প্রশ্ন উত্তর PDF | History Questions and Answers in Bengali PDF Kolom",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb05lZkNfOXlXSHRMcXVvb2xYYkkzNmRaMEhlTGltYmdmY0dJUmxoRFFkZ1NsUXJpdW1LZnVZN3QxZ3B4SHZXWGlzVUNLQThXbWE1MUQ0clZPM0k2RlJSMk0yUWxwb3UxZnZrQklQV21fZWlaQXE3Tm9kWEhFRi1McDdLZ1B5UWJJQnUw?oc=5"
+  },
+  {
     "id": "INTEL-5DFF1464D8",
     "date": "2023-12-17",
     "category": "kolom_source",
@@ -493,6 +601,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "WBCS Prelims Question Paper with Answer 2023 PDF",
     "summary": "WBCS Prelims Question Paper with Answer 2023 PDF Kolom",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03QWpKVEc2NXZETDJkOGVKYVVvRzc1dlctcVpXLTFWUTJLTDExQzE0YXhjYWNqWV9fSXZneXJvMDdPaFlVUVFhZjZHQkp6ZEZfRHNJalJzcVpIQzg5aEhxTEVsWTNySjJFeTY5WE1aa0VGdG5SQWNmT0FmeVRpZw?oc=5"
+  },
+  {
+    "id": "INTEL-34698FC403",
+    "date": "2022-01-08",
+    "category": "kolom_source",
+    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
+    "exams": [
+      "general"
+    ],
+    "title": "Abgari Constable Main 2022 Solved Question Paper PDF | WBP Excise Constable",
+    "summary": "Abgari Constable Main 2022 Solved Question Paper PDF | WBP Excise Constable Kolom",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTkJGXzJJTS13VzgwNUU5dFRhV0xqbWpoMzZLVXlrN1hic1pMMGNqZTRxN2w1QUwwNHVZUFNST3g4WHpHdHkwaDREUlZkaDU1aDdvOGlfZG9meURWMG44X21ZaWVWaDNMb2RJRGRBV0tSeC1sWkE?oc=5"
   },
   {
     "id": "INTEL-AE5E63725D",
