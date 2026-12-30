@@ -686,6 +686,17 @@ def main():
                 ]
                 if md_rows:
                     n_md = supabase_upsert(sb_url, sb_secret, "study_documents", md_rows, batch_size=50)
+            except urllib.error.HTTPError as exc:
+                if exc.code == 404:
+                    print(
+                        "[WARN] study_documents table not in Supabase (HTTP 404). "
+                        "Run once in SQL Editor: wbpsc_trainer/supabase_sql/01_study_documents_only.sql "
+                        "— or add GitHub secret SUPABASE_DB_URL and enable ensure_supabase_study_documents.sh in workflow.",
+                        file=sys.stderr,
+                    )
+                else:
+                    err_body = exc.read().decode("utf-8", errors="ignore")[:200]
+                    print(f"[WARN] Could not sync study_documents: HTTP {exc.code} {err_body}", file=sys.stderr)
             except Exception as exc:
                 print(f"[WARN] Could not sync study_documents: {exc}", file=sys.stderr)
 

@@ -21,6 +21,11 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Ensure study_documents table (optional)
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: bash wbpsc_trainer/ensure_supabase_study_documents.sh
+
       - name: Run Current Affairs, Study Topics & Web Intelligence Crawler
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}

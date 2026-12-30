@@ -17,7 +17,7 @@ To let the daily crawler **push fresh updates directly into your Supabase databa
 
 To sync **now** without waiting for 08:00 IST: GitHub → **Actions** → *Daily WBPSC Current Affairs & Study Topics Update* → **Run workflow**.
 
-*(One-time only, if tables are missing: run `wbpsc_trainer/supabase_sql/00_schema_tables_only.sql` in SQL Editor — empty tables only. Skip if you already have `questions` / `current_affairs` populated.)*
+*(One-time, if crawler logs `study_documents` **HTTP 404**: run `wbpsc_trainer/supabase_sql/01_study_documents_only.sql` in SQL Editor (~12 KB). Optional: add GitHub secret **`SUPABASE_DB_URL`** — Postgres URI from Supabase → **Connect** — and the workflow will apply that file automatically.)*
 
 ### What Updates Automatically Every Day
 
