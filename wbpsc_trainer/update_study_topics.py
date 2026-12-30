@@ -49,10 +49,10 @@ def clean_text(raw):
 
 
 def fetch_topic_items(topic_group, url, limit=4):
+    from rss_fetch_utils import fetch_bytes
+
     items = []
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (WBPSC-Study-Updater)"})
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        xml_data = resp.read()
+    xml_data = fetch_bytes(url, timeout=20)
     root = ET.fromstring(xml_data)
     for item in root.findall(".//item")[:limit]:
         title = clean_text(item.findtext("title"))

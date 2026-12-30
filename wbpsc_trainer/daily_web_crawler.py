@@ -71,16 +71,6 @@ SEARCH_FEEDS = [
         "WB Schemes & High-Yield GK",
         "https://news.google.com/rss/search?q=(%22West+Bengal%22+scheme+OR+GI+tag+OR+budget+OR+bill)+OR+(India+ISRO+OR+RBI+OR+%22Supreme+Court%22+OR+Amendment)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
     ),
-    (
-        "kolom_source",
-        "Kolom.in WBPSC Updates & Practice Sets",
-        "https://news.google.com/rss/search?q=(site:kolom.in+OR+site:kalikolom.com+OR+site:koloms.in)+WBPSC+OR+WBCS+OR+Clerkship+OR+%22Food+SI%22+OR+Miscellaneous+OR+IDO&hl=en-IN&gl=IN&ceid=IN:en",
-    ),
-    (
-        "rgm_source",
-        "RGM Education WBPSC Classes & Updates",
-        "https://news.google.com/rss/search?q=%22RGM+Education%22+(WBPSC+OR+WBCS+OR+Clerkship+OR+%22Food+SI%22+OR+Miscellaneous+OR+IDO+OR+English)&hl=en-IN&gl=IN&ceid=IN:en",
-    ),
 ]
 
 
@@ -131,13 +121,10 @@ def save_js_json(path, header_comment, var_name, payload):
 
 
 def fetch_feed(category, topic_label, url, limit=5):
+    from rss_fetch_utils import fetch_bytes
+
     items = []
-    req = urllib.request.Request(
-        url,
-        headers={"User-Agent": "Mozilla/5.0 (compatible; WBPSC-Daily-Intel/1.0)"},
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        xml_data = resp.read()
+    xml_data = fetch_bytes(url, timeout=25)
     root = ET.fromstring(xml_data)
     for item in root.findall(".//item")[:limit]:
         raw_title = clean_text(item.findtext("title"))
@@ -515,6 +502,11 @@ def export_markdown_report(intel_items, ai_qs):
 
 
 def main():
+    import time
+
+    # Cool down after update_daily_ca / update_study_topics (same workflow, many RSS hits).
+    time.sleep(6)
+
     existing_intel = load_js_json(EXAM_INTEL_JS, "WBPSC_EXAM_INTEL", [])
     seen_ids = {e.get("id") for e in existing_intel if e.get("id")}
     seen_titles = {re.sub(r"\W+", "", (e.get("title") or "").lower()) for e in existing_intel}

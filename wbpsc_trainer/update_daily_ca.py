@@ -63,10 +63,10 @@ def fetch_rss_items(category, url, limit=4, is_bengali=False):
     items = []
     # Normalize category label (e.g. "West Bengal (BN)" -> "West Bengal")
     clean_cat = re.sub(r"\s*\(BN\)\s*$", "", category).strip()
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (WBPSC-Trainer)"})
     try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            xml_data = resp.read()
+        from rss_fetch_utils import fetch_bytes
+
+        xml_data = fetch_bytes(url, timeout=20)
         root = ET.fromstring(xml_data)
     except urllib.error.HTTPError as exc:
         raise RuntimeError(f"HTTP {exc.code} fetching {category}: {exc.reason}")
