@@ -3,6 +3,171 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2026-12-31-18105",
+    "date": "2026-12-31",
+    "category": "West Bengal",
+    "title": "West Bengal CM orders uniform eligibility checks for PMAY beneficiaries",
+    "title_bn": "",
+    "summary": "West Bengal CM orders uniform eligibility checks for PMAY beneficiaries ET Realty",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-95862",
+    "date": "2026-12-31",
+    "category": "West Bengal",
+    "title": "Real estate players in West Bengal see immense growth potential in 2027",
+    "title_bn": "",
+    "summary": "Real estate players in West Bengal see immense growth potential in 2027 BusinessLine",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-90919",
+    "date": "2026-12-31",
+    "category": "National",
+    "title": "Who Is Justice Satish Chandra Sharma? Former Supreme Court Judge Appointed to Head Delimitation Commission",
+    "title_bn": "",
+    "summary": "Who Is Justice Satish Chandra Sharma? Former Supreme Court Judge Appointed to Head Delimitation Commission Open Magazine",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-89778",
+    "date": "2026-12-31",
+    "category": "National",
+    "title": "Justice Satish Chandra Sharma: The former Supreme Court judge to head Delimitation Commission in India",
+    "title_bn": "",
+    "summary": "Justice Satish Chandra Sharma: The former Supreme Court judge to head Delimitation Commission in India Firstpost",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-55593",
+    "date": "2026-12-31",
+    "category": "National",
+    "title": "When the Promise of Justice Found an Echo in the Courtroom",
+    "title_bn": "",
+    "summary": "When the Promise of Justice Found an Echo in the Courtroom LawBeat",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-40654",
+    "date": "2026-12-31",
+    "category": "International",
+    "title": "Jammu and Kashmir avalanche LIVE: Over 60 missing as massive avalanche strikes Gurez area",
+    "title_bn": "",
+    "summary": "Jammu and Kashmir avalanche LIVE: Over 60 missing as massive avalanche strikes Gurez area The Hindu 60 Feared Dead As Massive Avalanche Buries Village In J&K's Gurez NDTV Locals want to volunteer for Gurez rescue but no transportation Rediff.com Massive avalanche strikes Gurez area of Bandipora district in Jammu and Kashmir: Officials Telegraph India Nearly 60 people feared trapped under snow as another avalanche hits Kashmir The Indian Express",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-84985",
+    "date": "2026-12-31",
+    "category": "International",
+    "title": "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
+    "title_bn": "",
+    "summary": "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights The Hindu Harassment, Assault: Roommate On Why He Killed JNU Student With Dumbbell NDTV 'Harassed' roommate held for killing JNU BTech student with dumbbells Rediff.com JNU student Ravi Teja's murder: 'I spent so much on him, yet he mentally harassed and assaulted me', accused tells police The Times of India Third-year BTech student from Andhra found dead at JNU hostel, Delhi Police probe murder Telegraph India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-10909",
+    "date": "2026-12-31",
+    "category": "Awards & Sports",
+    "title": "Air India launches dedicated event logistics service for sports and entertainment industry",
+    "title_bn": "",
+    "summary": "Air India launches dedicated event logistics service for sports and entertainment industry The Economic Times",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-68562",
+    "date": "2026-12-31",
+    "category": "Awards & Sports",
+    "title": "Australia coach urges Steve Smith to play on amid retirement rumours, says Nathan Lyon 'in plans' for India Test tour",
+    "title_bn": "",
+    "summary": "Australia coach urges Steve Smith to play on amid retirement rumours, says Nathan Lyon 'in plans' for India Test tour Sky Sports",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-54437",
+    "date": "2026-12-31",
+    "category": "Awards & Sports",
+    "title": "World Test Championship (2025-2027) Points table",
+    "title_bn": "",
+    "summary": "World Test Championship (2025-2027) Points table Cricbuzz",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-64214",
+    "date": "2026-12-31",
+    "category": "West Bengal",
+    "title": "গল্ফ গ্রিনের সেন্ট্রাল পার্কে শুরু হচ্ছে ১৪তম ‘কারিগর হাট’ #KarigarHaat #Kolkata #Handicrafts #FolkArt [Karigar Haat 2026, Kolkata handicraft fair, 14th Karigar Haat]",
+    "title_bn": "গল্ফ গ্রিনের সেন্ট্রাল পার্কে শুরু হচ্ছে ১৪তম ‘কারিগর হাট’ #KarigarHaat #Kolkata #Handicrafts #FolkArt [Karigar Haat 2026, Kolkata handicraft fair, 14th Karigar Haat]",
+    "summary": "গল্ফ গ্রিনের সেন্ট্রাল পার্কে শুরু হচ্ছে ১৪তম ‘কারিগর হাট’ #KarigarHaat #Kolkata #Handicrafts #FolkArt [Karigar Haat 2026, Kolkata handicraft fair, 14th Karigar Haat] Facebook",
+    "summary_bn": "গল্ফ গ্রিনের সেন্ট্রাল পার্কে শুরু হচ্ছে ১৪তম ‘কারিগর হাট’ #KarigarHaat #Kolkata #Handicrafts #FolkArt [Karigar Haat 2026, Kolkata handicraft fair, 14th Karigar Haat] Facebook",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-31-93746",
+    "date": "2026-12-31",
+    "category": "National",
+    "title": "ভারত-বাংলাদেশ বিবাদে নাক গলাল ইসলামাবাদ",
+    "title_bn": "ভারত-বাংলাদেশ বিবাদে নাক গলাল ইসলামাবাদ",
+    "summary": "ভারত-বাংলাদেশ বিবাদে নাক গলাল ইসলামাবাদ TheWall",
+    "summary_bn": "ভারত-বাংলাদেশ বিবাদে নাক গলাল ইসলামাবাদ TheWall",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-7289",
+    "date": "2026-12-30",
+    "category": "West Bengal",
+    "title": "Durga Puja celebrated as ‘puja of change’, govt assisting 58,000 organisers”, says Dilip Ghosh",
+    "title_bn": "",
+    "summary": "Durga Puja celebrated as ‘puja of change’, govt assisting 58,000 organisers”, says Dilip Ghosh DD News",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-78153",
+    "date": "2026-12-30",
+    "category": "International",
+    "title": "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission",
+    "title_bn": "",
+    "summary": "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission Live Law Delimitation Commission: Rahul Gandhi says ‘Modi, Shah already have report ready’; questions Justice Sharma’s appointment The Hindu Former Supreme Court Justice Satish Chandra Sharma appointed Chairperson of Delimitation Commission Bar and Bench Delimitation panel faces task of redrawing constituencies, resolving seat arithmetic ahead of 2029 polls ThePrint Serving CEC on delimitation panel has been norm since Independence: Govt sources ET Government",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-30-60001",
+    "date": "2026-12-30",
+    "category": "West Bengal",
+    "title": "Look Back 2026: মাসে ৩ হাজার টাকা দিচ্ছে সরকার, পশ্চিমবঙ্গে বিজেপি ক্ষমতায় আসার পর চালু",
+    "title_bn": "Look Back 2026: মাসে ৩ হাজার টাকা দিচ্ছে সরকার, পশ্চিমবঙ্গে বিজেপি ক্ষমতায় আসার পর চালু",
+    "summary": "Look Back 2026: মাসে ৩ হাজার টাকা দিচ্ছে সরকার, পশ্চিমবঙ্গে বিজেপি ক্ষমতায় আসার পর চালু ABP Ananda",
+    "summary_bn": "Look Back 2026: মাসে ৩ হাজার টাকা দিচ্ছে সরকার, পশ্চিমবঙ্গে বিজেপি ক্ষমতায় আসার পর চালু ABP Ananda",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
     "id": "CA-2026-12-30-75619",
     "date": "2026-12-30",
     "category": "National",
@@ -208,6 +373,17 @@ window.WBPSC_CA = [
     "title_bn": "ডেভিকে ফেরাতে কোর্টে ধাক্কা, তবু চেষ্টায় দিল্লি",
     "summary": "ডেভিকে ফেরাতে কোর্টে ধাক্কা, তবু চেষ্টায় দিল্লি Anandabazar Patrika",
     "summary_bn": "ডেভিকে ফেরাতে কোর্টে ধাক্কা, তবু চেষ্টায় দিল্লি Anandabazar Patrika",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2026-12-29-24766",
+    "date": "2026-12-29",
+    "category": "National",
+    "title": "মাই ভারত-দিজিতেল ইন্দিয়ানা নহা ওইরিবা ভারতকা থেংনফম",
+    "title_bn": "মাই ভারত-দিজিতেল ইন্দিয়ানা নহা ওইরিবা ভারতকা থেংনফম",
+    "summary": "মাই ভারত-দিজিতেল ইন্দিয়ানা নহা ওইরিবা ভারতকা থেংনফম Press Information Bureau",
+    "summary_bn": "মাই ভারত-দিজিতেল ইন্দিয়ানা নহা ওইরিবা ভারতকা থেংনফম Press Information Bureau",
     "examTip": "Auto-fetched daily update (National).",
     "mcq": null
   },

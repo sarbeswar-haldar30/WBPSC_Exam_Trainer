@@ -3,6 +3,27 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "INTEL-4133B5448A",
+    "date": "2026-12-30",
+    "topicGroup": "Exam Dates & Notifications",
+    "title": "WBPSC Clerkship Answer Key 2024 Out for All Three Sessions: Report Errors Only From December 30 to January 1",
+    "summary": "WBPSC Clerkship Answer Key 2024 Out for All Three Sessions: Report Errors Only From December 30 to January 1 AglaSem News"
+  },
+  {
+    "id": "INTEL-245B78A3F6",
+    "date": "2026-12-30",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "SIR deleted voters must not be deprived of welfare benefits: Mamata",
+    "summary": "SIR deleted voters must not be deprived of welfare benefits: Mamata The Hindu"
+  },
+  {
+    "id": "SU-2026-12-30-49438",
+    "date": "2026-12-30",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "Supreme Court Collegium: How Seniority Shapes the CJI Line",
+    "summary": "Supreme Court Collegium: How Seniority Shapes the CJI Line Frontline Magazine"
+  },
+  {
     "id": "INTEL-7729D8D120",
     "date": "2026-12-30",
     "topicGroup": "Exam Dates & Notifications",
@@ -45,6 +66,20 @@ window.WBPSC_STUDY_UPDATES = [
     "summary": "A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go Newslaundry"
   },
   {
+    "id": "INTEL-33CBE15F47",
+    "date": "2026-12-29",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Plea In Supreme Court Seeks CBI Probe Into West Bengal Encounter Killings",
+    "summary": "Plea In Supreme Court Seeks CBI Probe Into West Bengal Encounter Killings LawChakra"
+  },
+  {
+    "id": "SU-2026-12-29-22858",
+    "date": "2026-12-29",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "In line to become CJI: Making sense of Collegium’s lack of reasoning",
+    "summary": "In line to become CJI: Making sense of Collegium’s lack of reasoning Supreme Court Observer"
+  },
+  {
     "id": "INTEL-BB7ABF88D8",
     "date": "2026-12-29",
     "topicGroup": "WB Schemes & High-Yield GK",
@@ -71,6 +106,13 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "Polity, Economy & Science",
     "title": "2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law",
     "summary": "2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law The Bar Bulletin"
+  },
+  {
+    "id": "INTEL-AED247A051",
+    "date": "2026-12-28",
+    "topicGroup": "Exam Dates & Notifications",
+    "title": "WBPSC Veterinary Pharmacist Recruitment 2026 Notification OUT For 100 Posts, Last Date To Apply",
+    "summary": "WBPSC Veterinary Pharmacist Recruitment 2026 Notification OUT For 100 Posts, Last Date To Apply Adda247"
   },
   {
     "id": "INTEL-137B317622",
@@ -547,12 +589,5 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
     "title": "RRB NTPC (2006-2016) Previous Year Questions Papers PDF with Answers Key",
     "summary": "RRB NTPC (2006-2016) Previous Year Questions Papers PDF with Answers Key Kolom"
-  },
-  {
-    "id": "INTEL-A628D0D651",
-    "date": "2019-01-19",
-    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
-    "title": "Kolom | কখনো থেমে থাকে না",
-    "summary": "Kolom | কখনো থেমে থাকে না Kolom"
   }
 ];

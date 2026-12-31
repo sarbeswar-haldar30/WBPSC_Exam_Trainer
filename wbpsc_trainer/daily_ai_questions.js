@@ -3,6 +3,121 @@
 
 window.WBPSC_DAILY_AI_QS = [
   {
+    "id": "AI-2026-12-31-8FE327112E",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-31] Under which Article of the Constitution of India is the State Public Service Commission (such as WBPSC) established?",
+    "q_bn": "ভারতীয় সংবিধানের কোন অনুচ্ছেদ অনুযায়ী রাজ্য পাবলিক সার্ভিস কমিশন (যেমন WBPSC) গঠিত হয়?",
+    "options": [
+      "Article 312",
+      "Article 315",
+      "Article 320",
+      "Article 324"
+    ],
+    "options_bn": [
+      "অনুচ্ছেদ ৩১২",
+      "অনুচ্ছেদ ৩১৫",
+      "অনুচ্ছেদ ৩২০",
+      "অনুচ্ছেদ ৩২৪"
+    ],
+    "ans": 1,
+    "exp": "Article 315 of the Constitution provides for the establishment of the Union Public Service Commission and State Public Service Commissions.",
+    "exp_bn": "ভারতীয় সংবিধানের ৩১৫ নম্বর অনুচ্ছেদে কেন্দ্র ও প্রতিটি রাজ্যের জন্য পাবলিক সার্ভিস কমিশন গঠনের বিধান রয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-31-3CA93393F3",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-31] Under which Article of the Constitution of India is the Election Commission entrusted with the preparation of electoral rolls and the conduct of elections?",
+    "q_bn": "ভারতীয় সংবিধানের কোন অনুচ্ছেদ অনুযায়ী নির্বাচন কমিশন ভোটার তালিকা প্রস্তুত ও নির্বাচন পরিচালনার দায়িত্বে নিয়োজিত?",
+    "options": [
+      "Article 324",
+      "Article 326",
+      "Article 329",
+      "Article 330"
+    ],
+    "options_bn": [
+      "অনুচ্ছেদ ৩২৪",
+      "অনুচ্ছেদ ৩২৬",
+      "অনুচ্ছেদ ৩২৯",
+      "অনুচ্ছেদ ৩৩০"
+    ],
+    "ans": 0,
+    "exp": "Article 324 vests the superintendence, direction, and control of elections and preparation of electoral rolls in the Election Commission of India.",
+    "exp_bn": "ভারতীয় সংবিধানের ৩২৪ নম্বর অনুচ্ছেদে নির্বাচন কমিশনের ওপর ভোটার তালিকা প্রস্তুত এবং নির্বাচন পরিচালনা ও নিয়ন্ত্রণের কর্তৃত্ব অর্পণ করা হয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-31-8E77E94EF9",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-31] In the Seventh Schedule of the Constitution of India, under which list does 'Police' and 'Public Order' fall?",
+    "q_bn": "ভারতীয় সংবিধানের সপ্তম তফসিল অনুযায়ী 'পুলিশ' এবং 'জনশৃঙ্খলা' কোন তালিকার অন্তর্ভুক্ত?",
+    "options": [
+      "Union List",
+      "State List",
+      "Concurrent List",
+      "Residuary Powers"
+    ],
+    "options_bn": [
+      "কেন্দ্রীয় তালিকা",
+      "রাজ্য তালিকা",
+      "যুগ্ম তালিকা",
+      "অবশিষ্ট ক্ষমতা"
+    ],
+    "ans": 1,
+    "exp": "'Public Order' and 'Police' are placed under Entries 1 and 2 of the State List (List II) of the Seventh Schedule.",
+    "exp_bn": "সপ্তম তফসিলের রাজ্য তালিকার (তালিকা-২) ১ ও ২ নম্বর এন্ট্রিতে 'জনশৃঙ্খলা' এবং 'পুলিশ' অন্তর্ভুক্ত।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-31-1EA952CE32",
+    "subject": "Science",
+    "q": "[Daily Update 2026-12-31] 'Foot-and-Mouth Disease' (FMD), a contagious infection affecting cattle and other cloven-hoofed animals, is caused by which pathogen?",
+    "q_bn": "গবাদি পশুর অত্যন্ত সংক্রামক 'খুরারোগ' (Foot-and-Mouth Disease বা FMD) নিচের কোনটির কারণে ঘটে?",
+    "options": [
+      "Virus",
+      "Bacteria",
+      "Protozoa",
+      "Fungi"
+    ],
+    "options_bn": [
+      "ভাইরাস",
+      "ব্যাকটেরিয়া",
+      "প্রোটোজোয়া",
+      "ছত্রাক"
+    ],
+    "ans": 0,
+    "exp": "Foot-and-mouth disease is a severe and highly contagious viral disease affecting cloven-hoofed livestock.",
+    "exp_bn": "খুরারোগ (FMD) একটি মারাত্মক এবং অত্যন্ত সংক্রামক ভাইরাল রোগ যা প্রধানত চেরা খুরযুক্ত গবাদি পশুর মধ্যে দেখা যায়।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2026-12-31-1D1C331A39",
+    "subject": "Polity",
+    "q": "[Daily Update 2026-12-31] Which Constitutional Amendment Act lowered the voting age in India from 21 years to 18 years under Article 326?",
+    "q_bn": "কোন সংবিধান সংশোধনী আইনের মাধ্যমে অনুচ্ছেদ ৩২৬-এর অধীনে ভারতে ভোটদানের বয়স ২১ থেকে কমিয়ে ১৮ বছর করা হয়েছিল?",
+    "options": [
+      "42nd Amendment",
+      "44th Amendment",
+      "61st Amendment",
+      "73rd Amendment"
+    ],
+    "options_bn": [
+      "৪২তম সংশোধনী",
+      "৪৪তম সংশোধনী",
+      "৬১তম সংশোধনী",
+      "৭৩তম সংশোধনী"
+    ],
+    "ans": 2,
+    "exp": "The 61st Constitutional Amendment Act, 1988 lowered the voting age for elections from 21 to 18 years.",
+    "exp_bn": "১৯৮৮ সালের ৬১তম সংবিধান সংশোধনী আইনের মাধ্যমে সাধারণ নির্বাচনে ভোটাধিকারের বয়স ২১ থেকে কমিয়ে ১৮ বছর করা হয়।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
     "id": "AI-2026-12-30-DBFAF6E08B",
     "subject": "Current_Affairs",
     "q": "[Daily Update 2026-12-30] The Geographical Indications of Goods (Registration and Protection) Act in India was originally enacted by Parliament in which year?",

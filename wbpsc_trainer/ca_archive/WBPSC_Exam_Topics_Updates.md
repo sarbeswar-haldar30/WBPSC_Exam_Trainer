@@ -1,5 +1,11 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2026-12-30] (Polity, Economy & Science) Supreme Court Collegium: How Seniority Shapes the CJI Line
+
+Supreme Court Collegium: How Seniority Shapes the CJI Line Frontline Magazine
+
+---
+
 ## [2026-12-30] (Exam Dates & Notifications) WBPSC Clerkship Result 2026, Part 1 Merit List PDF & Cut Off Marks
 
 WBPSC Clerkship Result 2026, Part 1 Merit List PDF & Cut Off Marks Career Power
@@ -33,6 +39,12 @@ WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Off
 ## [2026-12-30] (Polity, Economy & Science) A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go
 
 A welcome decline in Supreme Court pendency, but India’s justice system has a long way to go Newslaundry
+
+---
+
+## [2026-12-29] (Polity, Economy & Science) In line to become CJI: Making sense of Collegium’s lack of reasoning
+
+In line to become CJI: Making sense of Collegium’s lack of reasoning Supreme Court Observer
 
 ---
 
@@ -345,17 +357,5 @@ India's Supreme Court sets January 28 for next hearing on Air India crash probe 
 ## [2026-12-18] (Polity, Economy & Science) ISRO NVS-03 (NavIC), Supreme Court 38 Judges & RBI Repo Rate 5.50%
 
 Essential late-2026 Polity, Economy & Space updates added to Current Affairs & Study Guide practice drills.
-
----
-
-## [2026-12-17] (Exam Dates & Notifications) WBPSC Miscellaneous Final Result 2026 Out, Edit Window Open For OBC Candidates Till 22 Dec
-
-WBPSC Miscellaneous Final Result 2026 Out, Edit Window Open For OBC Candidates Till 22 Dec Adda247
-
----
-
-## [2026-12-16] (Study Materials & Practice Sets) WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates
-
-WBPSC Stenographer Exam Date 2026, Check Exam Schedule and Important Dates Adda247
 
 ---

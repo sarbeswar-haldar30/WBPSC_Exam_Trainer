@@ -3,6 +3,30 @@
 
 window.WBPSC_EXAM_INTEL = [
   {
+    "id": "INTEL-4133B5448A",
+    "date": "2026-12-30",
+    "category": "exam_date",
+    "topicGroup": "Exam Dates & Notifications",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "WBPSC Clerkship Answer Key 2024 Out for All Three Sessions: Report Errors Only From December 30 to January 1",
+    "summary": "WBPSC Clerkship Answer Key 2024 Out for All Three Sessions: Report Errors Only From December 30 to January 1 AglaSem News",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajhMTVpTR25rb0dQbEkycXVGNnlJV1Q3SEZTcE9IV3RIUFBrSjhtdW9FUE1mMVdINzVkODlPOUpobnBvM1NvWUI1djVXaDdReEJURUExMWppZHRoRW1Lb1ZZcjNaNUw4ek01TENTSkVoRTZfQmNQUll0OGgtR3ozYjNMMA?oc=5"
+  },
+  {
+    "id": "INTEL-245B78A3F6",
+    "date": "2026-12-30",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "SIR deleted voters must not be deprived of welfare benefits: Mamata",
+    "summary": "SIR deleted voters must not be deprived of welfare benefits: Mamata The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMWc1ckc1S1VYN25RMVFoQWhDMkxsRnpSZTQ2VUJ2c1A1a0F6X2pjVGxiajliVVJiUFNBSWYwbFNDYU5BajZnUEdyRG1PMjVmZEdrX1Ffa0VXWXA0X1ZUakplV2g2TzNSVms0LXRpTjhzWm9wb050bkFZQllsVjJna3NuS01wc0Y4Sk9Ec1VZeXVKblFOV3BJbHpHMjhpQ1k5TkRoWm13eGZCOWtHdWJLVkN2eV9vR2g3clNUaTdrZV9VdmZOSVFDd0UxOEhrUzBjYl8w0gHaAUFVX3lxTE5xalEtaVd0QXpxTk02eFUtSllLMVB2WVdLcTdLTzlUWkMwbDFsVUNzSU9WR1VpSS0yNWVlNjV4Sm5BVWtlbW8wLUJEY3NRWldUTTVCLWpKMG9LX3JXa3dxZENkdHRZSE1wWTdwQXVYckY2dHNHcS1LbFNlcDhhaWF6amYtWU5hOGY4cldvc0NYYUFmMzZNQXVFOWZIXzJKVVRzTmowWXhaTWtyZmgwZmFCVC01WEY0emV2R0JDbVYtMVJjVGVyUG5YbXRfZXBSVkg0VVl0ZEo5SGFB?oc=5"
+  },
+  {
     "id": "INTEL-7729D8D120",
     "date": "2026-12-30",
     "category": "exam_date",
@@ -63,6 +87,18 @@ window.WBPSC_EXAM_INTEL = [
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzlSdFdpa09BVENEZGVNV1l6d0lrMFJmRFJVZHBTbC00dG1ScEszWjNpbVZsRlZCdU81WUh0TkRCamgwMG1BU3RwR20wQ0VHbDJIQWtkUXlIOHI3WTg2VVpJZjM4dFJSbXFfU3ZEMzhyTXdGRkhNdmN6MmNEMVEyVWNGWk1XbXdtTTVLUU5ybWRoYUROZzRfc1d6YTRHcElGZ3NOakI3TEl6a1NQTjZ6UWZZTjZXZw?oc=5"
   },
   {
+    "id": "INTEL-33CBE15F47",
+    "date": "2026-12-29",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Plea In Supreme Court Seeks CBI Probe Into West Bengal Encounter Killings",
+    "summary": "Plea In Supreme Court Seeks CBI Probe Into West Bengal Encounter Killings LawChakra",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uYWJyRDVwbVhNOGdlZWtSTGpaQUQwaXl6Tjc1cFFEUF90YWo0eXpoY19ETGV6LW9fYjNlUVVPQXFUUk1JRUVUSW9uUW5DZXhNbmZDdjVTNmRydE9mNTdKVGZqRnNEeFdFV3o3LU5n?oc=5"
+  },
+  {
     "id": "INTEL-DB5B030E0C",
     "date": "2026-12-29",
     "category": "exam_date",
@@ -97,6 +133,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "WBPSC Clerkship Answer Key 2026 PDF | Official",
     "summary": "WBPSC Clerkship Answer Key 2026 PDF | Official Kolom",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wd09tMDdOQVYtcUpiVjljQkd5a0QwaFpGRW54U0hhRm9fZnd3N0dTNlh5dnE5Q0dIUWRFRU1DQWx0V20xa1YxdTBnSkoyWWlrdTdiMmFPa1pDV2Y1dDJhQ0UxbkRxem5SQ2YydGEwTVJaZk1NTDk4bg?oc=5"
+  },
+  {
+    "id": "INTEL-AED247A051",
+    "date": "2026-12-28",
+    "category": "exam_date",
+    "topicGroup": "Exam Dates & Notifications",
+    "exams": [
+      "general"
+    ],
+    "title": "WBPSC Veterinary Pharmacist Recruitment 2026 Notification OUT For 100 Posts, Last Date To Apply",
+    "summary": "WBPSC Veterinary Pharmacist Recruitment 2026 Notification OUT For 100 Posts, Last Date To Apply Adda247",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ0ItVmVEcWRjUTZVSHM0YWlnWkRxQkRZWXdMVG1zdUNVOEV3MER5WW1Sb05FelJDa1dJY3piM3NUaFhkT0tXc2w2aTNmc0txdllNb09USHFwWWlkd2ZzY0Z5NHk4QzM2MDd1X2w3MzFHR1NNNGNzOXNnWnRrSFdBM0FyMTR3UHdldTJB?oc=5"
   },
   {
     "id": "INTEL-137B317622",
