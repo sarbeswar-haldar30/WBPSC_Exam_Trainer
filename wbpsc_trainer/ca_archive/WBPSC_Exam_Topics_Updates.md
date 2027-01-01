@@ -1,5 +1,35 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2026-12-31] (Polity, Economy & Science) Who Is Justice Satish Chandra Sharma? Former Supreme Court Judge Appointed to Head Delimitation Commission
+
+Who Is Justice Satish Chandra Sharma? Former Supreme Court Judge Appointed to Head Delimitation Commission Open Magazine
+
+---
+
+## [2026-12-30] (WB Schemes & Governance) BJP eyes Bengal industrial revival with 2026 policy overhaul, puts Singur back in focus
+
+BJP eyes Bengal industrial revival with 2026 policy overhaul, puts Singur back in focus The New Indian Express
+
+---
+
+## [2026-12-30] (WB Schemes & Governance) West Bengal unveils new investment policy; Singur plan draws questions
+
+West Bengal unveils new investment policy; Singur plan draws questions The Pioneer
+
+---
+
+## [2026-12-30] (Exam Dates & Notifications) WBPSC Clerkship Answer Key 2024 Out for All Three Sessions: Report Errors Only From December 30 to January 1
+
+WBPSC Clerkship Answer Key 2024 Out for All Three Sessions: Report Errors Only From December 30 to January 1 AglaSem News
+
+---
+
+## [2026-12-30] (WB Schemes & High-Yield GK) SIR deleted voters must not be deprived of welfare benefits: Mamata
+
+SIR deleted voters must not be deprived of welfare benefits: Mamata The Hindu
+
+---
+
 ## [2026-12-30] (Polity, Economy & Science) Supreme Court Collegium: How Seniority Shapes the CJI Line
 
 Supreme Court Collegium: How Seniority Shapes the CJI Line Frontline Magazine
@@ -42,6 +72,12 @@ A welcome decline in Supreme Court pendency, but India’s justice system has a 
 
 ---
 
+## [2026-12-29] (WB Schemes & High-Yield GK) Plea In Supreme Court Seeks CBI Probe Into West Bengal Encounter Killings
+
+Plea In Supreme Court Seeks CBI Probe Into West Bengal Encounter Killings LawChakra
+
+---
+
 ## [2026-12-29] (Polity, Economy & Science) In line to become CJI: Making sense of Collegium’s lack of reasoning
 
 In line to become CJI: Making sense of Collegium’s lack of reasoning Supreme Court Observer
@@ -69,6 +105,12 @@ WB PSC Clerkship Answer Key 2026 OUT at psc.wb.gov.in: Download Response Sheet P
 ## [2026-12-29] (Polity, Economy & Science) 2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law
 
 2026 Year in Review: 25 Landmark Supreme Court Judgments That Shaped the Law The Bar Bulletin
+
+---
+
+## [2026-12-28] (Exam Dates & Notifications) WBPSC Veterinary Pharmacist Recruitment 2026 Notification OUT For 100 Posts, Last Date To Apply
+
+WBPSC Veterinary Pharmacist Recruitment 2026 Notification OUT For 100 Posts, Last Date To Apply Adda247
 
 ---
 
@@ -315,47 +357,5 @@ Don’t deny welfare benefits to voters deleted in SIR, Supreme Court tells West
 ## [2026-12-18] (WB Schemes & High-Yield GK) Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt
 
 Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt The Times of India
-
----
-
-## [2026-12-18] (WB Schemes & High-Yield GK) No welfare benefits for deleted voters? SC wants Bengal to rethink policy
-
-No welfare benefits for deleted voters? SC wants Bengal to rethink policy The Indian Express
-
----
-
-## [2026-12-18] (WB Schemes & High-Yield GK) AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage
-
-AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage Press Information Bureau
-
----
-
-## [2026-12-18] (WB Schemes & High-Yield GK) SIR: Supreme Court asks West Bengal to revisit policy to deny welfare benefits to deleted voters
-
-SIR: Supreme Court asks West Bengal to revisit policy to deny welfare benefits to deleted voters Bar and Bench
-
----
-
-## [2026-12-18] (WB Schemes & Governance) Advise West Bengal Govt To Revisit Policy Denying Welfare Benefits To SIR-Deleted Voters, Supreme Court...
-
-Advise West Bengal Govt To Revisit Policy Denying Welfare Benefits To SIR-Deleted Voters, Supreme Court... Live Law
-
----
-
-## [2026-12-18] (Polity, Economy & Science) Supreme Court Collegium Recommends ASG K.M. Natraj as Judge
-
-Supreme Court Collegium Recommends ASG K.M. Natraj as Judge The Leaflet
-
----
-
-## [2026-12-18] (Polity, Economy & Science) India's Supreme Court sets January 28 for next hearing on Air India crash probe
-
-India's Supreme Court sets January 28 for next hearing on Air India crash probe Reuters
-
----
-
-## [2026-12-18] (Polity, Economy & Science) ISRO NVS-03 (NavIC), Supreme Court 38 Judges & RBI Repo Rate 5.50%
-
-Essential late-2026 Polity, Economy & Space updates added to Current Affairs & Study Guide practice drills.
 
 ---

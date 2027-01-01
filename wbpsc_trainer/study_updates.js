@@ -3,6 +3,48 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "INTEL-961D26740B",
+    "date": "2027-01-01",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "title": "WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks",
+    "summary": "WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks Career Power"
+  },
+  {
+    "id": "INTEL-BA3EF67ADD",
+    "date": "2026-12-31",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "MINISTRY OF MSME YEAR END REVIEW – 2026",
+    "summary": "MINISTRY OF MSME YEAR END REVIEW – 2026 Press Information Bureau"
+  },
+  {
+    "id": "SU-2026-12-31-27651",
+    "date": "2026-12-31",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "Who Is Justice Satish Chandra Sharma? Former Supreme Court Judge Appointed to Head Delimitation Commission",
+    "summary": "Who Is Justice Satish Chandra Sharma? Former Supreme Court Judge Appointed to Head Delimitation Commission Open Magazine"
+  },
+  {
+    "id": "INTEL-18AA2EA5B9",
+    "date": "2026-12-30",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt",
+    "summary": "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt The Hindu"
+  },
+  {
+    "id": "SU-2026-12-30-97953",
+    "date": "2026-12-30",
+    "topicGroup": "WB Schemes & Governance",
+    "title": "BJP eyes Bengal industrial revival with 2026 policy overhaul, puts Singur back in focus",
+    "summary": "BJP eyes Bengal industrial revival with 2026 policy overhaul, puts Singur back in focus The New Indian Express"
+  },
+  {
+    "id": "SU-2026-12-30-49351",
+    "date": "2026-12-30",
+    "topicGroup": "WB Schemes & Governance",
+    "title": "West Bengal unveils new investment policy; Singur plan draws questions",
+    "summary": "West Bengal unveils new investment policy; Singur plan draws questions The Pioneer"
+  },
+  {
     "id": "INTEL-4133B5448A",
     "date": "2026-12-30",
     "topicGroup": "Exam Dates & Notifications",
@@ -540,54 +582,5 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "Syllabus & Exam Pattern",
     "title": "WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December",
     "summary": "WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December Career Power"
-  },
-  {
-    "id": "INTEL-793E591BBE",
-    "date": "2026-11-25",
-    "topicGroup": "Syllabus & Exam Pattern",
-    "title": "Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam",
-    "summary": "Exam Bangla WBPSC Clerkship Practice Set Book 2026 | PSC Clerkship Best Practice Set | WBPSC Exam YouTube"
-  },
-  {
-    "id": "INTEL-6B711EA17A",
-    "date": "2024-04-12",
-    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
-    "title": "1000 ইতিহাস প্রশ্ন উত্তর PDF | History Questions and Answers in Bengali PDF",
-    "summary": "1000 ইতিহাস প্রশ্ন উত্তর PDF | History Questions and Answers in Bengali PDF Kolom"
-  },
-  {
-    "id": "INTEL-5DFF1464D8",
-    "date": "2023-12-17",
-    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
-    "title": "WBCS Prelims Question Paper with Answer 2023 PDF",
-    "summary": "WBCS Prelims Question Paper with Answer 2023 PDF Kolom"
-  },
-  {
-    "id": "INTEL-34698FC403",
-    "date": "2022-01-08",
-    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
-    "title": "Abgari Constable Main 2022 Solved Question Paper PDF | WBP Excise Constable",
-    "summary": "Abgari Constable Main 2022 Solved Question Paper PDF | WBP Excise Constable Kolom"
-  },
-  {
-    "id": "INTEL-AE5E63725D",
-    "date": "2021-08-28",
-    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
-    "title": "WBCS Preliminary Question Paper 2021 PDF",
-    "summary": "WBCS Preliminary Question Paper 2021 PDF Kolom"
-  },
-  {
-    "id": "INTEL-E80A6942B7",
-    "date": "2019-08-03",
-    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
-    "title": "WBCS Main 2019 Answers Key PDF - Compulsory Papers",
-    "summary": "WBCS Main 2019 Answers Key PDF - Compulsory Papers Kolom"
-  },
-  {
-    "id": "INTEL-140551E5B1",
-    "date": "2019-03-11",
-    "topicGroup": "Kolom.in WBPSC Updates & Practice Sets",
-    "title": "RRB NTPC (2006-2016) Previous Year Questions Papers PDF with Answers Key",
-    "summary": "RRB NTPC (2006-2016) Previous Year Questions Papers PDF with Answers Key Kolom"
   }
 ];

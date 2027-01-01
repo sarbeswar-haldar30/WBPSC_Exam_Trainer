@@ -3,6 +3,121 @@
 
 window.WBPSC_DAILY_AI_QS = [
   {
+    "id": "AI-2027-01-01-BB7BAD1230",
+    "subject": "WB_GK",
+    "q": "[Daily Update 2027-01-01] In West Bengal, what is the revised monthly financial assistance provided to women from the General category under the 'Lakshmir Bhandar' scheme?",
+    "q_bn": "পশ্চিমবঙ্গে 'লক্ষ্মীর ভাণ্ডার' প্রকল্পের অধীনে সাধারণ (General) শ্রেণির মহিলাদের প্রতি মাসে সংশোধিত কত টাকা আর্থিক সহায়তা দেওয়া হয়?",
+    "options": [
+      "Rs. 500",
+      "Rs. 1,000",
+      "Rs. 1,200",
+      "Rs. 1,500"
+    ],
+    "options_bn": [
+      "৫০০ টাকা",
+      "১,০০০ টাকা",
+      "১,২০০ টাকা",
+      "১,৫০০ টাকা"
+    ],
+    "ans": 1,
+    "exp": "Under the revised Lakshmir Bhandar scheme, financial assistance for general category women was increased to Rs. 1,000 per month, while SC/ST women receive Rs. 1,200 per month.",
+    "exp_bn": "সংশোধিত লক্ষ্মীর ভাণ্ডার প্রকল্পের আওতায় সাধারণ শ্রেণির মহিলাদের ভাতা বাড়িয়ে প্রতি মাসে ১,০০০ টাকা এবং এসসি/এসটি মহিলাদের ক্ষেত্রে ১,২০০ টাকা করা হয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2027-01-01-4A586F06BE",
+    "subject": "Polity",
+    "q": "[Daily Update 2027-01-01] Under which Article of the Constitution of India is the superintendence, direction, and preparation of electoral rolls vested in the Election Commission?",
+    "q_bn": "ভারতীয় সংবিধানের কোন অনুচ্ছেদের অধীনে ভোটার তালিকা তৈরি, পরিচালনা এবং তত্ত্বাবধানের ক্ষমতা নির্বাচন কমিশনের ওপর ন্যস্ত?",
+    "options": [
+      "Article 324",
+      "Article 325",
+      "Article 326",
+      "Article 328"
+    ],
+    "options_bn": [
+      "অনুচ্ছেদ ৩২৪",
+      "অনুচ্ছেদ ৩২৫",
+      "অনুচ্ছেদ ৩২৬",
+      "অনুচ্ছেদ ৩২৮"
+    ],
+    "ans": 0,
+    "exp": "Article 324 of the Constitution vests the superintendence, direction, and control of elections and electoral roll preparation in the Election Commission of India.",
+    "exp_bn": "সংবিধানের ৩২৪ অনুচ্ছেদ অনুযায়ী ভোটার তালিকা প্রস্তুত এবং নির্বাচন পরিচালনা ও নিয়ন্ত্রণের সমস্ত ক্ষমতা ভারতের নির্বাচন কমিশনের ওপর ন্যস্ত।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2027-01-01-68445E3466",
+    "subject": "Current_Affairs",
+    "q": "[Daily Update 2027-01-01] Which international financial institution supports the Central Government's 'RAMP' scheme for MSME performance enhancement?",
+    "q_bn": "এমএসএমই খাতের কর্মক্ষমতা বৃদ্ধির লক্ষ্যে কেন্দ্রীয় সরকারের 'র‌্যাম্প' (RAMP) কর্মসূচিটি কোন আন্তর্জাতিক আর্থিক প্রতিষ্ঠান দ্বারা সমর্থিত?",
+    "options": [
+      "Asian Development Bank",
+      "World Bank",
+      "International Monetary Fund",
+      "New Development Bank"
+    ],
+    "options_bn": [
+      "এশিয়ান ডেভেলপমেন্ট ব্যাংক",
+      "বিশ্বব্যাংক",
+      "আন্তর্জাতিক মুদ্রা তহবিল",
+      "নিউ ডেভেলপমেন্ট ব্যাংক"
+    ],
+    "ans": 1,
+    "exp": "Raising and Accelerating MSME Performance (RAMP) is a World Bank-assisted central sector scheme initiated to support MSMEs across India.",
+    "exp_bn": "রেইজিং অ্যান্ড অ্যাক্সিলারেটিং এমএসএমই পারফরম্যান্স (RAMP) হলো বিশ্বব্যাংকের আর্থিক সহায়তায় পরিচালিত একটি কেন্দ্রীয় প্রকল্প।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2027-01-01-47F2DA488D",
+    "subject": "Polity",
+    "q": "[Daily Update 2027-01-01] Who is empowered to appoint the Chairman and other members of a State Public Service Commission (such as WBPSC)?",
+    "q_bn": "রাজ্য পাবলিক সার্ভিস কমিশন (যেমন WBPSC)-এর চেয়ারম্যান ও অন্যান্য সদস্যদের নিযুক্ত করার ক্ষমতা কার রয়েছে?",
+    "options": [
+      "President of India",
+      "Governor of the State",
+      "Chief Minister of the State",
+      "Chief Justice of the High Court"
+    ],
+    "options_bn": [
+      "ভারতের রাষ্ট্রপতি",
+      "রাজ্যের রাজ্যপাল",
+      "রাজ্যের মুখ্যমন্ত্রী",
+      "হাইকোর্টের প্রধান বিচারপতি"
+    ],
+    "ans": 1,
+    "exp": "As per Article 316 of the Indian Constitution, the Chairman and members of a State Public Service Commission are appointed by the Governor of the concerned state.",
+    "exp_bn": "ভারতীয় সংবিধানের ৩১৬ অনুচ্ছেদ অনুসারে রাজ্য পাবলিক সার্ভিস কমিশনের চেয়ারম্যান ও সদস্যদের সংশ্লিষ্ট রাজ্যের রাজ্যপাল নিযুক্ত করেন।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2027-01-01-8660D138C6",
+    "subject": "Current_Affairs",
+    "q": "[Daily Update 2027-01-01] What is the official paperless online portal launched by the Ministry of MSME for the formal registration of micro, small, and medium enterprises?",
+    "q_bn": "ক্ষুদ্র, ছোট ও মাঝারি শিল্প প্রতিষ্ঠানের আনুষ্ঠানিক নিবন্ধনের জন্য কেন্দ্রীয় এমএসএমই মন্ত্রক দ্বারা চালু করা কাগজবিহীন অনলাইন পোর্টালটির নাম কী?",
+    "options": [
+      "Udyam Portal",
+      "PRAGATI Portal",
+      "SPARK Portal",
+      "SAMARTH Portal"
+    ],
+    "options_bn": [
+      "উদ্যম পোর্টাল",
+      "প্রগতি পোর্টাল",
+      "স্পার্ক পোর্টাল",
+      "সমর্থ পোর্টাল"
+    ],
+    "ans": 0,
+    "exp": "The Udyam Registration portal is the zero-cost, paperless platform launched by the Ministry of MSME to officially classify and register MSME units.",
+    "exp_bn": "এমএসএমই মন্ত্রক কর্তৃক বিনামূল্যে ও কাগজবিহীন পদ্ধতিতে শিল্প ইউনিট নিবন্ধনের সুবিধার্থে উদ্যম পোর্টাল চালু করা হয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
     "id": "AI-2026-12-31-8FE327112E",
     "subject": "Polity",
     "q": "[Daily Update 2026-12-31] Under which Article of the Constitution of India is the State Public Service Commission (such as WBPSC) established?",

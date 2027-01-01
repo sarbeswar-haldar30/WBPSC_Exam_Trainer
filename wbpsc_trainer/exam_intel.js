@@ -3,6 +3,42 @@
 
 window.WBPSC_EXAM_INTEL = [
   {
+    "id": "INTEL-961D26740B",
+    "date": "2027-01-01",
+    "category": "syllabus_pattern",
+    "topicGroup": "Syllabus & Exam Pattern",
+    "exams": [
+      "misc"
+    ],
+    "title": "WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks",
+    "summary": "WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks Career Power",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yVTVJcUJ2bVNzN3lqY1dyRFIxMHFJTkxTVkJuMUFsRTVIR004OWdFekdYYWxLRDc4RUxiM2lHVzNZeFlMYnhnaDQwaWZwYXRDTUtQbVBla2dWVTRLUjlGRzVITldRc2c2MFdJ?oc=5"
+  },
+  {
+    "id": "INTEL-BA3EF67ADD",
+    "date": "2026-12-31",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "MINISTRY OF MSME YEAR END REVIEW – 2026",
+    "summary": "MINISTRY OF MSME YEAR END REVIEW – 2026 Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjNXh5QzdaWFF6N2RXYTRYN29EeVNoZkMtZWI4ZDNYbi1lQjdpTm5NMjJtSXA0dWVUZVB3Z2pzV08yUERCR3ZIZTh1c3IxN1dESm1EQXM2TmYwZzgxcDd5ak9fczlCbF9N?oc=5"
+  },
+  {
+    "id": "INTEL-18AA2EA5B9",
+    "date": "2026-12-30",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt",
+    "summary": "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMWc1ckc1S1VYN25RMVFoQWhDMkxsRnpSZTQ2VUJ2c1A1a0F6X2pjVGxiajliVVJiUFNBSWYwbFNDYU5BajZnUEdyRG1PMjVmZEdrX1Ffa0VXWXA0X1ZUakplV2g2TzNSVms0LXRpTjhzWm9wb050bkFZQllsVjJna3NuS01wc0Y4Sk9Ec1VZeXVKblFOV3BJbHpHMjhpQ1k5TkRoWm13eGZCOWtHdWJLVkN2eV9vR2g3clNUaTdrZV9VdmZOSVFDd0UxOEhrUzBjYl8w0gHaAUFVX3lxTE5xalEtaVd0QXpxTk02eFUtSllLMVB2WVdLcTdLTzlUWkMwbDFsVUNzSU9WR1VpSS0yNWVlNjV4Sm5BVWtlbW8wLUJEY3NRWldUTTVCLWpKMG9LX3JXa3dxZENkdHRZSE1wWTdwQXVYckY2dHNHcS1LbFNlcDhhaWF6amYtWU5hOGY4cldvc0NYYUFmMzZNQXVFOWZIXzJKVVRzTmowWXhaTWtyZmgwZmFCVC01WEY0emV2R0JDbVYtMVJjVGVyUG5YbXRfZXBSVkg0VVl0ZEo5SGFB?oc=5"
+  },
+  {
     "id": "INTEL-4133B5448A",
     "date": "2026-12-30",
     "category": "exam_date",
