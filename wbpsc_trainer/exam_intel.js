@@ -3,6 +3,30 @@
 
 window.WBPSC_EXAM_INTEL = [
   {
+    "id": "INTEL-510CAFA960",
+    "date": "2027-01-02",
+    "category": "exam_date",
+    "topicGroup": "Exam Dates & Notifications",
+    "exams": [
+      "clerkship"
+    ],
+    "title": "Recruitment trust won back: Government cites 68.65% turnout in WBPSC clerkship exam",
+    "summary": "Recruitment trust won back: Government cites 68.65% turnout in WBPSC clerkship exam Telegraph India",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZUl3MTlxNm0yREE1d1l0OFRjWVFNUnFoZUM4SXV5aUd3aE56b2pLOVdCMTU1ZGtkVW1lQS0zRkZFVFdmaWpMVVYzMDM1YjdSMlc2MG5hVFo2T2ltU3lHT3N4UkI2dzdoLWJKNVNWaVRSWklsbDJEb2FVRk9wRDlRVzBESXljM3dCd2gtT2U4dTFUaGE0VmtpODJ0RHZHSU5MeEpBMHVrYjh5THQta3UyWkJXZEtvTEc2dmZpV3ZkdWZiT2pVTS1fOXl0YThQZVktMW9vbDg5ODnSAd4BQVVfeXFMTUF5TTdtVkpJY05yU0J4elg5aXc4azZjc2Y1dkluQU9FNDRiX0ljMzloMTJad2RMRnpINGRGM3lVaDlnR2IzbFpELVQ2Y3ZFSmxKSHZtY1p6Nmo1QkdFNkZrVEtOaFVuQUstOHVmZ3pYbFhMZTEzMmUyQ3BhLUd4Q0ZyVm1lZ3VPRnhvZWt5Yk85Zk9Ma2NsRENWUUpTcGJncXVITTVWb1N4dWFOakNBc0ZhOWQ1TEhBd1N2N2tQVjNTbXc5QjNCVGIxcEJ1TllxVWYwMlFQTU9UWHZXTXFR?oc=5"
+  },
+  {
+    "id": "INTEL-185BB0B42D",
+    "date": "2027-01-01",
+    "category": "topic_deep_dive",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "exams": [
+      "general"
+    ],
+    "title": "SC to hear 14 pleas on denial of welfare benefit to deleted voters in Bengal on January 4",
+    "summary": "SC to hear 14 pleas on denial of welfare benefit to deleted voters in Bengal on January 4 The New Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV3VOdGJvbFkxVExxUHFfalV6NEhGUkJNMldkZ2NvQTh4cUZuQ3lHQVRmdlJFbTVleHI1NGVHbTA5X1FOcmpSaFhNSDdNSU5SUmpXUVJMUEdxYjhpcVZmWlV2cEh1b0hjLTQ2em5tdWR1ZWlnNzg5a19odjFNZ1Q1ZVBIMmQ3dHd0MWNuaGhPeFR2Sk94QUlvUjJhbjNyNWszVTVPd2RRZXFpYmZXR3loVTlkODVkRHFyb2QyZVFJcDRTV2s3RW4yZTNTQmNpdFJpOHBoRlhHblZuS0hVTjVFck5fTmE0MXhG0gH2AUFVX3lxTE1rZl9xTjk4ZFBXWlZHRGhiSmdUUk8xTjVvaTA5N0RsUUdmTnJSWUtNTGFGM2pyR3VBbUlLcTR3b3Rwb1RiZ0NzMmZKQUZuX1JXNG5zUHc4N21SWUdQbW9pcWVxeHM4WGdYcDhCOGJyczBfbmN2M196SndQdnBIMnVBbXdUZlNvRWFFZUxHTzd4ZldueDNEenN1bmptZkJzaGk5Y1JfcWhuRlJJN045UTRReWpIdVpUR1RCNnlFN18yWHhkOEo1cU1pTVlUS0VHamtBMzZZUTFFZlpxMnZ1eWtwMDVxZlgtaEtMM0pxWFQxMFlkTXpYUQ?oc=5"
+  },
+  {
     "id": "INTEL-961D26740B",
     "date": "2027-01-01",
     "category": "syllabus_pattern",
@@ -13,6 +37,18 @@ window.WBPSC_EXAM_INTEL = [
     "title": "WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks",
     "summary": "WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks Career Power",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yVTVJcUJ2bVNzN3lqY1dyRFIxMHFJTkxTVkJuMUFsRTVIR004OWdFekdYYWxLRDc4RUxiM2lHVzNZeFlMYnhnaDQwaWZwYXRDTUtQbVBla2dWVTRLUjlGRzVITldRc2c2MFdJ?oc=5"
+  },
+  {
+    "id": "INTEL-B90C1BA60E",
+    "date": "2026-12-31",
+    "category": "study_material",
+    "topicGroup": "Study Materials & Practice Sets",
+    "exams": [
+      "general"
+    ],
+    "title": "WBPSC School SI Notification 2027 Out for 296 Posts, Official PDF",
+    "summary": "WBPSC School SI Notification 2027 Out for 296 Posts, Official PDF Career Power",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nYS1jQ0xCV3NueHFxVEplYlVzY2VQWmRiZzVRY2VZOUF1cHRGVkNZVlFsWmZFcU80dTVyNlRiWXEwS3UtMEhPbTVyU0lhSEVYODBQYzNlZ2VkN09ETzhrYXozNUdRSWNIT2pOYmVWcjBTazQ?oc=5"
   },
   {
     "id": "INTEL-BA3EF67ADD",

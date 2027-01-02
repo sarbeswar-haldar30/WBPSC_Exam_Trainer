@@ -3,11 +3,39 @@
 
 window.WBPSC_STUDY_UPDATES = [
   {
+    "id": "SU-2027-01-02-77968",
+    "date": "2027-01-02",
+    "topicGroup": "WBPSC Exams & Notifications",
+    "title": "Recruitment trust won back: Government cites 68.65% turnout in WBPSC clerkship exam",
+    "summary": "Recruitment trust won back: Government cites 68.65% turnout in WBPSC clerkship exam Telegraph India"
+  },
+  {
+    "id": "SU-2027-01-02-47892",
+    "date": "2027-01-02",
+    "topicGroup": "Polity, Economy & Science",
+    "title": "SCO Review 2026: The making of a 38-judge Court",
+    "summary": "SCO Review 2026: The making of a 38-judge Court Supreme Court Observer"
+  },
+  {
+    "id": "INTEL-185BB0B42D",
+    "date": "2027-01-01",
+    "topicGroup": "WB Schemes & High-Yield GK",
+    "title": "SC to hear 14 pleas on denial of welfare benefit to deleted voters in Bengal on January 4",
+    "summary": "SC to hear 14 pleas on denial of welfare benefit to deleted voters in Bengal on January 4 The New Indian Express"
+  },
+  {
     "id": "INTEL-961D26740B",
     "date": "2027-01-01",
     "topicGroup": "Syllabus & Exam Pattern",
     "title": "WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks",
     "summary": "WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks Career Power"
+  },
+  {
+    "id": "INTEL-B90C1BA60E",
+    "date": "2026-12-31",
+    "topicGroup": "Study Materials & Practice Sets",
+    "title": "WBPSC School SI Notification 2027 Out for 296 Posts, Official PDF",
+    "summary": "WBPSC School SI Notification 2027 Out for 296 Posts, Official PDF Career Power"
   },
   {
     "id": "INTEL-BA3EF67ADD",
@@ -547,40 +575,5 @@ window.WBPSC_STUDY_UPDATES = [
     "topicGroup": "Previous Year Papers & Answer Keys",
     "title": "WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in",
     "summary": "WBPSC Clerkship Result 2026 OUT: 59,147 Candidates Shortlisted, Download Merit List PDF at psc.wb.gov.in Jagran Josh"
-  },
-  {
-    "id": "INTEL-9BDE476FAD",
-    "date": "2026-11-30",
-    "topicGroup": "Syllabus & Exam Pattern",
-    "title": "WBPSC Exam Announcement for 247 IDO Vacancies: Check Details",
-    "summary": "WBPSC Exam Announcement for 247 IDO Vacancies: Check Details Sakshi Education"
-  },
-  {
-    "id": "INTEL-770E073BAF",
-    "date": "2026-11-30",
-    "topicGroup": "Syllabus & Exam Pattern",
-    "title": "WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online",
-    "summary": "WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Apply Online PW"
-  },
-  {
-    "id": "INTEL-3818E949B5",
-    "date": "2026-11-30",
-    "topicGroup": "Previous Year Papers & Answer Keys",
-    "title": "WBPSC Livestock Development Assistant Previous Year Question Papers, Download PDF",
-    "summary": "WBPSC Livestock Development Assistant Previous Year Question Papers, Download PDF Adda247"
-  },
-  {
-    "id": "INTEL-D0A17F1DA4",
-    "date": "2026-11-30",
-    "topicGroup": "Previous Year Papers & Answer Keys",
-    "title": "WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here",
-    "summary": "WBPSC LDA Recruitment 2026: Notification Out for 270 Vacancies, Check Eligibility and Other Details Here Jagran Josh"
-  },
-  {
-    "id": "INTEL-54E723F0DD",
-    "date": "2026-11-28",
-    "topicGroup": "Syllabus & Exam Pattern",
-    "title": "WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December",
-    "summary": "WBPSC Clerkship Exam Date 2026 Out, Part 1 Exam on 26 & 27 December Career Power"
   }
 ];

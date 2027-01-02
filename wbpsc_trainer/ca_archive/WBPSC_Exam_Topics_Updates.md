@@ -1,8 +1,38 @@
 # WBPSC Exam Topics & Study Material Updates
 
+## [2027-01-02] (WBPSC Exams & Notifications) Recruitment trust won back: Government cites 68.65% turnout in WBPSC clerkship exam
+
+Recruitment trust won back: Government cites 68.65% turnout in WBPSC clerkship exam Telegraph India
+
+---
+
+## [2027-01-02] (Polity, Economy & Science) SCO Review 2026: The making of a 38-judge Court
+
+SCO Review 2026: The making of a 38-judge Court Supreme Court Observer
+
+---
+
+## [2027-01-01] (Syllabus & Exam Pattern) WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks
+
+WBPSC Miscellaneous Cut Off 2026 Out, Check Prelims Cut-Off Marks Career Power
+
+---
+
+## [2026-12-31] (WB Schemes & High-Yield GK) MINISTRY OF MSME YEAR END REVIEW – 2026
+
+MINISTRY OF MSME YEAR END REVIEW – 2026 Press Information Bureau
+
+---
+
 ## [2026-12-31] (Polity, Economy & Science) Who Is Justice Satish Chandra Sharma? Former Supreme Court Judge Appointed to Head Delimitation Commission
 
 Who Is Justice Satish Chandra Sharma? Former Supreme Court Judge Appointed to Head Delimitation Commission Open Magazine
+
+---
+
+## [2026-12-30] (WB Schemes & High-Yield GK) Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt
+
+Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt The Hindu
 
 ---
 
@@ -327,35 +357,5 @@ Tier 1 (₹1,500/month for Madhyamik/HS/UG) and Tier 2 (₹2,000/month for Gradu
 ## [2026-12-19] (WB Schemes & High-Yield GK) Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They?
 
 Supreme Court Asks Bengal to Revisit Orders That Cut Off Welfare for Voters Struck Off in SIR: What Were They? TheWire.in
-
----
-
-## [2026-12-19] (WBPSC Exams & Notifications) WBPSC Sub Surveyor Exam Date 2026 Out, Check Official Schedule for 1145 Vacancies
-
-WBPSC Sub Surveyor Exam Date 2026 Out, Check Official Schedule for 1145 Vacancies Career Power
-
----
-
-## [2026-12-19] (WBPSC Exams & Notifications) WBPSC Clerkship Qualifying Marks 2026: Check Category-Wise Minimum Qualifying Percentage
-
-WBPSC Clerkship Qualifying Marks 2026: Check Category-Wise Minimum Qualifying Percentage PW
-
----
-
-## [2026-12-19] (WBPSC Exams & Notifications) WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January
-
-WBPSC Sub Surveyor Exam Date 2026 Out, Written Exam Scheduled on 17 January Adda247
-
----
-
-## [2026-12-18] (WB Schemes & Governance) Don’t deny welfare benefits to voters deleted in SIR, Supreme Court tells West Bengal government
-
-Don’t deny welfare benefits to voters deleted in SIR, Supreme Court tells West Bengal government The Hindu
-
----
-
-## [2026-12-18] (WB Schemes & High-Yield GK) Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt
-
-Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt The Times of India
 
 ---

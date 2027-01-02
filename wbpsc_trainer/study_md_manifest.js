@@ -2,7 +2,7 @@
 // Supabase: store only id/title/path metadata — not full body text.
 
 window.WBPSC_STUDY_MD = {
-  "synced_at": "2027-01-01T10:05:11Z",
+  "synced_at": "2027-01-02T09:30:23Z",
   "documents": [
     {
       "id": "syllabus_01_syllabus_and_exam_patterns",

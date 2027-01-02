@@ -3,6 +3,121 @@
 
 window.WBPSC_DAILY_AI_QS = [
   {
+    "id": "AI-2027-01-02-35BE5B9194",
+    "subject": "Polity",
+    "q": "[Daily Update 2027-01-02] Under which Article of the Constitution of India is the Public Service Commission for a State (like WBPSC) established?",
+    "q_bn": "ভারতীয় সংবিধানের কোন অনুচ্ছেদ অনুযায়ী রাজ্য পাবলিক সার্ভিস কমিশন (যেমন WBPSC) গঠিত হয়?",
+    "options": [
+      "Article 312",
+      "Article 315",
+      "Article 320",
+      "Article 324"
+    ],
+    "options_bn": [
+      "অনুচ্ছেদ ৩১২",
+      "অনুচ্ছেদ ৩১৫",
+      "অনুচ্ছেদ ৩২০",
+      "অনুচ্ছেদ ৩২৪"
+    ],
+    "ans": 1,
+    "exp": "Article 315 of the Indian Constitution provides for the establishment of a Public Service Commission for the Union and for each State.",
+    "exp_bn": "ভারতীয় সংবিধানের ৩১৫ নম্বর অনুচ্ছেদে কেন্দ্র ও প্রতিটি রাজ্যের জন্য পাবলিক সার্ভিস কমিশন গঠনের বিধান রয়েছে।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2027-01-02-D46F4B4D6C",
+    "subject": "Polity",
+    "q": "[Daily Update 2027-01-02] In India, the 'Right to Vote' is recognized primarily under which of the following categories?",
+    "q_bn": "ভারতে 'ভোটদানের অধিকার' মূলত কোন প্রকারের অধিকার হিসেবে স্বীকৃত?",
+    "options": [
+      "Fundamental Right",
+      "Constitutional/Legal Right",
+      "Natural Right",
+      "Directive Principle"
+    ],
+    "options_bn": [
+      "মৌলিক অধিকার",
+      "সাংবিধানিক বা আইনি অধিকার",
+      "প্রাকৃতিক অধিকার",
+      "নির্দেশমূলক নীতি"
+    ],
+    "ans": 1,
+    "exp": "The Right to Vote in India is a constitutional right guaranteed under Article 326 and a statutory right under the Representation of the People Act, 1951.",
+    "exp_bn": "ভারতে ভোটদানের অধিকার হলো সংবিধানের ৩২৬ অনুচ্ছেদ এবং ১৯৫১ সালের জনপ্রতিনিধিত্ব আইনের আওতাধীন একটি সাংবিধানিক বা আইনি অধিকার।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2027-01-02-E550D8E468",
+    "subject": "History",
+    "q": "[Daily Update 2027-01-02] Which eminent personality served as the Assistant Inspector of Schools in Bengal and played a pioneering role in establishing model schools?",
+    "q_bn": "কোন প্রখ্যাত মনীষী বাংলায় বিদ্যালয় পরিদর্শক (Assistant Inspector of Schools) পদে দায়িত্ব পালন করেন এবং বহু মডেল বিদ্যালয় প্রতিষ্ঠা করেছিলেন?",
+    "options": [
+      "Raja Ram Mohan Roy",
+      "Ishwar Chandra Vidyasagar",
+      "Keshab Chandra Sen",
+      "Radhakanta Deb"
+    ],
+    "options_bn": [
+      "রাজা রামমোহন রায়",
+      "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+      "কেশবচন্দ্র সেন",
+      "রাধাকান্ত দেব"
+    ],
+    "ans": 1,
+    "exp": "Ishwar Chandra Vidyasagar served as the Assistant Inspector of Schools in southern Bengal and established numerous vernacular model schools.",
+    "exp_bn": "ঈশ্বরচন্দ্র বিদ্যাসাগর দক্ষিণ বাংলায় বিদ্যালয় পরিদর্শক পদে কর্মরত থাকাকালীন বহু মাতৃভাষার মডেল বিদ্যালয় ও বালিকা বিদ্যালয় স্থাপন করেন।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2027-01-02-D06F0638BC",
+    "subject": "Polity",
+    "q": "[Daily Update 2027-01-02] Who among the following appoints the Chairman and other members of a State Public Service Commission?",
+    "q_bn": "রাজ্য পাবলিক সার্ভিস কমিশনের চেয়ারম্যান ও অন্যান্য সদস্যদের কে নিযুক্ত করেন?",
+    "options": [
+      "President of India",
+      "Governor of the State",
+      "Chief Minister of the State",
+      "Chief Justice of the High Court"
+    ],
+    "options_bn": [
+      "ভারতের রাষ্ট্রপতি",
+      "রাজ্যের রাজ্যপাল",
+      "রাজ্যের মুখ্যমন্ত্রী",
+      "হাইকোর্টের প্রধান বিচারপতি"
+    ],
+    "ans": 1,
+    "exp": "Under Article 316(1), the Chairman and other members of a State Public Service Commission are appointed by the Governor of the State.",
+    "exp_bn": "সংবিধানের ৩১৬(১) অনুচ্ছেদ অনুযায়ী রাজ্য পাবলিক সার্ভিস কমিশনের চেয়ারম্যান ও অন্যান্য সদস্যদের সংশ্লিষ্ট রাজ্যের রাজ্যপাল নিযুক্ত করেন।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
+    "id": "AI-2027-01-02-83014F2722",
+    "subject": "Polity",
+    "q": "[Daily Update 2027-01-02] Under which Article of the Indian Constitution can a citizen approach the Supreme Court directly for the enforcement of fundamental rights?",
+    "q_bn": "ভারতীয় সংবিধানের কোন অনুচ্ছেদের অধীনে মৌলিক অধিকার বলবৎ করার জন্য নাগরিকরা সরাসরি সুপ্রিম কোর্টের দ্বারস্থ হতে পারেন?",
+    "options": [
+      "Article 32",
+      "Article 226",
+      "Article 131",
+      "Article 136"
+    ],
+    "options_bn": [
+      "অনুচ্ছেদ ৩২",
+      "অনুচ্ছেদ ২২৬",
+      "অনুচ্ছেদ ১৩১",
+      "অনুচ্ছেদ ১৩৬"
+    ],
+    "ans": 0,
+    "exp": "Article 32 confers the right to move the Supreme Court by appropriate proceedings for the enforcement of Fundamental Rights.",
+    "exp_bn": "ভারতীয় সংবিধানের ৩২ নম্বর অনুচ্ছেদ মৌলিক অধিকার সুরক্ষায় নাগরিকদের সরাসরি সুপ্রিম কোর্টে যাওয়ার সাংবিধানিক প্রতিকারের অধিকার দেয়।",
+    "source_type": "daily_ai",
+    "exam_key": "daily_ca"
+  },
+  {
     "id": "AI-2027-01-01-BB7BAD1230",
     "subject": "WB_GK",
     "q": "[Daily Update 2027-01-01] In West Bengal, what is the revised monthly financial assistance provided to women from the General category under the 'Lakshmir Bhandar' scheme?",

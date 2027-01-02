@@ -3,6 +3,193 @@
 
 window.WBPSC_CA = [
   {
+    "id": "CA-2027-01-02-90482",
+    "date": "2027-01-02",
+    "category": "West Bengal",
+    "title": "West Bengal welcomes 2027 with festive cheer; over 200 arrested on New Year's Eve in Kolkata",
+    "title_bn": "",
+    "summary": "West Bengal welcomes 2027 with festive cheer; over 200 arrested on New Year's Eve in Kolkata Press Trust of India",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-18884",
+    "date": "2027-01-02",
+    "category": "West Bengal",
+    "title": "West Bengal Finance Minister Swapan Dasgupta stresses need to improve state revenue collection",
+    "title_bn": "",
+    "summary": "West Bengal Finance Minister Swapan Dasgupta stresses need to improve state revenue collection News On AIR",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-36409",
+    "date": "2027-01-02",
+    "category": "West Bengal",
+    "title": "No cap on land price, no acquisition at gunpoint, Bengal wants to reclaim industrial glory—Minister",
+    "title_bn": "",
+    "summary": "No cap on land price, no acquisition at gunpoint, Bengal wants to reclaim industrial glory—Minister ThePrint",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-99797",
+    "date": "2027-01-02",
+    "category": "National",
+    "title": "SCO Review 2026: The making of a 38-judge Court",
+    "title_bn": "",
+    "summary": "SCO Review 2026: The making of a 38-judge Court Supreme Court Observer",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-31372",
+    "date": "2027-01-02",
+    "category": "National",
+    "title": "Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire",
+    "title_bn": "",
+    "summary": "Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire Live Law",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-95616",
+    "date": "2027-01-02",
+    "category": "National",
+    "title": "Supreme Court Flags Menstrual Hygiene Gaps in Schools Across India",
+    "title_bn": "",
+    "summary": "Supreme Court Flags Menstrual Hygiene Gaps in Schools Across India The Bar Bulletin",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-4353",
+    "date": "2027-01-02",
+    "category": "International",
+    "title": "U.S.-Israel strikes on Iran LIVE updates: At least 13 killed in strikes; fresh explosions heard in Dubai, Bahrain",
+    "title_bn": "",
+    "summary": "U.S.-Israel strikes on Iran LIVE updates: At least 13 killed in strikes; fresh explosions heard in Dubai, Bahrain The Hindu Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes Al Jazeera IDF confirms it targeted Khamenei in overnight strike; fate remains unclear The Times of Israel U.S. Drops ‘Mother of All Bombs’ on Iran WSJ Operation True Alliance: US Deploys GBU-43/B MOAB (\"Mother of All Bombs\") Against Iran Drishti IAS",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-37974",
+    "date": "2027-01-02",
+    "category": "International",
+    "title": "West Asia Conflict LIVE | PM Modi to chair security meet; Indian killed in Dubai debris strike",
+    "title_bn": "",
+    "summary": "West Asia Conflict LIVE | PM Modi to chair security meet; Indian killed in Dubai debris strike The New Indian Express PM expresses concern over renewed West Asia attacks, to chair Cabinet committee meeting The Hindu Indian Embassy in Iran advises nationals to exercise 'utmost caution', stay indoors ET Government 'Ready to contribute ': Modi as US, Iran trade strikes Rediff.com US-Israel strikes on Iran: Indian embassies, airlines issue advisories Deccan Herald",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-82695",
+    "date": "2027-01-02",
+    "category": "Awards & Sports",
+    "title": "Private Academies Gave Bengaluru's Children A Sports Season. Could The Army Give The Rest Of India One?",
+    "title_bn": "",
+    "summary": "Private Academies Gave Bengaluru's Children A Sports Season. Could The Army Give The Rest Of India One? Swarajya",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-51037",
+    "date": "2027-01-02",
+    "category": "Awards & Sports",
+    "title": "World Girmitiya Games 2027",
+    "title_bn": "",
+    "summary": "World Girmitiya Games 2027 www.pib.gov.in",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-87881",
+    "date": "2027-01-02",
+    "category": "West Bengal",
+    "title": "বড় সিদ্ধান্ত পশ্চিমবঙ্গ সরকারের, মুকুব করা হচ্ছে এই ফি, উপকৃত হবেন প্রায় ৮৫ লক্ষ মানুষ",
+    "title_bn": "বড় সিদ্ধান্ত পশ্চিমবঙ্গ সরকারের, মুকুব করা হচ্ছে এই ফি, উপকৃত হবেন প্রায় ৮৫ লক্ষ মানুষ",
+    "summary": "বড় সিদ্ধান্ত পশ্চিমবঙ্গ সরকারের, মুকুব করা হচ্ছে এই ফি, উপকৃত হবেন প্রায় ৮৫ লক্ষ মানুষ Aajkaal",
+    "summary_bn": "বড় সিদ্ধান্ত পশ্চিমবঙ্গ সরকারের, মুকুব করা হচ্ছে এই ফি, উপকৃত হবেন প্রায় ৮৫ লক্ষ মানুষ Aajkaal",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-6718",
+    "date": "2027-01-02",
+    "category": "West Bengal",
+    "title": "হতে পারেন সাসপেন্ড, রাজ্য সরকারের নজরে এই সমস্ত আধিকারিকরা, তৈরি তালিকা",
+    "title_bn": "হতে পারেন সাসপেন্ড, রাজ্য সরকারের নজরে এই সমস্ত আধিকারিকরা, তৈরি তালিকা",
+    "summary": "হতে পারেন সাসপেন্ড, রাজ্য সরকারের নজরে এই সমস্ত আধিকারিকরা, তৈরি তালিকা India Hood",
+    "summary_bn": "হতে পারেন সাসপেন্ড, রাজ্য সরকারের নজরে এই সমস্ত আধিকারিকরা, তৈরি তালিকা India Hood",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-02-10631",
+    "date": "2027-01-02",
+    "category": "West Bengal",
+    "title": "আয়ুষ্মান ভারত কার্ড তৈরিতে দ্বিতীয় স্থানে পশ্চিমবঙ্গ, রিপোর্ট প্রকাশ",
+    "title_bn": "আয়ুষ্মান ভারত কার্ড তৈরিতে দ্বিতীয় স্থানে পশ্চিমবঙ্গ, রিপোর্ট প্রকাশ",
+    "summary": "আয়ুষ্মান ভারত কার্ড তৈরিতে দ্বিতীয় স্থানে পশ্চিমবঙ্গ, রিপোর্ট প্রকাশ Puber Kalom",
+    "summary_bn": "আয়ুষ্মান ভারত কার্ড তৈরিতে দ্বিতীয় স্থানে পশ্চিমবঙ্গ, রিপোর্ট প্রকাশ Puber Kalom",
+    "examTip": "Auto-fetched daily update (West Bengal).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-01-11931",
+    "date": "2027-01-01",
+    "category": "International",
+    "title": "Kuwait Says It Is Under Attack",
+    "title_bn": "",
+    "summary": "Kuwait Says It Is Under Attack WSJ See more headlines and perspectives on Google News",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (International).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-01-5765",
+    "date": "2027-01-01",
+    "category": "Awards & Sports",
+    "title": "Major sports events in India 2027 - full calendar and schedule",
+    "title_bn": "",
+    "summary": "Major sports events in India 2027 - full calendar and schedule Olympics",
+    "summary_bn": "",
+    "examTip": "Auto-fetched daily update (Awards & Sports).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-01-7398",
+    "date": "2027-01-01",
+    "category": "National",
+    "title": "ভারতকী স্পেস সোভরেন্তী (অন্তরিক্ষকী মনিং তম্বা) মপাঙ্গল কনখৎহনবা",
+    "title_bn": "ভারতকী স্পেস সোভরেন্তী (অন্তরিক্ষকী মনিং তম্বা) মপাঙ্গল কনখৎহনবা",
+    "summary": "ভারতকী স্পেস সোভরেন্তী (অন্তরিক্ষকী মনিং তম্বা) মপাঙ্গল কনখৎহনবা www.pib.gov.in",
+    "summary_bn": "ভারতকী স্পেস সোভরেন্তী (অন্তরিক্ষকী মনিং তম্বা) মপাঙ্গল কনখৎহনবা www.pib.gov.in",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
+    "id": "CA-2027-01-01-17993",
+    "date": "2027-01-01",
+    "category": "National",
+    "title": "মালদ্বীপের জনগণ ও সরকারের সঙ্গে বন্ধুত্বপূর্ণ সম্পর্ক বজায় রাখতে চায় ভারত",
+    "title_bn": "মালদ্বীপের জনগণ ও সরকারের সঙ্গে বন্ধুত্বপূর্ণ সম্পর্ক বজায় রাখতে চায় ভারত",
+    "summary": "মালদ্বীপের জনগণ ও সরকারের সঙ্গে বন্ধুত্বপূর্ণ সম্পর্ক বজায় রাখতে চায় ভারত हिन्दुस्थान समाचार",
+    "summary_bn": "মালদ্বীপের জনগণ ও সরকারের সঙ্গে বন্ধুত্বপূর্ণ সম্পর্ক বজায় রাখতে চায় ভারত हिन्दुस्थान समाचार",
+    "examTip": "Auto-fetched daily update (National).",
+    "mcq": null
+  },
+  {
     "id": "CA-2027-01-01-78010",
     "date": "2027-01-01",
     "category": "National",
